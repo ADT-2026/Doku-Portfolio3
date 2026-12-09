@@ -1,0 +1,10 @@
+ Container tauchdb_tests_betrieb_100k_buchungen-db-1 Starting 
+ Container tauchdb_tests_betrieb_100k_buchungen-db-1 Started 
+ Container tauchdb_tests_betrieb_100k_buchungen-db-1 Waiting 
+ Container tauchdb_tests_betrieb_100k_buchungen-db-1 Healthy 
+ Container tauchdb_tests_betrieb_100k_buchungen-runner-run-6d586b0a051b Creating 
+ Container tauchdb_tests_betrieb_100k_buchungen-runner-run-6d586b0a051b Created 
+customer_history {'A1': 2.1195000000000004, 'B': 0.011, 'A2': 2.1185}
+upcoming_sessions_capacity {'A1': 9.748000000000001, 'B': 9.375, 'A2': 9.7355}
+unpaid_overdue_invoices {'A1': 1.2734999999999999, 'B': 0.022, 'A2': 1.2545}
+INDEXANALYSE ERFOLGREICH: betrieb_100k_buchungen

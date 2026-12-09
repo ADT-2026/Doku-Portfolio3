@@ -1,0 +1,207 @@
+{
+  "test_date": "2026-12-05",
+  "repository_commit": "8db0b11f32f421f0cbf338e3e94dd54f498f4429",
+  "cache": "5 verworfene Warmups pro Variante; alle 4050 A/B/A-Execution-Samples mit Shared Read Blocks = 0",
+  "profiles": [
+    {
+      "profile": "standard_29k",
+      "source": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/indexanalyse_warm_2026-12-05.json",
+      "source_sha256": "dc66b26c41e3aa8ef2e24f010ae933db3b822757b40e5b2de71095d8dae7bd0a",
+      "benchmark_dir": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z",
+      "postgres_version": "PostgreSQL 17.11 (Debian 17.11-1.pgdg13+2) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "checks": {
+        "counts_unchanged": true,
+        "index_definitions_unchanged": true,
+        "original_index_count": 60,
+        "experiment_indexes_remaining": 0
+      },
+      "integrity_passed": 12,
+      "negative_passed": 9,
+      "active_history_ms": 0.005,
+      "positive_overlap_ms": 0.003,
+      "drop_probes": {
+        "invoice_duplicates": {
+          "indexes": [
+            "invoices_booking_id_idx",
+            "invoices_rental_id_idx"
+          ],
+          "no_cascade_needed": true,
+          "queries_identical": true,
+          "bytes_saved": 229376
+        },
+        "detail_composites": {
+          "indexes": [
+            "equipment_rentals_allocation_id_allocation_type_key",
+            "equipment_assignments_allocation_id_allocation_type_key",
+            "equipment_maintenance_allocation_id_allocation_type_key"
+          ],
+          "no_cascade_needed": true,
+          "queries_identical": true,
+          "bytes_saved": 131072
+        }
+      },
+      "write_baseline_client_ms": 0.07077,
+      "write_history_index_client_ms": 0.07294
+    },
+    {
+      "profile": "geraete_100k",
+      "source": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/indexanalyse_warm_2026-12-05.json",
+      "source_sha256": "eca3c02551501bf340a62a58ea27df3ac00b0fd8d1dcc194c083433c6d84bbe7",
+      "benchmark_dir": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z",
+      "postgres_version": "PostgreSQL 17.11 (Debian 17.11-1.pgdg13+2) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "checks": {
+        "counts_unchanged": true,
+        "index_definitions_unchanged": true,
+        "original_index_count": 60,
+        "experiment_indexes_remaining": 0
+      },
+      "integrity_passed": 12,
+      "negative_passed": 9,
+      "active_history_ms": 0.005,
+      "positive_overlap_ms": 0.003,
+      "drop_probes": {
+        "invoice_duplicates": {
+          "indexes": [
+            "invoices_booking_id_idx",
+            "invoices_rental_id_idx"
+          ],
+          "no_cascade_needed": true,
+          "queries_identical": true,
+          "bytes_saved": 950272
+        },
+        "detail_composites": {
+          "indexes": [
+            "equipment_rentals_allocation_id_allocation_type_key",
+            "equipment_assignments_allocation_id_allocation_type_key",
+            "equipment_maintenance_allocation_id_allocation_type_key"
+          ],
+          "no_cascade_needed": true,
+          "queries_identical": true,
+          "bytes_saved": 688128
+        }
+      },
+      "write_baseline_client_ms": 0.07077,
+      "write_history_index_client_ms": 0.07052
+    },
+    {
+      "profile": "betrieb_157k",
+      "source": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/indexanalyse_warm_2026-12-05.json",
+      "source_sha256": "f0612f83b2d930b13f4bef2b66d03a910d1193cd7d03ba83e6f1379cd63035aa",
+      "benchmark_dir": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z",
+      "postgres_version": "PostgreSQL 17.11 (Debian 17.11-1.pgdg13+2) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "checks": {
+        "counts_unchanged": true,
+        "index_definitions_unchanged": true,
+        "original_index_count": 60,
+        "experiment_indexes_remaining": 0
+      },
+      "integrity_passed": 12,
+      "negative_passed": 9,
+      "active_history_ms": 0.006,
+      "positive_overlap_ms": 0.004,
+      "drop_probes": {
+        "invoice_duplicates": {
+          "indexes": [
+            "invoices_booking_id_idx",
+            "invoices_rental_id_idx"
+          ],
+          "no_cascade_needed": true,
+          "queries_identical": true,
+          "bytes_saved": 1236992
+        },
+        "detail_composites": {
+          "indexes": [
+            "equipment_rentals_allocation_id_allocation_type_key",
+            "equipment_assignments_allocation_id_allocation_type_key",
+            "equipment_maintenance_allocation_id_allocation_type_key"
+          ],
+          "no_cascade_needed": true,
+          "queries_identical": true,
+          "bytes_saved": 573440
+        }
+      },
+      "write_baseline_client_ms": 0.0685,
+      "write_history_index_client_ms": 0.07227
+    },
+    {
+      "profile": "geraete_1m",
+      "source": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/indexanalyse_warm_2026-12-05.json",
+      "source_sha256": "35f02929bb096e9baa70b1a50d92b4b7b8701a5f9fdcf616c4e48d97b7114e8e",
+      "benchmark_dir": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z",
+      "postgres_version": "PostgreSQL 17.11 (Debian 17.11-1.pgdg13+2) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "checks": {
+        "counts_unchanged": true,
+        "index_definitions_unchanged": true,
+        "original_index_count": 60,
+        "experiment_indexes_remaining": 0
+      },
+      "integrity_passed": 12,
+      "negative_passed": 9,
+      "active_history_ms": 0.005,
+      "positive_overlap_ms": 0.004,
+      "drop_probes": {
+        "invoice_duplicates": {
+          "indexes": [
+            "invoices_booking_id_idx",
+            "invoices_rental_id_idx"
+          ],
+          "no_cascade_needed": true,
+          "queries_identical": true,
+          "bytes_saved": 10166272
+        },
+        "detail_composites": {
+          "indexes": [
+            "equipment_rentals_allocation_id_allocation_type_key",
+            "equipment_assignments_allocation_id_allocation_type_key",
+            "equipment_maintenance_allocation_id_allocation_type_key"
+          ],
+          "no_cascade_needed": true,
+          "queries_identical": true,
+          "bytes_saved": 7659520
+        }
+      },
+      "write_baseline_client_ms": 0.07156,
+      "write_history_index_client_ms": 0.0769
+    },
+    {
+      "profile": "betrieb_100k_buchungen",
+      "source": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/indexanalyse_warm_2026-12-05.json",
+      "source_sha256": "e4a04afa0754218b3be8413e4bcf2847ebb365e9983045749bf530ccdae998e6",
+      "benchmark_dir": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z",
+      "postgres_version": "PostgreSQL 17.11 (Debian 17.11-1.pgdg13+2) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "checks": {
+        "counts_unchanged": true,
+        "index_definitions_unchanged": true,
+        "original_index_count": 60,
+        "experiment_indexes_remaining": 0
+      },
+      "integrity_passed": 12,
+      "negative_passed": 9,
+      "active_history_ms": 0.01,
+      "positive_overlap_ms": 0.003,
+      "drop_probes": {
+        "invoice_duplicates": {
+          "indexes": [
+            "invoices_booking_id_idx",
+            "invoices_rental_id_idx"
+          ],
+          "no_cascade_needed": true,
+          "queries_identical": true,
+          "bytes_saved": 2818048
+        },
+        "detail_composites": {
+          "indexes": [
+            "equipment_rentals_allocation_id_allocation_type_key",
+            "equipment_assignments_allocation_id_allocation_type_key",
+            "equipment_maintenance_allocation_id_allocation_type_key"
+          ],
+          "no_cascade_needed": true,
+          "queries_identical": true,
+          "bytes_saved": 573440
+        }
+      },
+      "write_baseline_client_ms": 0.06983,
+      "write_history_index_client_ms": 0.0741
+    }
+  ]
+}

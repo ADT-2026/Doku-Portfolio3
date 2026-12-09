@@ -1,0 +1,29 @@
+profil,abfrage,median_ms,p95_ms,ergebniszeilen,scans_letzte_messung
+standard_29k,Q1 Kundenhistorie,0.0925,0.09965,7,Seq Scan
+standard_29k,Q2 Kursbelegung,0.405,0.4301,50,Seq Scan
+standard_29k,Q3 Freie Geräte,0.148,0.159,50,Index Scan (equipment_pkey); Bitmap Heap Scan; Bitmap Index Scan (equipment_allocations_no_overlap)
+standard_29k,Q4 Offene Rechnungen,0.275,0.30205,100,Seq Scan
+standard_29k,Q5 Fakturierte Monatsbeträge,0.8795,0.93105,23,Seq Scan
+standard_29k,Q6 Lehrerkalender,0.0415,0.05109999999999999,100,Seq Scan
+standard_29k,Q7 Geräteüberschneidung,0.006,0.010099999999999994,0,Index Scan (equipment_allocations_no_overlap)
+geraete_100k,Q1 Kundenhistorie,0.094,0.105,7,Seq Scan
+geraete_100k,Q2 Kursbelegung,0.41,0.44029999999999997,50,Seq Scan
+geraete_100k,Q3 Freie Geräte,0.909,0.9430999999999999,50,Index Scan (equipment_pkey); Index Scan (equipment_allocations_equipment_id_idx)
+geraete_100k,Q4 Offene Rechnungen,0.6205,0.72315,100,Bitmap Heap Scan; Bitmap Index Scan (invoices_paid_at_due_at_idx)
+geraete_100k,Q5 Fakturierte Monatsbeträge,3.4125,3.5194,23,Seq Scan
+geraete_100k,Q6 Lehrerkalender,0.041,0.048549999999999996,100,Seq Scan
+geraete_100k,Q7 Geräteüberschneidung,0.007,0.01,0,Index Scan (equipment_allocations_no_overlap)
+betrieb_157k,Q1 Kundenhistorie,0.569,0.58655,11,Seq Scan
+betrieb_157k,Q2 Kursbelegung,2.4385000000000003,2.57075,50,Seq Scan
+betrieb_157k,Q3 Freie Geräte,1.1629999999999998,1.22505,50,Index Scan (equipment_pkey); Index Scan (equipment_allocations_equipment_id_idx)
+betrieb_157k,Q4 Offene Rechnungen,0.6815,0.7700499999999999,100,Bitmap Heap Scan; Bitmap Index Scan (invoices_paid_at_due_at_idx)
+betrieb_157k,Q5 Fakturierte Monatsbeträge,5.2215,5.2992,23,Seq Scan
+betrieb_157k,Q6 Lehrerkalender,0.032,0.03764999999999999,100,Index Scan (course_sessions_instructor_id_start_at_idx)
+betrieb_157k,Q7 Geräteüberschneidung,0.007,0.012,0,Index Scan (equipment_allocations_no_overlap)
+geraete_1m,Q1 Kundenhistorie,0.077,0.09649999999999997,7,Seq Scan
+geraete_1m,Q2 Kursbelegung,0.4125,0.6583499999999999,50,Seq Scan
+geraete_1m,Q3 Freie Geräte,0.9145000000000001,1.00085,50,Index Scan (equipment_pkey); Index Scan (equipment_allocations_equipment_id_idx)
+geraete_1m,Q4 Offene Rechnungen,5.802,6.3805,100,Bitmap Heap Scan; Bitmap Index Scan (invoices_paid_at_due_at_idx)
+geraete_1m,Q5 Fakturierte Monatsbeträge,20.000999999999998,20.68175,23,Seq Scan
+geraete_1m,Q6 Lehrerkalender,0.04,0.047,100,Seq Scan
+geraete_1m,Q7 Geräteüberschneidung,0.008,0.010099999999999994,0,Index Scan (equipment_allocations_no_overlap)

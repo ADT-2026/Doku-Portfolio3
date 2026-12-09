@@ -1,0 +1,2183 @@
+{
+  "stand": "2026-12-09",
+  "zweck": "Quellen für Doku 3, ausschließlich Verbesserungsteil",
+  "dateien": [
+    {
+      "datei": "Praesentation/TauchDB_Verbesserungen.html",
+      "quelle": "Praesentation/TauchDB_Verbesserungen.html",
+      "sha256_quelle": "8960319285b6cf05d6bf2eade5f258a4f3b92ff49c0d9e137c08e656cea38f0c",
+      "anpassung": "Nur Quellenlink zum Integrationsbericht auf die mitkopierte PDF geändert; Folieninhalt unverändert.",
+      "sha256_kopie": "9036f31d6da2c373bf97a79859de5462c755d432acc9798f807fe6d79f3071ae"
+    },
+    {
+      "datei": "Praesentation/Pruefung/benchmark_weitere_datenbankfunktionen.json",
+      "quelle": "Praesentation/Pruefung/benchmark_weitere_datenbankfunktionen.json",
+      "sha256_quelle": "1b514a082d261204aa4d8f6140ab79d1d55c45451193e6011920f9daacabd230",
+      "anpassung": null,
+      "sha256_kopie": "1b514a082d261204aa4d8f6140ab79d1d55c45451193e6011920f9daacabd230"
+    },
+    {
+      "datei": "Ergaenzende_Berichte/Portfolio3_Integrationsbericht_2026-12-02.pdf",
+      "quelle": "/Users/nikolaskeller/Downloads/Portfolio3_Integrationsbericht_2026-12-02.pdf",
+      "sha256_quelle": "8612c1a4f7f908dfa27bc7ae4439fc04f6aab41b06d5dd0c22784f49b8c26b1f",
+      "anpassung": null,
+      "sha256_kopie": "8612c1a4f7f908dfa27bc7ae4439fc04f6aab41b06d5dd0c22784f49b8c26b1f"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/Portfolio3_Benchmarkbericht_2026-12-02.md",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/Portfolio3_Benchmarkbericht_2026-12-02.md",
+      "sha256_quelle": "3044cddb3747f79b0898eca4aa6908f3eb4e7817ee2ee3279d7c686c7e17b68c",
+      "anpassung": null,
+      "sha256_kopie": "3044cddb3747f79b0898eca4aa6908f3eb4e7817ee2ee3279d7c686c7e17b68c"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/Portfolio3_Benchmarkbericht_2026-12-02.pdf",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/Portfolio3_Benchmarkbericht_2026-12-02.pdf",
+      "sha256_quelle": "ad67e9a9b4ea159a95a6f7c55cac809e645cfd696f6e9a5fb5b002459ae19db8",
+      "anpassung": null,
+      "sha256_kopie": "ad67e9a9b4ea159a95a6f7c55cac809e645cfd696f6e9a5fb5b002459ae19db8"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/README_PAKET.md",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/README_PAKET.md",
+      "sha256_quelle": "8ce6c850b4eaaff0f112c37fdd94a8367c09ed34ec509c0f1733331601a6deeb",
+      "anpassung": null,
+      "sha256_kopie": "8ce6c850b4eaaff0f112c37fdd94a8367c09ed34ec509c0f1733331601a6deeb"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/benchmark_queries.sql",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/benchmark_queries.sql",
+      "sha256_quelle": "1d81d80d3712d1269c26bdf5a638a6cb74c48ada6d7741d3e57eeb559a487ded",
+      "anpassung": null,
+      "sha256_kopie": "1d81d80d3712d1269c26bdf5a638a6cb74c48ada6d7741d3e57eeb559a487ded"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/benchmark_rohdaten.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/benchmark_rohdaten.json",
+      "sha256_quelle": "294adbaff9b56dcabe968976c24302adc1064a10e720fe03141099bbaca21192",
+      "anpassung": null,
+      "sha256_kopie": "294adbaff9b56dcabe968976c24302adc1064a10e720fe03141099bbaca21192"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/generator_reproducibility.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/generator_reproducibility.json",
+      "sha256_quelle": "030f72a81ff75f6ea3e0a787daf244aff5b76517567fb8f1a0cfd7243564529e",
+      "anpassung": null,
+      "sha256_kopie": "030f72a81ff75f6ea3e0a787daf244aff5b76517567fb8f1a0cfd7243564529e"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/integrity_checks.sql",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/integrity_checks.sql",
+      "sha256_quelle": "412a8ebdd4fbe8c250645eb5609d3514b8174c3f39f0bbf6772f830b30dba537",
+      "anpassung": null,
+      "sha256_kopie": "412a8ebdd4fbe8c250645eb5609d3514b8174c3f39f0bbf6772f830b30dba537"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/plots/history_aba.png",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/plots/history_aba.png",
+      "sha256_quelle": "dd34ce8f71c1b71e9f119f0bc31fb46d3521c35976f120c4f13e048a5bfa99a2",
+      "anpassung": null,
+      "sha256_kopie": "dd34ce8f71c1b71e9f119f0bc31fb46d3521c35976f120c4f13e048a5bfa99a2"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/plots/server_datenmix.png",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/plots/server_datenmix.png",
+      "sha256_quelle": "eb8bc0883eb665a5e7dcb581dc9b2bc4ba779fba71796bf88a12fd6c4772bea5",
+      "anpassung": null,
+      "sha256_kopie": "eb8bc0883eb665a5e7dcb581dc9b2bc4ba779fba71796bf88a12fd6c4772bea5"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/plots/vergleich_leseabfragen.png",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/plots/vergleich_leseabfragen.png",
+      "sha256_quelle": "66572e66ac2f23d8bc9497259ddb92b510de736a9a82b30195286f97fb6a1dd1",
+      "anpassung": null,
+      "sha256_kopie": "66572e66ac2f23d8bc9497259ddb92b510de736a9a82b30195286f97fb6a1dd1"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/python_generator_250k_profile/manifest.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/python_generator_250k_profile/manifest.json",
+      "sha256_quelle": "1c07c9dd20c52aa22b993da129ba960326dabe23407cf6f8732589f9eb197253",
+      "anpassung": null,
+      "sha256_kopie": "1c07c9dd20c52aa22b993da129ba960326dabe23407cf6f8732589f9eb197253"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/python_generator_250k_profile/offline_validation.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket_2026-12-02 (1)/python_generator_250k_profile/offline_validation.json",
+      "sha256_quelle": "06bc3b43ee716845718b5f4afec1d0b0cb22c1a058032150f561ae0c235b07ae",
+      "anpassung": null,
+      "sha256_kopie": "06bc3b43ee716845718b5f4afec1d0b0cb22c1a058032150f561ae0c235b07ae"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/README_PAKET.md",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/README_PAKET.md",
+      "sha256_quelle": "b8dc55bf96c180584aaa42bc56a0063b3ea2c05ac693b7a76ca74f08e797b2d3",
+      "anpassung": null,
+      "sha256_kopie": "b8dc55bf96c180584aaa42bc56a0063b3ea2c05ac693b7a76ca74f08e797b2d3"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/TauchDB_Portfolio3_Performancebericht.md",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/TauchDB_Portfolio3_Performancebericht.md",
+      "sha256_quelle": "d7d3c6276531ef203025d80f8f47acd1ea6d0b7a9987ba7063bf41e340162686",
+      "anpassung": null,
+      "sha256_kopie": "d7d3c6276531ef203025d80f8f47acd1ea6d0b7a9987ba7063bf41e340162686"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/TauchDB_Portfolio3_Performancebericht.pdf",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/TauchDB_Portfolio3_Performancebericht.pdf",
+      "sha256_quelle": "7e0a6c95866adcbb49eb25926426ddc664d5959d4efcabfe9af760a86dc6ceb5",
+      "anpassung": null,
+      "sha256_kopie": "7e0a6c95866adcbb49eb25926426ddc664d5959d4efcabfe9af760a86dc6ceb5"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/dataset_audit.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/dataset_audit.json",
+      "sha256_quelle": "e1c11113c024e8f46c7d62fe24be70f43688fc2f4275b2226fdd489c01412367",
+      "anpassung": null,
+      "sha256_kopie": "e1c11113c024e8f46c7d62fe24be70f43688fc2f4275b2226fdd489c01412367"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/generation_repeat_results.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/generation_repeat_results.json",
+      "sha256_quelle": "df28b38e04e65e37c949e82fe653d0b0c66000dae67ede4fcdbd5434a5328381",
+      "anpassung": null,
+      "sha256_kopie": "df28b38e04e65e37c949e82fe653d0b0c66000dae67ede4fcdbd5434a5328381"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/reproducibility.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/reproducibility.json",
+      "sha256_quelle": "14cb7e292499ab13d6eb30ab12371a29f1f87979c0794037d69852e72b9ed8fd",
+      "anpassung": null,
+      "sha256_kopie": "14cb7e292499ab13d6eb30ab12371a29f1f87979c0794037d69852e72b9ed8fd"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/plots/generator_laufzeiten.png",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/plots/generator_laufzeiten.png",
+      "sha256_quelle": "83eaab31097a8187f8d87f9ff781e3f1694850fd7b5207bc5ac246ad495204c9",
+      "anpassung": null,
+      "sha256_kopie": "83eaab31097a8187f8d87f9ff781e3f1694850fd7b5207bc5ac246ad495204c9"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/plots/instructor_nutzung.png",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/plots/instructor_nutzung.png",
+      "sha256_quelle": "cb13e2a64a5bed659bc870b8c879fabee87a887ef9d956c7928f987a380fd406",
+      "anpassung": null,
+      "sha256_kopie": "cb13e2a64a5bed659bc870b8c879fabee87a887ef9d956c7928f987a380fd406"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/plots/lastprofil_anteile.png",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/plots/lastprofil_anteile.png",
+      "sha256_quelle": "037f4754606f1f0b1dfb7dcd4d481c847b2b8802726b1a55b0dce6a0244c193a",
+      "anpassung": null,
+      "sha256_kopie": "037f4754606f1f0b1dfb7dcd4d481c847b2b8802726b1a55b0dce6a0244c193a"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/betrieb_157k/csv_sha256.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/betrieb_157k/csv_sha256.json",
+      "sha256_quelle": "6ee9f1c633d959d54dac5698014e33581be7c75e112cc416816b6aa14dbf8fcf",
+      "anpassung": null,
+      "sha256_kopie": "6ee9f1c633d959d54dac5698014e33581be7c75e112cc416816b6aa14dbf8fcf"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/betrieb_157k/manifest.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/betrieb_157k/manifest.json",
+      "sha256_quelle": "833a3da95d23f8215d965dfcb499306d33c02428d4b8ff0d1189648f11adc2c8",
+      "anpassung": null,
+      "sha256_kopie": "833a3da95d23f8215d965dfcb499306d33c02428d4b8ff0d1189648f11adc2c8"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/betrieb_157k/offline_validation.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/betrieb_157k/offline_validation.json",
+      "sha256_quelle": "b3e285fd7441b28247915fae7661e8919f38b5972c98ca3299cc8c1b347cbbbe",
+      "anpassung": null,
+      "sha256_kopie": "b3e285fd7441b28247915fae7661e8919f38b5972c98ca3299cc8c1b347cbbbe"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_100k/csv_sha256.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_100k/csv_sha256.json",
+      "sha256_quelle": "40fb103822c6d84d015d773b24c0b61edb8690127f6aba9f2cb9f0871dcf42bc",
+      "anpassung": null,
+      "sha256_kopie": "40fb103822c6d84d015d773b24c0b61edb8690127f6aba9f2cb9f0871dcf42bc"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_100k/manifest.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_100k/manifest.json",
+      "sha256_quelle": "a35744b2c3184bb15f273bd92dc973a2fd25d38d25175c81345122b67c4fbce1",
+      "anpassung": null,
+      "sha256_kopie": "a35744b2c3184bb15f273bd92dc973a2fd25d38d25175c81345122b67c4fbce1"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_100k/offline_validation.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_100k/offline_validation.json",
+      "sha256_quelle": "ae9de03562d804b593317d775526098cd859fe43cf601c262634c0806166b56f",
+      "anpassung": null,
+      "sha256_kopie": "ae9de03562d804b593317d775526098cd859fe43cf601c262634c0806166b56f"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_1m/csv_sha256.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_1m/csv_sha256.json",
+      "sha256_quelle": "10c58adbc1bed30c9f0ddceaebdc48fd958fba39965721e9623cd16fa5a33e48",
+      "anpassung": null,
+      "sha256_kopie": "10c58adbc1bed30c9f0ddceaebdc48fd958fba39965721e9623cd16fa5a33e48"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_1m/manifest.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_1m/manifest.json",
+      "sha256_quelle": "c56075fdd5f68e3764e3695e81729180ffabcc9170252929d64fd42339a3f675",
+      "anpassung": null,
+      "sha256_kopie": "c56075fdd5f68e3764e3695e81729180ffabcc9170252929d64fd42339a3f675"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_1m/offline_validation.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/geraete_1m/offline_validation.json",
+      "sha256_quelle": "202637b463a245801e5f1dbe48fb08a8f00ada96338638e10728a45d4b6413b0",
+      "anpassung": null,
+      "sha256_kopie": "202637b463a245801e5f1dbe48fb08a8f00ada96338638e10728a45d4b6413b0"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/kleiner_datensatz_error.txt",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/kleiner_datensatz_error.txt",
+      "sha256_quelle": "c0053ef2b7964f5ea2b16d89c0a78b9492fadac32df0fb2e0ac57eb41eb3145e",
+      "anpassung": null,
+      "sha256_kopie": "c0053ef2b7964f5ea2b16d89c0a78b9492fadac32df0fb2e0ac57eb41eb3145e"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/seed99_standard/csv_sha256.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/seed99_standard/csv_sha256.json",
+      "sha256_quelle": "4879d78a1f3851c1acc0f615f82ac564dcafe942ddb0de68e9b97d8c12fcf1e1",
+      "anpassung": null,
+      "sha256_kopie": "4879d78a1f3851c1acc0f615f82ac564dcafe942ddb0de68e9b97d8c12fcf1e1"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/seed99_standard/manifest.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/seed99_standard/manifest.json",
+      "sha256_quelle": "b26acbf701bf865e3c2080eb255206a495659ca72a3a2f20b151f77e349f77b9",
+      "anpassung": null,
+      "sha256_kopie": "b26acbf701bf865e3c2080eb255206a495659ca72a3a2f20b151f77e349f77b9"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/seed99_standard/offline_validation.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/seed99_standard/offline_validation.json",
+      "sha256_quelle": "1c7dc83416d905f0b8127a84446696bd373ec4396b5330ee24b891ffb304ca50",
+      "anpassung": null,
+      "sha256_kopie": "1c7dc83416d905f0b8127a84446696bd373ec4396b5330ee24b891ffb304ca50"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/standard_29k/csv_sha256.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/standard_29k/csv_sha256.json",
+      "sha256_quelle": "bbf54069d02e20d7d78c2c5b5c18a8a19ed6f9ca11803ddc582801b31b5cb92c",
+      "anpassung": null,
+      "sha256_kopie": "bbf54069d02e20d7d78c2c5b5c18a8a19ed6f9ca11803ddc582801b31b5cb92c"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/standard_29k/manifest.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/standard_29k/manifest.json",
+      "sha256_quelle": "84bded6d3dfdb52e39a626a01221af29c5c9cfb66042076326ec4f89f3a03c44",
+      "anpassung": null,
+      "sha256_kopie": "84bded6d3dfdb52e39a626a01221af29c5c9cfb66042076326ec4f89f3a03c44"
+    },
+    {
+      "datei": "TauchDB_Portfolio3_Analysepaket/Nachweise/standard_29k/offline_validation.json",
+      "quelle": "TauchDB_Portfolio3_Analysepaket/Nachweise/standard_29k/offline_validation.json",
+      "sha256_quelle": "b8fd7d64a9bbb5c4342a931c07d6a196c94f88e843c761237a8485a6fa6bf7e5",
+      "anpassung": null,
+      "sha256_kopie": "b8fd7d64a9bbb5c4342a931c07d6a196c94f88e843c761237a8485a6fa6bf7e5"
+    },
+    {
+      "datei": "TauchDB/analysen/indexanalyse_2026-12-05/INDEXANALYSE.md",
+      "quelle": "TauchDB/analysen/indexanalyse_2026-12-05/INDEXANALYSE.md",
+      "sha256_quelle": "9fd768e3e89061bcacd196d542f5632c9d241f53c0a8e5b9ba4e4ffb73dc6105",
+      "anpassung": null,
+      "sha256_kopie": "9fd768e3e89061bcacd196d542f5632c9d241f53c0a8e5b9ba4e4ffb73dc6105"
+    },
+    {
+      "datei": "TauchDB/analysen/indexanalyse_2026-12-05/TauchDB_Indexentscheidung_2026-12-05.docx",
+      "quelle": "TauchDB/analysen/indexanalyse_2026-12-05/TauchDB_Indexentscheidung_2026-12-05.docx",
+      "sha256_quelle": "1f5c8ef9b913eba4eac615d19f86a89923573a5d9e23191a290a1c416df967f9",
+      "anpassung": null,
+      "sha256_kopie": "1f5c8ef9b913eba4eac615d19f86a89923573a5d9e23191a290a1c416df967f9"
+    },
+    {
+      "datei": "TauchDB/analysen/indexanalyse_2026-12-05/entscheidung_erstellen.py",
+      "quelle": "TauchDB/analysen/indexanalyse_2026-12-05/entscheidung_erstellen.py",
+      "sha256_quelle": "d2e0168e7945140c15c1e31666e0f236d3c69305ee9f2fd8db1a54aa5a02523f",
+      "anpassung": null,
+      "sha256_kopie": "d2e0168e7945140c15c1e31666e0f236d3c69305ee9f2fd8db1a54aa5a02523f"
+    },
+    {
+      "datei": "TauchDB/analysen/indexanalyse_2026-12-05/indexkosten.csv",
+      "quelle": "TauchDB/analysen/indexanalyse_2026-12-05/indexkosten.csv",
+      "sha256_quelle": "ccc1147a12a9332d6bcc22d3339ca68c2b41ad08618e82e6090f67b4434550d9",
+      "anpassung": null,
+      "sha256_kopie": "ccc1147a12a9332d6bcc22d3339ca68c2b41ad08618e82e6090f67b4434550d9"
+    },
+    {
+      "datei": "TauchDB/analysen/indexanalyse_2026-12-05/indexnutzen.png",
+      "quelle": "TauchDB/analysen/indexanalyse_2026-12-05/indexnutzen.png",
+      "sha256_quelle": "45226923b41a7e9d77d95179e0b8e8966048f3ac2e4afa293839550817e466b1",
+      "anpassung": null,
+      "sha256_kopie": "45226923b41a7e9d77d95179e0b8e8966048f3ac2e4afa293839550817e466b1"
+    },
+    {
+      "datei": "TauchDB/analysen/indexanalyse_2026-12-05/indexnutzen.svg",
+      "quelle": "TauchDB/analysen/indexanalyse_2026-12-05/indexnutzen.svg",
+      "sha256_quelle": "c16ccf4e862e155ffef524d2b344e1943f0bb9cd79639cd740ffc73510305e24",
+      "anpassung": null,
+      "sha256_kopie": "c16ccf4e862e155ffef524d2b344e1943f0bb9cd79639cd740ffc73510305e24"
+    },
+    {
+      "datei": "TauchDB/analysen/indexanalyse_2026-12-05/messwerte.csv",
+      "quelle": "TauchDB/analysen/indexanalyse_2026-12-05/messwerte.csv",
+      "sha256_quelle": "17c13f9c56fa340f51d2ab196e76c106d5a2b93980ee2fa34b7280386d720086",
+      "anpassung": null,
+      "sha256_kopie": "17c13f9c56fa340f51d2ab196e76c106d5a2b93980ee2fa34b7280386d720086"
+    },
+    {
+      "datei": "TauchDB/analysen/indexanalyse_2026-12-05/nachweise.json",
+      "quelle": "TauchDB/analysen/indexanalyse_2026-12-05/nachweise.json",
+      "sha256_quelle": "c11e4f046bc4674e9c02b955f2f47fa14f90ddf1dba5fad0269607991cf609d0",
+      "anpassung": null,
+      "sha256_kopie": "c11e4f046bc4674e9c02b955f2f47fa14f90ddf1dba5fad0269607991cf609d0"
+    },
+    {
+      "datei": "TauchDB/analysen/indexanalyse_2026-12-05/plot.py",
+      "quelle": "TauchDB/analysen/indexanalyse_2026-12-05/plot.py",
+      "sha256_quelle": "22e8c198bad5ec7c60c8ebd747619bf6e023e806b568a99b515d693942c6c063",
+      "anpassung": null,
+      "sha256_kopie": "22e8c198bad5ec7c60c8ebd747619bf6e023e806b568a99b515d693942c6c063"
+    },
+    {
+      "datei": "TauchDB/db/prisma/migrations/20261109154332_init/migration.sql",
+      "quelle": "TauchDB/db/prisma/migrations/20261109154332_init/migration.sql",
+      "sha256_quelle": "aed324920755d3561579edb4afdd386231c7a33d94ddda054e5df96436008506",
+      "anpassung": null,
+      "sha256_kopie": "aed324920755d3561579edb4afdd386231c7a33d94ddda054e5df96436008506"
+    },
+    {
+      "datei": "TauchDB/db/prisma/migrations/20261109154333_constraints/migration.sql",
+      "quelle": "TauchDB/db/prisma/migrations/20261109154333_constraints/migration.sql",
+      "sha256_quelle": "5b2c56cb25b6801db1929473e126838a988b0c968b99aa600446851af75fc8f5",
+      "anpassung": null,
+      "sha256_kopie": "5b2c56cb25b6801db1929473e126838a988b0c968b99aa600446851af75fc8f5"
+    },
+    {
+      "datei": "TauchDB/db/prisma/migrations/20261207180000_optimise_workload_indexes/migration.sql",
+      "quelle": "TauchDB/db/prisma/migrations/20261207180000_optimise_workload_indexes/migration.sql",
+      "sha256_quelle": "8cc38feace92bc208db8bbca50c8117205a23f8bb7fd2aa8d4dbf60e57881151",
+      "anpassung": null,
+      "sha256_kopie": "8cc38feace92bc208db8bbca50c8117205a23f8bb7fd2aa8d4dbf60e57881151"
+    },
+    {
+      "datei": "TauchDB/db/prisma/migrations/migration_lock.toml",
+      "quelle": "TauchDB/db/prisma/migrations/migration_lock.toml",
+      "sha256_quelle": "99836963713b4f5b269ad49af0ed3d7b0b2e336115c2f92dc9ac683d139d0900",
+      "anpassung": null,
+      "sha256_kopie": "99836963713b4f5b269ad49af0ed3d7b0b2e336115c2f92dc9ac683d139d0900"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/README.md",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/README.md",
+      "sha256_quelle": "288aade91a1645b86bb92354893f7f6d6d9c3ce7454e9b06336c38dc25a12c61",
+      "anpassung": null,
+      "sha256_kopie": "288aade91a1645b86bb92354893f7f6d6d9c3ce7454e9b06336c38dc25a12c61"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/TESTMATRIX.md",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/TESTMATRIX.md",
+      "sha256_quelle": "a748723a35e0035b655bfb19b8c7165218a9c1818964a21c10fa5b269b8a81e9",
+      "anpassung": null,
+      "sha256_kopie": "a748723a35e0035b655bfb19b8c7165218a9c1818964a21c10fa5b269b8a81e9"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/VALIDIERUNGSSTATUS.md",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/VALIDIERUNGSSTATUS.md",
+      "sha256_quelle": "74eeea32cdf89fe6eb068cc7db16d1f0e4e68f11f9e4a804fdbbb903589d5dac",
+      "anpassung": null,
+      "sha256_kopie": "74eeea32cdf89fe6eb068cc7db16d1f0e4e68f11f9e4a804fdbbb903589d5dac"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/TEAM_AUFTEILUNG_3MIN.md",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/TEAM_AUFTEILUNG_3MIN.md",
+      "sha256_quelle": "67244f836ccb02591ab533deb13037f164290dacc49b53787cc2966afba110be",
+      "anpassung": null,
+      "sha256_kopie": "67244f836ccb02591ab533deb13037f164290dacc49b53787cc2966afba110be"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/00_schema_original.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/00_schema_original.sql",
+      "sha256_quelle": "ad8039c12a4e2f044dff4ee55e19ac4dd4ba44568fafd0db93bb7046e97d2ec8",
+      "anpassung": null,
+      "sha256_kopie": "ad8039c12a4e2f044dff4ee55e19ac4dd4ba44568fafd0db93bb7046e97d2ec8"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/02_integritaet_original.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/02_integritaet_original.sql",
+      "sha256_quelle": "ce1d15898cee603ac2ea98008cfb830e3fc2e072b70a2544b6d14b534a5f1dc3",
+      "anpassung": null,
+      "sha256_kopie": "ce1d15898cee603ac2ea98008cfb830e3fc2e072b70a2544b6d14b534a5f1dc3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/03_datenprofil_original.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/03_datenprofil_original.sql",
+      "sha256_quelle": "d4b963178a1271a8d60029e7dcaa813395c89af7f7365ccae8cace45fa74749d",
+      "anpassung": null,
+      "sha256_kopie": "d4b963178a1271a8d60029e7dcaa813395c89af7f7365ccae8cace45fa74749d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/04_indexinventar_original.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/04_indexinventar_original.sql",
+      "sha256_quelle": "493a9246d7996c0f072e3b01d5b3f83a8ca79eb18bddb6cf6594d2d0b4becaf1",
+      "anpassung": null,
+      "sha256_kopie": "493a9246d7996c0f072e3b01d5b3f83a8ca79eb18bddb6cf6594d2d0b4becaf1"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/05_workload_beispiel_standard.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/05_workload_beispiel_standard.sql",
+      "sha256_quelle": "16066e84360f093909af75bfe70be983ec439c2d453e3c1c3c08358a38a3408b",
+      "anpassung": null,
+      "sha256_kopie": "16066e84360f093909af75bfe70be983ec439c2d453e3c1c3c08358a38a3408b"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/06_ausfuehrungsplaene_beispiel_standard.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/06_ausfuehrungsplaene_beispiel_standard.sql",
+      "sha256_quelle": "1c80b9e3c1162724af24ed3c4457cabe49d957ad1f59f4a9fb3594969fc7e342",
+      "anpassung": null,
+      "sha256_kopie": "1c80b9e3c1162724af24ed3c4457cabe49d957ad1f59f4a9fb3594969fc7e342"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/07_indexvergleich_beispiel_standard.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/07_indexvergleich_beispiel_standard.sql",
+      "sha256_quelle": "ce8b3a142f7b7b3316ffd56f34535ec74eef7ca2121dc042313a2534cd924b23",
+      "anpassung": null,
+      "sha256_kopie": "ce8b3a142f7b7b3316ffd56f34535ec74eef7ca2121dc042313a2534cd924b23"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/08_schreibtest_beispiel_standard.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/08_schreibtest_beispiel_standard.sql",
+      "sha256_quelle": "d366f0d542b36b9eeb6d6fc372ba0ca3441ad683d15049774667a8b4cda19c37",
+      "anpassung": null,
+      "sha256_kopie": "d366f0d542b36b9eeb6d6fc372ba0ca3441ad683d15049774667a8b4cda19c37"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/09_geraetekonflikt_beispiel.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/09_geraetekonflikt_beispiel.sql",
+      "sha256_quelle": "fb928bc75a7bb23baffd1d4c957757c8ef655fef4871f9a036688ac82a4eccd5",
+      "anpassung": null,
+      "sha256_kopie": "fb928bc75a7bb23baffd1d4c957757c8ef655fef4871f9a036688ac82a4eccd5"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/10_kurs_rewrite_vergleich_psql.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/10_kurs_rewrite_vergleich_psql.sql",
+      "sha256_quelle": "1d266fe5af95b200641eb36f9f216a45dd5a3b9d87dbcb2ed053a72fe78a57a4",
+      "anpassung": null,
+      "sha256_kopie": "1d266fe5af95b200641eb36f9f216a45dd5a3b9d87dbcb2ed053a72fe78a57a4"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/11_ausruestung_intervalle_vergleich.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/11_ausruestung_intervalle_vergleich.sql",
+      "sha256_quelle": "e84fdbeb97ca58b58f5bae7a527cc1ec6a7cf26d29e3578cf43e318e37a72e5f",
+      "anpassung": null,
+      "sha256_kopie": "e84fdbeb97ca58b58f5bae7a527cc1ec6a7cf26d29e3578cf43e318e37a72e5f"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/12_redundante_indexanalyse.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/12_redundante_indexanalyse.sql",
+      "sha256_quelle": "e9bf5f9d95ecb4aad73e6487d6a086d1a3c9e0c599c2594da12d74b14d67ad6f",
+      "anpassung": null,
+      "sha256_kopie": "e9bf5f9d95ecb4aad73e6487d6a086d1a3c9e0c599c2594da12d74b14d67ad6f"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/13_db_groessen_und_indexnutzung.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/13_db_groessen_und_indexnutzung.sql",
+      "sha256_quelle": "2f8f3c31ec4eba85fdbc6321c8d9b3ee6e57805bcdebd84382706c61dda27405",
+      "anpassung": null,
+      "sha256_kopie": "2f8f3c31ec4eba85fdbc6321c8d9b3ee6e57805bcdebd84382706c61dda27405"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/14_weitere_konsistenzpruefungen.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/14_weitere_konsistenzpruefungen.sql",
+      "sha256_quelle": "a761713cc05c8437abc25d684af80b326138dd6295afb1586e338b808ea4c3d4",
+      "anpassung": null,
+      "sha256_kopie": "a761713cc05c8437abc25d684af80b326138dd6295afb1586e338b808ea4c3d4"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N01_duplicate_customer_email.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N01_duplicate_customer_email.sql",
+      "sha256_quelle": "db04e12c2119c0b3af62511b8a2897bf1e82daa75193f7a26865491306fe95ba",
+      "anpassung": null,
+      "sha256_kopie": "db04e12c2119c0b3af62511b8a2897bf1e82daa75193f7a26865491306fe95ba"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N02_invalid_course_price.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N02_invalid_course_price.sql",
+      "sha256_quelle": "cc1d0011ed84d075fe20010dc5f2717c9d5ca831f3c1ceaf83a76b56ed530de2",
+      "anpassung": null,
+      "sha256_kopie": "cc1d0011ed84d075fe20010dc5f2717c9d5ca831f3c1ceaf83a76b56ed530de2"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N03_invalid_invoice_source.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N03_invalid_invoice_source.sql",
+      "sha256_quelle": "aa9cc5c6f0dd64fe8aa2228f136f2d56b761fd6204a3d4834f40f00abe99e4eb",
+      "anpassung": null,
+      "sha256_kopie": "aa9cc5c6f0dd64fe8aa2228f136f2d56b761fd6204a3d4834f40f00abe99e4eb"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N04_missing_allocation_detail.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N04_missing_allocation_detail.sql",
+      "sha256_quelle": "2435380630e1769fca81d70bceca7cdd84bb09b821d533f8495dc6987a139525",
+      "anpassung": null,
+      "sha256_kopie": "2435380630e1769fca81d70bceca7cdd84bb09b821d533f8495dc6987a139525"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N05_duplicate_active_booking.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N05_duplicate_active_booking.sql",
+      "sha256_quelle": "d0554e36873045f2374b4974b2c01a87c94cbed6638de3a7f87e7eca2cb5886b",
+      "anpassung": null,
+      "sha256_kopie": "d0554e36873045f2374b4974b2c01a87c94cbed6638de3a7f87e7eca2cb5886b"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N06_overlapping_equipment.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N06_overlapping_equipment.sql",
+      "sha256_quelle": "0db6297af867fcbf7e226fca3d7a6866ae5d696e0dc354dc9c49126b69f73ef1",
+      "anpassung": null,
+      "sha256_kopie": "0db6297af867fcbf7e226fca3d7a6866ae5d696e0dc354dc9c49126b69f73ef1"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N07_invoice_wrong_customer.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N07_invoice_wrong_customer.sql",
+      "sha256_quelle": "cc9942c22b7d6a4db7562a188167788d28e825c034ced3ec24bb97c9cf9b526f",
+      "anpassung": null,
+      "sha256_kopie": "cc9942c22b7d6a4db7562a188167788d28e825c034ced3ec24bb97c9cf9b526f"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N08_overlapping_customer_certification.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N08_overlapping_customer_certification.sql",
+      "sha256_quelle": "19e3f0fcedb68635e2b9f37e527332b7ce9cb3d74937d8c653277525864aa53f",
+      "anpassung": null,
+      "sha256_kopie": "19e3f0fcedb68635e2b9f37e527332b7ce9cb3d74937d8c653277525864aa53f"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N09_instructor_cross_type_overlap.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/sql/negativ/N09_instructor_cross_type_overlap.sql",
+      "sha256_quelle": "3da20db9d90588f5abdecf57b09d9c4c57e3ddd20b48e2d30bee0ef60f41feb3",
+      "anpassung": null,
+      "sha256_kopie": "3da20db9d90588f5abdecf57b09d9c4c57e3ddd20b48e2d30bee0ef60f41feb3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/reference/README.md",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/reference/README.md",
+      "sha256_quelle": "c6f383603fdc9eb9f9cb1d661703effd10b89c0d7c1d451b993b099fdc8c5158",
+      "anpassung": null,
+      "sha256_kopie": "c6f383603fdc9eb9f9cb1d661703effd10b89c0d7c1d451b993b099fdc8c5158"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/reference/original_lokal_auswertung_2026-12-02.md",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/reference/original_lokal_auswertung_2026-12-02.md",
+      "sha256_quelle": "11c602ef681e847cc2d8264e61605ae32420ec92b9568b9e1d7167c961aaad14",
+      "anpassung": null,
+      "sha256_kopie": "11c602ef681e847cc2d8264e61605ae32420ec92b9568b9e1d7167c961aaad14"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/reference/original_lokal_indexvergleich_2026-12-02.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/reference/original_lokal_indexvergleich_2026-12-02.csv",
+      "sha256_quelle": "71ed4c617271674f90f7929b15c636963bff203fbcc8c658f3182995d70d68df",
+      "anpassung": null,
+      "sha256_kopie": "71ed4c617271674f90f7929b15c636963bff203fbcc8c658f3182995d70d68df"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/reference/original_lokal_lesezeiten_2026-12-02.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/reference/original_lokal_lesezeiten_2026-12-02.csv",
+      "sha256_quelle": "ede981e1d86ed181c600c71c4e8a42e5dab7647e05f26f66cdf2dc062911c850",
+      "anpassung": null,
+      "sha256_kopie": "ede981e1d86ed181c600c71c4e8a42e5dab7647e05f26f66cdf2dc062911c850"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/audit_after_validation.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/audit_after_validation.json",
+      "sha256_quelle": "fb74e8f39920a85a5a4c3bc6495962d055f5ba3474e477e87ede9de27649ab97",
+      "anpassung": null,
+      "sha256_kopie": "fb74e8f39920a85a5a4c3bc6495962d055f5ba3474e477e87ede9de27649ab97"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/KURZBERICHT.md",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/KURZBERICHT.md",
+      "sha256_quelle": "f64978b5482501d095e075b29a34dc2434f88d5bde2a282cb434c74582fe805d",
+      "anpassung": null,
+      "sha256_kopie": "f64978b5482501d095e075b29a34dc2434f88d5bde2a282cb434c74582fe805d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q01_customer_history.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q01_customer_history.sql",
+      "sha256_quelle": "7f73d1327a4784ce4ab22000463e5d35878a62f4e964a39b7eb0827047954b8d",
+      "anpassung": null,
+      "sha256_kopie": "7f73d1327a4784ce4ab22000463e5d35878a62f4e964a39b7eb0827047954b8d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q02_upcoming_sessions_capacity.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q02_upcoming_sessions_capacity.sql",
+      "sha256_quelle": "932082a6cbe17ba71a7d03e7f13c438d19ebd7db5c522993ccbc8c04a92039aa",
+      "anpassung": null,
+      "sha256_kopie": "932082a6cbe17ba71a7d03e7f13c438d19ebd7db5c522993ccbc8c04a92039aa"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q03_available_equipment.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q03_available_equipment.sql",
+      "sha256_quelle": "5ac24fccbb4a0fd0912b208967a2ab1dcf29eff08d704859f799879e1e140e0c",
+      "anpassung": null,
+      "sha256_kopie": "5ac24fccbb4a0fd0912b208967a2ab1dcf29eff08d704859f799879e1e140e0c"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q04_unpaid_overdue_invoices.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q04_unpaid_overdue_invoices.sql",
+      "sha256_quelle": "1576bc8d1dd80e52da5a1e8dd928e41768b6fb69169862e816a46961bebb0e93",
+      "anpassung": null,
+      "sha256_kopie": "1576bc8d1dd80e52da5a1e8dd928e41768b6fb69169862e816a46961bebb0e93"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q05_monthly_revenue.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q05_monthly_revenue.sql",
+      "sha256_quelle": "142308753c471ed51727907dc748a632aa82a738c7c604b3ac19d98db56e0a82",
+      "anpassung": null,
+      "sha256_kopie": "142308753c471ed51727907dc748a632aa82a738c7c604b3ac19d98db56e0a82"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q06_instructor_schedule.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q06_instructor_schedule.sql",
+      "sha256_quelle": "b8e9282c5cac2a36b768dab0a086762b634ed272c544da537bdfe5f5e7a864c4",
+      "anpassung": null,
+      "sha256_kopie": "b8e9282c5cac2a36b768dab0a086762b634ed272c544da537bdfe5f5e7a864c4"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q07_equipment_allocation_overlap.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/Q07_equipment_allocation_overlap.sql",
+      "sha256_quelle": "358f0fc91bc6a988b2acb92a1b2345595a613962b98abc646d8aaa90525fa71e",
+      "anpassung": null,
+      "sha256_kopie": "358f0fc91bc6a988b2acb92a1b2345595a613962b98abc646d8aaa90525fa71e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/audit_after_benchmark.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/audit_after_benchmark.json",
+      "sha256_quelle": "e1dfebc136dd01c8bf2c38bf7e0cc4b7b07bdc93b5589ca7d87c8bf19f803fbe",
+      "anpassung": null,
+      "sha256_kopie": "e1dfebc136dd01c8bf2c38bf7e0cc4b7b07bdc93b5589ca7d87c8bf19f803fbe"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/benchmark_round_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/benchmark_round_1.log",
+      "sha256_quelle": "2d1283faeeb244fd1c8cd9a2401f715d33066e38d768c8eead89e3106502d241",
+      "anpassung": null,
+      "sha256_kopie": "2d1283faeeb244fd1c8cd9a2401f715d33066e38d768c8eead89e3106502d241"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/benchmark_round_2.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/benchmark_round_2.log",
+      "sha256_quelle": "0a0538c561767a2426abdab82d1acb806964bf9003a5da6c1b977c82590a3c3b",
+      "anpassung": null,
+      "sha256_kopie": "0a0538c561767a2426abdab82d1acb806964bf9003a5da6c1b977c82590a3c3b"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/benchmark_round_3.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/benchmark_round_3.log",
+      "sha256_quelle": "4f5049980dbde808b36bb46fcb0c46aa39b3005d852ebf5c93f398a1dfb5956e",
+      "anpassung": null,
+      "sha256_kopie": "4f5049980dbde808b36bb46fcb0c46aa39b3005d852ebf5c93f398a1dfb5956e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/extra_query_rewrites_and_aba.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/extra_query_rewrites_and_aba.json",
+      "sha256_quelle": "8c29384b25046f96c22f7285d89725931039ecd6d6ee2ebf0019eb65c89a6e04",
+      "anpassung": null,
+      "sha256_kopie": "8c29384b25046f96c22f7285d89725931039ecd6d6ee2ebf0019eb65c89a6e04"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/pg_benchmark_round_1.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/pg_benchmark_round_1.json",
+      "sha256_quelle": "3de7e07fa57828cc3842e70f8077a71363a87a508271a9161dfacb1c4b4e81be",
+      "anpassung": null,
+      "sha256_kopie": "3de7e07fa57828cc3842e70f8077a71363a87a508271a9161dfacb1c4b4e81be"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/pg_benchmark_round_2.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/pg_benchmark_round_2.json",
+      "sha256_quelle": "a3d109ae8e8c3effd4737dae01a4743b83aa7930d619e01ccadef64733cd1558",
+      "anpassung": null,
+      "sha256_kopie": "a3d109ae8e8c3effd4737dae01a4743b83aa7930d619e01ccadef64733cd1558"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/pg_benchmark_round_3.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/pg_benchmark_round_3.json",
+      "sha256_quelle": "f8173dd0f1ad99a76ecc85d8724cfa3f820a13db204d96d7d6684f96fc7d340d",
+      "anpassung": null,
+      "sha256_kopie": "f8173dd0f1ad99a76ecc85d8724cfa3f820a13db204d96d7d6684f96fc7d340d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/summary.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/summary.csv",
+      "sha256_quelle": "992bc250ad72a888ca26340b9867e9cd6a5e64dfb8b6674cb5eae9af6889f510",
+      "anpassung": null,
+      "sha256_kopie": "992bc250ad72a888ca26340b9867e9cd6a5e64dfb8b6674cb5eae9af6889f510"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/data_profile.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/data_profile.json",
+      "sha256_quelle": "b44e6f2977ff1dfc3b47e812dcabe069bc8c958d2602b423f9662c9e6c7664f1",
+      "anpassung": null,
+      "sha256_kopie": "b44e6f2977ff1dfc3b47e812dcabe069bc8c958d2602b423f9662c9e6c7664f1"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/generator.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/generator.log",
+      "sha256_quelle": "accdd6c7231e0de4a4288216d78c7a1086b23d63bb4599e777f3c2ebeb7d2541",
+      "anpassung": null,
+      "sha256_kopie": "accdd6c7231e0de4a4288216d78c7a1086b23d63bb4599e777f3c2ebeb7d2541"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/indexanalyse_warm_2026-12-05.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/indexanalyse_warm_2026-12-05.json",
+      "sha256_quelle": "e4a04afa0754218b3be8413e4bcf2847ebb365e9983045749bf530ccdae998e6",
+      "anpassung": null,
+      "sha256_kopie": "e4a04afa0754218b3be8413e4bcf2847ebb365e9983045749bf530ccdae998e6"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/indexanalyse_warm_2026-12-05.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/indexanalyse_warm_2026-12-05.log",
+      "sha256_quelle": "ff25c518307fbf403c48cceccbd402144e2b5ce5e2fa113fbb916f95299559b0",
+      "anpassung": null,
+      "sha256_kopie": "ff25c518307fbf403c48cceccbd402144e2b5ce5e2fa113fbb916f95299559b0"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/integrity_12.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/integrity_12.json",
+      "sha256_quelle": "afad16a07695b84b1a4e08e835ebc41bf235affd3a4050e2ecc66eeb7f2ba3c3",
+      "anpassung": null,
+      "sha256_kopie": "afad16a07695b84b1a4e08e835ebc41bf235affd3a4050e2ecc66eeb7f2ba3c3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/lauf_2026-12-05.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/lauf_2026-12-05.log",
+      "sha256_quelle": "84d8ea65b6536660952905098adcbfcb9fea9801f5e9ccd02c2b8904516b26c5",
+      "anpassung": null,
+      "sha256_kopie": "84d8ea65b6536660952905098adcbfcb9fea9801f5e9ccd02c2b8904516b26c5"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/negative_9.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/negative_9.json",
+      "sha256_quelle": "8e988421b4b5392fa24534450930334946e648ab80629255a0e55ca520d598f8",
+      "anpassung": null,
+      "sha256_kopie": "8e988421b4b5392fa24534450930334946e648ab80629255a0e55ca520d598f8"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/offline_verification.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/offline_verification.log",
+      "sha256_quelle": "ba7331c73a44ff0e61f17975547b9fe0889b74fdecb0537f9ef76c151c8af149",
+      "anpassung": null,
+      "sha256_kopie": "ba7331c73a44ff0e61f17975547b9fe0889b74fdecb0537f9ef76c151c8af149"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_1_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_1_1.log",
+      "sha256_quelle": "023b69f573602e60baf282c30d4f9dea084a95225172b400369fcf15b3abdb7f",
+      "anpassung": null,
+      "sha256_kopie": "023b69f573602e60baf282c30d4f9dea084a95225172b400369fcf15b3abdb7f"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_1_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_1_16.log",
+      "sha256_quelle": "623aed331f7cbecd94c270da2082a3453b13b2cc02b3943229bf2698d37f0b28",
+      "anpassung": null,
+      "sha256_kopie": "623aed331f7cbecd94c270da2082a3453b13b2cc02b3943229bf2698d37f0b28"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_1_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_1_4.log",
+      "sha256_quelle": "8f9bf8d0e139a182b87033af1a151fc11a8d46bbf2d219c4849f01cbad287f0a",
+      "anpassung": null,
+      "sha256_kopie": "8f9bf8d0e139a182b87033af1a151fc11a8d46bbf2d219c4849f01cbad287f0a"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_2_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_2_1.log",
+      "sha256_quelle": "b4c17f3497273f1c0edb2b97e1b0271acfdafa1d7bd968cf1752bc4aa3893257",
+      "anpassung": null,
+      "sha256_kopie": "b4c17f3497273f1c0edb2b97e1b0271acfdafa1d7bd968cf1752bc4aa3893257"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_2_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_2_16.log",
+      "sha256_quelle": "27ef28e6539092d45d75e86060173c3c0e10213cc1e657e41df97310668ca592",
+      "anpassung": null,
+      "sha256_kopie": "27ef28e6539092d45d75e86060173c3c0e10213cc1e657e41df97310668ca592"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_2_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_2_4.log",
+      "sha256_quelle": "c7a5c8fa558527c08d11fc8344285898c1475eff19139eb4276806114a972914",
+      "anpassung": null,
+      "sha256_kopie": "c7a5c8fa558527c08d11fc8344285898c1475eff19139eb4276806114a972914"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_3_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_3_1.log",
+      "sha256_quelle": "771b69c900125f1854574fdd9e9a0147ce6ea3826c3bfac3b54acd6104ab79ee",
+      "anpassung": null,
+      "sha256_kopie": "771b69c900125f1854574fdd9e9a0147ce6ea3826c3bfac3b54acd6104ab79ee"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_3_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_3_16.log",
+      "sha256_quelle": "8926a6fc5ece4d3619d526ec4c740bef2a11a448f3ef6ca805f548d49a91fa54",
+      "anpassung": null,
+      "sha256_kopie": "8926a6fc5ece4d3619d526ec4c740bef2a11a448f3ef6ca805f548d49a91fa54"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_3_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_3_4.log",
+      "sha256_quelle": "ebcf4c2a5ce4309b8af07beca48bf54cfbe91eb2883231064c51c733f1cf4185",
+      "anpassung": null,
+      "sha256_kopie": "ebcf4c2a5ce4309b8af07beca48bf54cfbe91eb2883231064c51c733f1cf4185"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_concurrency.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_concurrency.csv",
+      "sha256_quelle": "5d58451597886420153f4633bd1b9a21addace53a84976012318cd426728b399",
+      "anpassung": null,
+      "sha256_kopie": "5d58451597886420153f4633bd1b9a21addace53a84976012318cd426728b399"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_query.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/pgbench_query.sql",
+      "sha256_quelle": "d486d6f28cbbf51d3714814460be50b98e09aecdcf70d5c1fceaef870d1b05ae",
+      "anpassung": null,
+      "sha256_kopie": "d486d6f28cbbf51d3714814460be50b98e09aecdcf70d5c1fceaef870d1b05ae"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/postgres_copy_import.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/postgres_copy_import.log",
+      "sha256_quelle": "b760340402c6412e67f1ada0eadf3e939d30206f9ba055488cd076b3da64a1e6",
+      "anpassung": null,
+      "sha256_kopie": "b760340402c6412e67f1ada0eadf3e939d30206f9ba055488cd076b3da64a1e6"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/postgres_generator_verify.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/postgres_generator_verify.log",
+      "sha256_quelle": "c77cb1a240deb25b67ceb45ab427e0e98491b8dec2bfaa35e3d789565d1a187a",
+      "anpassung": null,
+      "sha256_kopie": "c77cb1a240deb25b67ceb45ab427e0e98491b8dec2bfaa35e3d789565d1a187a"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/prepare.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_100k_buchungen/prepare.json",
+      "sha256_quelle": "c51614850212a96177bb083c23db2195ea322ca84bd0d52771d891e8e44b3ece",
+      "anpassung": null,
+      "sha256_kopie": "c51614850212a96177bb083c23db2195ea322ca84bd0d52771d891e8e44b3ece"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/audit_after_validation.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/audit_after_validation.json",
+      "sha256_quelle": "d121c9bfd85376a2cf03d2551b1fa7c95caa775849424f80be4a004b69170097",
+      "anpassung": null,
+      "sha256_kopie": "d121c9bfd85376a2cf03d2551b1fa7c95caa775849424f80be4a004b69170097"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/KURZBERICHT.md",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/KURZBERICHT.md",
+      "sha256_quelle": "0a6f0be168792049c2040aa78ebab30a327fe1acc5f206652fc9e49435895f0d",
+      "anpassung": null,
+      "sha256_kopie": "0a6f0be168792049c2040aa78ebab30a327fe1acc5f206652fc9e49435895f0d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q01_customer_history.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q01_customer_history.sql",
+      "sha256_quelle": "7f73d1327a4784ce4ab22000463e5d35878a62f4e964a39b7eb0827047954b8d",
+      "anpassung": null,
+      "sha256_kopie": "7f73d1327a4784ce4ab22000463e5d35878a62f4e964a39b7eb0827047954b8d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q02_upcoming_sessions_capacity.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q02_upcoming_sessions_capacity.sql",
+      "sha256_quelle": "932082a6cbe17ba71a7d03e7f13c438d19ebd7db5c522993ccbc8c04a92039aa",
+      "anpassung": null,
+      "sha256_kopie": "932082a6cbe17ba71a7d03e7f13c438d19ebd7db5c522993ccbc8c04a92039aa"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q03_available_equipment.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q03_available_equipment.sql",
+      "sha256_quelle": "5ac24fccbb4a0fd0912b208967a2ab1dcf29eff08d704859f799879e1e140e0c",
+      "anpassung": null,
+      "sha256_kopie": "5ac24fccbb4a0fd0912b208967a2ab1dcf29eff08d704859f799879e1e140e0c"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q04_unpaid_overdue_invoices.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q04_unpaid_overdue_invoices.sql",
+      "sha256_quelle": "1576bc8d1dd80e52da5a1e8dd928e41768b6fb69169862e816a46961bebb0e93",
+      "anpassung": null,
+      "sha256_kopie": "1576bc8d1dd80e52da5a1e8dd928e41768b6fb69169862e816a46961bebb0e93"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q05_monthly_revenue.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q05_monthly_revenue.sql",
+      "sha256_quelle": "142308753c471ed51727907dc748a632aa82a738c7c604b3ac19d98db56e0a82",
+      "anpassung": null,
+      "sha256_kopie": "142308753c471ed51727907dc748a632aa82a738c7c604b3ac19d98db56e0a82"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q06_instructor_schedule.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q06_instructor_schedule.sql",
+      "sha256_quelle": "b8e9282c5cac2a36b768dab0a086762b634ed272c544da537bdfe5f5e7a864c4",
+      "anpassung": null,
+      "sha256_kopie": "b8e9282c5cac2a36b768dab0a086762b634ed272c544da537bdfe5f5e7a864c4"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q07_equipment_allocation_overlap.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/Q07_equipment_allocation_overlap.sql",
+      "sha256_quelle": "358f0fc91bc6a988b2acb92a1b2345595a613962b98abc646d8aaa90525fa71e",
+      "anpassung": null,
+      "sha256_kopie": "358f0fc91bc6a988b2acb92a1b2345595a613962b98abc646d8aaa90525fa71e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/audit_after_benchmark.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/audit_after_benchmark.json",
+      "sha256_quelle": "7cec7046ef8b02d4238a4961bef54670d7e2c478851b494eff9b0ea280bbac5a",
+      "anpassung": null,
+      "sha256_kopie": "7cec7046ef8b02d4238a4961bef54670d7e2c478851b494eff9b0ea280bbac5a"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/benchmark_round_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/benchmark_round_1.log",
+      "sha256_quelle": "3a0121adde7e6944ddc47a51e3a7a5affa8601819d1ca2f0e3d3542f767e5b69",
+      "anpassung": null,
+      "sha256_kopie": "3a0121adde7e6944ddc47a51e3a7a5affa8601819d1ca2f0e3d3542f767e5b69"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/benchmark_round_2.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/benchmark_round_2.log",
+      "sha256_quelle": "b811761f5aa446ebbbbeef9192513434e7ecf57739933c77494bade4bca76caa",
+      "anpassung": null,
+      "sha256_kopie": "b811761f5aa446ebbbbeef9192513434e7ecf57739933c77494bade4bca76caa"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/benchmark_round_3.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/benchmark_round_3.log",
+      "sha256_quelle": "4a2b0a96a2d91f4944e95338c636dcdfd30bc49cf207badb9586992c580c4715",
+      "anpassung": null,
+      "sha256_kopie": "4a2b0a96a2d91f4944e95338c636dcdfd30bc49cf207badb9586992c580c4715"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/extra_query_rewrites_and_aba.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/extra_query_rewrites_and_aba.json",
+      "sha256_quelle": "aae2e68b58823cfd779529fda8ee273d5abb351037e5f3f1f27472e9228b40d2",
+      "anpassung": null,
+      "sha256_kopie": "aae2e68b58823cfd779529fda8ee273d5abb351037e5f3f1f27472e9228b40d2"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/pg_benchmark_round_1.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/pg_benchmark_round_1.json",
+      "sha256_quelle": "ebbf1705c6744dd70175857caba1c07583077948ec8de59a051cd477995c3e71",
+      "anpassung": null,
+      "sha256_kopie": "ebbf1705c6744dd70175857caba1c07583077948ec8de59a051cd477995c3e71"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/pg_benchmark_round_2.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/pg_benchmark_round_2.json",
+      "sha256_quelle": "a910d5964d8c86c4dd9bcbaf950521f415b1697ff4c256be313c94eb2d0010b8",
+      "anpassung": null,
+      "sha256_kopie": "a910d5964d8c86c4dd9bcbaf950521f415b1697ff4c256be313c94eb2d0010b8"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/pg_benchmark_round_3.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/pg_benchmark_round_3.json",
+      "sha256_quelle": "970ca0222f51d66593daadc36580a4bf08df52979ae898c12270772425e11252",
+      "anpassung": null,
+      "sha256_kopie": "970ca0222f51d66593daadc36580a4bf08df52979ae898c12270772425e11252"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/summary.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/benchmark_20261205T110837Z/summary.csv",
+      "sha256_quelle": "aea224715e91ffa712fb7d916f35e847540c6eb88304ad13cf2b280cff8348a3",
+      "anpassung": null,
+      "sha256_kopie": "aea224715e91ffa712fb7d916f35e847540c6eb88304ad13cf2b280cff8348a3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/data_profile.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/data_profile.json",
+      "sha256_quelle": "1ef8c31831e7688a4e79b3645a680ff5a563d963b7e1e4c69933760e340f8ac6",
+      "anpassung": null,
+      "sha256_kopie": "1ef8c31831e7688a4e79b3645a680ff5a563d963b7e1e4c69933760e340f8ac6"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/generator.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/generator.log",
+      "sha256_quelle": "3ae989203a69c4ef84b246bd681bb8a9490a8c18147374307c22564259332db7",
+      "anpassung": null,
+      "sha256_kopie": "3ae989203a69c4ef84b246bd681bb8a9490a8c18147374307c22564259332db7"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/indexanalyse_warm_2026-12-05.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/indexanalyse_warm_2026-12-05.json",
+      "sha256_quelle": "f0612f83b2d930b13f4bef2b66d03a910d1193cd7d03ba83e6f1379cd63035aa",
+      "anpassung": null,
+      "sha256_kopie": "f0612f83b2d930b13f4bef2b66d03a910d1193cd7d03ba83e6f1379cd63035aa"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/indexanalyse_warm_2026-12-05.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/indexanalyse_warm_2026-12-05.log",
+      "sha256_quelle": "1e78c7efaa614a49f7ea72db486543b3b48d512bb1dd23f14c5e8d20b87beffa",
+      "anpassung": null,
+      "sha256_kopie": "1e78c7efaa614a49f7ea72db486543b3b48d512bb1dd23f14c5e8d20b87beffa"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/integrity_12.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/integrity_12.json",
+      "sha256_quelle": "afad16a07695b84b1a4e08e835ebc41bf235affd3a4050e2ecc66eeb7f2ba3c3",
+      "anpassung": null,
+      "sha256_kopie": "afad16a07695b84b1a4e08e835ebc41bf235affd3a4050e2ecc66eeb7f2ba3c3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/lauf_2026-12-05.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/lauf_2026-12-05.log",
+      "sha256_quelle": "ec67fcbd222e7a961e2cb7a67bf6239b887ab1e90c204e4e32fd3e33d27b19bb",
+      "anpassung": null,
+      "sha256_kopie": "ec67fcbd222e7a961e2cb7a67bf6239b887ab1e90c204e4e32fd3e33d27b19bb"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/negative_9.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/negative_9.json",
+      "sha256_quelle": "8e988421b4b5392fa24534450930334946e648ab80629255a0e55ca520d598f8",
+      "anpassung": null,
+      "sha256_kopie": "8e988421b4b5392fa24534450930334946e648ab80629255a0e55ca520d598f8"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/offline_verification.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/offline_verification.log",
+      "sha256_quelle": "2636b938ee320e755e0201e0b5b0e57fad6f9d4994990c7398bd6ff6d760cc64",
+      "anpassung": null,
+      "sha256_kopie": "2636b938ee320e755e0201e0b5b0e57fad6f9d4994990c7398bd6ff6d760cc64"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_1_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_1_1.log",
+      "sha256_quelle": "e80bb985c881a9e328465e503036d0bebf09bf17b34e766df7d946bebd448426",
+      "anpassung": null,
+      "sha256_kopie": "e80bb985c881a9e328465e503036d0bebf09bf17b34e766df7d946bebd448426"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_1_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_1_16.log",
+      "sha256_quelle": "0285210a7b08954f20daafbb4732bc326e2d64a63dc2ba05c305d2a14f255ff1",
+      "anpassung": null,
+      "sha256_kopie": "0285210a7b08954f20daafbb4732bc326e2d64a63dc2ba05c305d2a14f255ff1"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_1_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_1_4.log",
+      "sha256_quelle": "bd39ba9f54819386bc4931d5407b476cd0ec192ddce959ed4621af20f6f380bc",
+      "anpassung": null,
+      "sha256_kopie": "bd39ba9f54819386bc4931d5407b476cd0ec192ddce959ed4621af20f6f380bc"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_2_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_2_1.log",
+      "sha256_quelle": "0125f406c55ec0e7daa787e581cab11baf392ff1f579d9a20199f3f76f9e5b86",
+      "anpassung": null,
+      "sha256_kopie": "0125f406c55ec0e7daa787e581cab11baf392ff1f579d9a20199f3f76f9e5b86"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_2_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_2_16.log",
+      "sha256_quelle": "3de30a149d83c817921dd9eefa9f015d8afd07b7d02c69efe786b0fd6b0cf7ef",
+      "anpassung": null,
+      "sha256_kopie": "3de30a149d83c817921dd9eefa9f015d8afd07b7d02c69efe786b0fd6b0cf7ef"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_2_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_2_4.log",
+      "sha256_quelle": "ca097267b1583ab545eb4c5ac6eca6fd4a508ddedd73368be00eb3b7f31d9207",
+      "anpassung": null,
+      "sha256_kopie": "ca097267b1583ab545eb4c5ac6eca6fd4a508ddedd73368be00eb3b7f31d9207"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_3_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_3_1.log",
+      "sha256_quelle": "72ff02da517d3bff08a340c6ebfae0bb4081018dba4b02c42b1d6b7f9898ae2e",
+      "anpassung": null,
+      "sha256_kopie": "72ff02da517d3bff08a340c6ebfae0bb4081018dba4b02c42b1d6b7f9898ae2e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_3_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_3_16.log",
+      "sha256_quelle": "726009657d51e61556ed2394a95e0d0c866a85d0d27886d393f9366440f9ff1a",
+      "anpassung": null,
+      "sha256_kopie": "726009657d51e61556ed2394a95e0d0c866a85d0d27886d393f9366440f9ff1a"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_3_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_3_4.log",
+      "sha256_quelle": "9fdfbd22106b789ab56b3386b3cd85738f996be02b97be50b5d9f380121945c6",
+      "anpassung": null,
+      "sha256_kopie": "9fdfbd22106b789ab56b3386b3cd85738f996be02b97be50b5d9f380121945c6"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_concurrency.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_concurrency.csv",
+      "sha256_quelle": "a672978b7fb875cd05b81e44ce2dd9ad4a63b9f0e836a8d157305ab5e63401c6",
+      "anpassung": null,
+      "sha256_kopie": "a672978b7fb875cd05b81e44ce2dd9ad4a63b9f0e836a8d157305ab5e63401c6"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_query.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_query.sql",
+      "sha256_quelle": "1b34746d53e83ca07a5f63edcadc86db2963d529c9ef71b1c2d6013e76784607",
+      "anpassung": null,
+      "sha256_kopie": "1b34746d53e83ca07a5f63edcadc86db2963d529c9ef71b1c2d6013e76784607"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/postgres_copy_import.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/postgres_copy_import.log",
+      "sha256_quelle": "b1a415caba6d9669d45d9c58be8d1450e311c3f94afaf8bfa4bb1399d032bcd6",
+      "anpassung": null,
+      "sha256_kopie": "b1a415caba6d9669d45d9c58be8d1450e311c3f94afaf8bfa4bb1399d032bcd6"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/postgres_generator_verify.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/postgres_generator_verify.log",
+      "sha256_quelle": "6588ba16b09fd1dbcbec31c32c607c7a6c99e65dfc5f2f63317c1efa6dcb91f5",
+      "anpassung": null,
+      "sha256_kopie": "6588ba16b09fd1dbcbec31c32c607c7a6c99e65dfc5f2f63317c1efa6dcb91f5"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/prepare.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/prepare.json",
+      "sha256_quelle": "4dae28cc630622938182dea23a27932c64f8be073738816dfc70fe8667b41e34",
+      "anpassung": null,
+      "sha256_kopie": "4dae28cc630622938182dea23a27932c64f8be073738816dfc70fe8667b41e34"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/audit_after_validation.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/audit_after_validation.json",
+      "sha256_quelle": "05047a1ce014dd8117e7a183780b82ee73c034bb950f30f628101e0c1ae05f11",
+      "anpassung": null,
+      "sha256_kopie": "05047a1ce014dd8117e7a183780b82ee73c034bb950f30f628101e0c1ae05f11"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/KURZBERICHT.md",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/KURZBERICHT.md",
+      "sha256_quelle": "36d3830a83034b5a688dbdb9432d99043d4772529b0bcfa146b27c91eabb25ae",
+      "anpassung": null,
+      "sha256_kopie": "36d3830a83034b5a688dbdb9432d99043d4772529b0bcfa146b27c91eabb25ae"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q01_customer_history.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q01_customer_history.sql",
+      "sha256_quelle": "7f73d1327a4784ce4ab22000463e5d35878a62f4e964a39b7eb0827047954b8d",
+      "anpassung": null,
+      "sha256_kopie": "7f73d1327a4784ce4ab22000463e5d35878a62f4e964a39b7eb0827047954b8d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q02_upcoming_sessions_capacity.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q02_upcoming_sessions_capacity.sql",
+      "sha256_quelle": "932082a6cbe17ba71a7d03e7f13c438d19ebd7db5c522993ccbc8c04a92039aa",
+      "anpassung": null,
+      "sha256_kopie": "932082a6cbe17ba71a7d03e7f13c438d19ebd7db5c522993ccbc8c04a92039aa"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q03_available_equipment.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q03_available_equipment.sql",
+      "sha256_quelle": "5ac24fccbb4a0fd0912b208967a2ab1dcf29eff08d704859f799879e1e140e0c",
+      "anpassung": null,
+      "sha256_kopie": "5ac24fccbb4a0fd0912b208967a2ab1dcf29eff08d704859f799879e1e140e0c"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q04_unpaid_overdue_invoices.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q04_unpaid_overdue_invoices.sql",
+      "sha256_quelle": "1576bc8d1dd80e52da5a1e8dd928e41768b6fb69169862e816a46961bebb0e93",
+      "anpassung": null,
+      "sha256_kopie": "1576bc8d1dd80e52da5a1e8dd928e41768b6fb69169862e816a46961bebb0e93"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q05_monthly_revenue.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q05_monthly_revenue.sql",
+      "sha256_quelle": "142308753c471ed51727907dc748a632aa82a738c7c604b3ac19d98db56e0a82",
+      "anpassung": null,
+      "sha256_kopie": "142308753c471ed51727907dc748a632aa82a738c7c604b3ac19d98db56e0a82"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q06_instructor_schedule.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q06_instructor_schedule.sql",
+      "sha256_quelle": "b8e9282c5cac2a36b768dab0a086762b634ed272c544da537bdfe5f5e7a864c4",
+      "anpassung": null,
+      "sha256_kopie": "b8e9282c5cac2a36b768dab0a086762b634ed272c544da537bdfe5f5e7a864c4"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q07_equipment_allocation_overlap.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/Q07_equipment_allocation_overlap.sql",
+      "sha256_quelle": "358f0fc91bc6a988b2acb92a1b2345595a613962b98abc646d8aaa90525fa71e",
+      "anpassung": null,
+      "sha256_kopie": "358f0fc91bc6a988b2acb92a1b2345595a613962b98abc646d8aaa90525fa71e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/audit_after_benchmark.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/audit_after_benchmark.json",
+      "sha256_quelle": "6f3946cb71ee6269b45a1652c69fb6a03f990a3d725b6e67237e979ffee68c9b",
+      "anpassung": null,
+      "sha256_kopie": "6f3946cb71ee6269b45a1652c69fb6a03f990a3d725b6e67237e979ffee68c9b"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/benchmark_round_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/benchmark_round_1.log",
+      "sha256_quelle": "716f9784324d659b4309a744f17ff77636c661d35cc6819fe2d024f7238526e1",
+      "anpassung": null,
+      "sha256_kopie": "716f9784324d659b4309a744f17ff77636c661d35cc6819fe2d024f7238526e1"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/benchmark_round_2.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/benchmark_round_2.log",
+      "sha256_quelle": "4e6583411124454576ca8563bd7ab407e66783dd4eb8dcda3683925059145894",
+      "anpassung": null,
+      "sha256_kopie": "4e6583411124454576ca8563bd7ab407e66783dd4eb8dcda3683925059145894"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/benchmark_round_3.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/benchmark_round_3.log",
+      "sha256_quelle": "84aa2d7eb08f7e6ff3104c62bae4b8e938075d85b0283ad84d82f0298540c184",
+      "anpassung": null,
+      "sha256_kopie": "84aa2d7eb08f7e6ff3104c62bae4b8e938075d85b0283ad84d82f0298540c184"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/extra_query_rewrites_and_aba.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/extra_query_rewrites_and_aba.json",
+      "sha256_quelle": "19a9ed55e32cd51334021a3f95f6cf1923b68b187ad2779728043b1067227a33",
+      "anpassung": null,
+      "sha256_kopie": "19a9ed55e32cd51334021a3f95f6cf1923b68b187ad2779728043b1067227a33"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/pg_benchmark_round_1.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/pg_benchmark_round_1.json",
+      "sha256_quelle": "6fa1c9d01e4d734679ac7a4c3075491b3dc37c7cd210b180701c98db05109618",
+      "anpassung": null,
+      "sha256_kopie": "6fa1c9d01e4d734679ac7a4c3075491b3dc37c7cd210b180701c98db05109618"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/pg_benchmark_round_2.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/pg_benchmark_round_2.json",
+      "sha256_quelle": "8c1561b3de7649af78f4ea037a513cdc752e73caa8b49bfe125ad4b027b92daa",
+      "anpassung": null,
+      "sha256_kopie": "8c1561b3de7649af78f4ea037a513cdc752e73caa8b49bfe125ad4b027b92daa"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/pg_benchmark_round_3.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/pg_benchmark_round_3.json",
+      "sha256_quelle": "86e04dc545afd7130a8cb4127dcfe491457af2ac90246a9a8d3435ab7cadffe6",
+      "anpassung": null,
+      "sha256_kopie": "86e04dc545afd7130a8cb4127dcfe491457af2ac90246a9a8d3435ab7cadffe6"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/summary.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/benchmark_20261205T110825Z/summary.csv",
+      "sha256_quelle": "1b9a9eb06c19b364f76b392ba32e60aae90b6431290fd3c82eb2c613924bd89f",
+      "anpassung": null,
+      "sha256_kopie": "1b9a9eb06c19b364f76b392ba32e60aae90b6431290fd3c82eb2c613924bd89f"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/data_profile.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/data_profile.json",
+      "sha256_quelle": "d83b9a07ff7d8a5a19cb721b457a56b0cc1d63d74ad96f1bea3dea988b1ad1c7",
+      "anpassung": null,
+      "sha256_kopie": "d83b9a07ff7d8a5a19cb721b457a56b0cc1d63d74ad96f1bea3dea988b1ad1c7"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/generator.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/generator.log",
+      "sha256_quelle": "23605f4ee5a8049638812e1ffaafffebb49a674beb0951119604c009f7799220",
+      "anpassung": null,
+      "sha256_kopie": "23605f4ee5a8049638812e1ffaafffebb49a674beb0951119604c009f7799220"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/indexanalyse_warm_2026-12-05.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/indexanalyse_warm_2026-12-05.json",
+      "sha256_quelle": "eca3c02551501bf340a62a58ea27df3ac00b0fd8d1dcc194c083433c6d84bbe7",
+      "anpassung": null,
+      "sha256_kopie": "eca3c02551501bf340a62a58ea27df3ac00b0fd8d1dcc194c083433c6d84bbe7"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/indexanalyse_warm_2026-12-05.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/indexanalyse_warm_2026-12-05.log",
+      "sha256_quelle": "1dca9d12b43c39093f99eccf136f98745a47d9fc8c5cf4a7888e12bdd56249b8",
+      "anpassung": null,
+      "sha256_kopie": "1dca9d12b43c39093f99eccf136f98745a47d9fc8c5cf4a7888e12bdd56249b8"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/integrity_12.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/integrity_12.json",
+      "sha256_quelle": "afad16a07695b84b1a4e08e835ebc41bf235affd3a4050e2ecc66eeb7f2ba3c3",
+      "anpassung": null,
+      "sha256_kopie": "afad16a07695b84b1a4e08e835ebc41bf235affd3a4050e2ecc66eeb7f2ba3c3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/lauf_2026-12-05.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/lauf_2026-12-05.log",
+      "sha256_quelle": "9a3867be4aa531e13d38f9ba1fe558095ca5ef00c07338e7c4bfdef1a35c099e",
+      "anpassung": null,
+      "sha256_kopie": "9a3867be4aa531e13d38f9ba1fe558095ca5ef00c07338e7c4bfdef1a35c099e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/negative_9.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/negative_9.json",
+      "sha256_quelle": "8e988421b4b5392fa24534450930334946e648ab80629255a0e55ca520d598f8",
+      "anpassung": null,
+      "sha256_kopie": "8e988421b4b5392fa24534450930334946e648ab80629255a0e55ca520d598f8"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/offline_verification.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/offline_verification.log",
+      "sha256_quelle": "b419ed0fb4df6daacff08a0b1aa9390a8e0c087b5ebc99fbfa4bc3cc1d690de2",
+      "anpassung": null,
+      "sha256_kopie": "b419ed0fb4df6daacff08a0b1aa9390a8e0c087b5ebc99fbfa4bc3cc1d690de2"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_1_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_1_1.log",
+      "sha256_quelle": "3bf954979971c3fea6c2251e26e7bade7543b4e7fbdffae98fafe0b329dfd055",
+      "anpassung": null,
+      "sha256_kopie": "3bf954979971c3fea6c2251e26e7bade7543b4e7fbdffae98fafe0b329dfd055"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_1_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_1_16.log",
+      "sha256_quelle": "8398e5f2ea3f2e7a60e533652ef079a292d3be112eb61855c3ecebf36d1c9b39",
+      "anpassung": null,
+      "sha256_kopie": "8398e5f2ea3f2e7a60e533652ef079a292d3be112eb61855c3ecebf36d1c9b39"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_1_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_1_4.log",
+      "sha256_quelle": "4b546e0071bd485b14c36dd7b14aa30dcc6629288b122842845984a078339d08",
+      "anpassung": null,
+      "sha256_kopie": "4b546e0071bd485b14c36dd7b14aa30dcc6629288b122842845984a078339d08"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_2_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_2_1.log",
+      "sha256_quelle": "06301ea934ba54bb8aba7c7b48b2996749bac02c6bddaa25c832a57bef769fe7",
+      "anpassung": null,
+      "sha256_kopie": "06301ea934ba54bb8aba7c7b48b2996749bac02c6bddaa25c832a57bef769fe7"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_2_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_2_16.log",
+      "sha256_quelle": "05e6f3f5126a0a2c3cff2db89abeb8da9d0f76bb90c85c7d8727560ec0b7077e",
+      "anpassung": null,
+      "sha256_kopie": "05e6f3f5126a0a2c3cff2db89abeb8da9d0f76bb90c85c7d8727560ec0b7077e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_2_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_2_4.log",
+      "sha256_quelle": "5a2293729a35f9f9619fc6993548cbe598675126ef66213b736103c8aa868eb5",
+      "anpassung": null,
+      "sha256_kopie": "5a2293729a35f9f9619fc6993548cbe598675126ef66213b736103c8aa868eb5"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_3_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_3_1.log",
+      "sha256_quelle": "386709edaa273d1be6e358b895467cb0510c98cc4651212a9248b35f8c41e35b",
+      "anpassung": null,
+      "sha256_kopie": "386709edaa273d1be6e358b895467cb0510c98cc4651212a9248b35f8c41e35b"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_3_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_3_16.log",
+      "sha256_quelle": "eb69f1f2448199d944cd563263d4dc81e767f85f31fb57203719d5e5ea834094",
+      "anpassung": null,
+      "sha256_kopie": "eb69f1f2448199d944cd563263d4dc81e767f85f31fb57203719d5e5ea834094"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_3_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_3_4.log",
+      "sha256_quelle": "8926e5429cd481bb2389fc47890f40197ba6a2c2d52edc76b4b0233a0fa194e0",
+      "anpassung": null,
+      "sha256_kopie": "8926e5429cd481bb2389fc47890f40197ba6a2c2d52edc76b4b0233a0fa194e0"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_concurrency.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_concurrency.csv",
+      "sha256_quelle": "74bd6d103117aa8cbf50729f764b062dc07b6860f96b8559d88fab173a6b671b",
+      "anpassung": null,
+      "sha256_kopie": "74bd6d103117aa8cbf50729f764b062dc07b6860f96b8559d88fab173a6b671b"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_query.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/pgbench_query.sql",
+      "sha256_quelle": "185f2e79db578d38e50d1fe2f83df850f86f241c8438ba18eb16ad81393b41e8",
+      "anpassung": null,
+      "sha256_kopie": "185f2e79db578d38e50d1fe2f83df850f86f241c8438ba18eb16ad81393b41e8"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/postgres_copy_import.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/postgres_copy_import.log",
+      "sha256_quelle": "064f792926a7a2df9eb92a1db3b5ea4d3f91ccfd2ecfdc7dfc194fac54ac74c3",
+      "anpassung": null,
+      "sha256_kopie": "064f792926a7a2df9eb92a1db3b5ea4d3f91ccfd2ecfdc7dfc194fac54ac74c3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/postgres_generator_verify.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/postgres_generator_verify.log",
+      "sha256_quelle": "e6486c408b2bf0cb2d689ceafa0d5efc15c07a34981dc51b9beaf5d8cc2b7ce4",
+      "anpassung": null,
+      "sha256_kopie": "e6486c408b2bf0cb2d689ceafa0d5efc15c07a34981dc51b9beaf5d8cc2b7ce4"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/prepare.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_100k/prepare.json",
+      "sha256_quelle": "75c74fe7092e685c235493bebb1593da98a2a6bbff016fa923b818df23506301",
+      "anpassung": null,
+      "sha256_kopie": "75c74fe7092e685c235493bebb1593da98a2a6bbff016fa923b818df23506301"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/audit_after_validation.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/audit_after_validation.json",
+      "sha256_quelle": "a226575ce12f67a5c923b5341edeb0b2e6e4f6fb7ec7655108740844d256a513",
+      "anpassung": null,
+      "sha256_kopie": "a226575ce12f67a5c923b5341edeb0b2e6e4f6fb7ec7655108740844d256a513"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/KURZBERICHT.md",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/KURZBERICHT.md",
+      "sha256_quelle": "ab080c403ed3bc037d5ca4845c1c9656fbd28bd73533c3de6dcbaafa8acc90ff",
+      "anpassung": null,
+      "sha256_kopie": "ab080c403ed3bc037d5ca4845c1c9656fbd28bd73533c3de6dcbaafa8acc90ff"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q01_customer_history.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q01_customer_history.sql",
+      "sha256_quelle": "7f73d1327a4784ce4ab22000463e5d35878a62f4e964a39b7eb0827047954b8d",
+      "anpassung": null,
+      "sha256_kopie": "7f73d1327a4784ce4ab22000463e5d35878a62f4e964a39b7eb0827047954b8d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q02_upcoming_sessions_capacity.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q02_upcoming_sessions_capacity.sql",
+      "sha256_quelle": "932082a6cbe17ba71a7d03e7f13c438d19ebd7db5c522993ccbc8c04a92039aa",
+      "anpassung": null,
+      "sha256_kopie": "932082a6cbe17ba71a7d03e7f13c438d19ebd7db5c522993ccbc8c04a92039aa"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q03_available_equipment.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q03_available_equipment.sql",
+      "sha256_quelle": "5ac24fccbb4a0fd0912b208967a2ab1dcf29eff08d704859f799879e1e140e0c",
+      "anpassung": null,
+      "sha256_kopie": "5ac24fccbb4a0fd0912b208967a2ab1dcf29eff08d704859f799879e1e140e0c"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q04_unpaid_overdue_invoices.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q04_unpaid_overdue_invoices.sql",
+      "sha256_quelle": "1576bc8d1dd80e52da5a1e8dd928e41768b6fb69169862e816a46961bebb0e93",
+      "anpassung": null,
+      "sha256_kopie": "1576bc8d1dd80e52da5a1e8dd928e41768b6fb69169862e816a46961bebb0e93"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q05_monthly_revenue.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q05_monthly_revenue.sql",
+      "sha256_quelle": "142308753c471ed51727907dc748a632aa82a738c7c604b3ac19d98db56e0a82",
+      "anpassung": null,
+      "sha256_kopie": "142308753c471ed51727907dc748a632aa82a738c7c604b3ac19d98db56e0a82"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q06_instructor_schedule.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q06_instructor_schedule.sql",
+      "sha256_quelle": "b8e9282c5cac2a36b768dab0a086762b634ed272c544da537bdfe5f5e7a864c4",
+      "anpassung": null,
+      "sha256_kopie": "b8e9282c5cac2a36b768dab0a086762b634ed272c544da537bdfe5f5e7a864c4"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q07_equipment_allocation_overlap.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/Q07_equipment_allocation_overlap.sql",
+      "sha256_quelle": "358f0fc91bc6a988b2acb92a1b2345595a613962b98abc646d8aaa90525fa71e",
+      "anpassung": null,
+      "sha256_kopie": "358f0fc91bc6a988b2acb92a1b2345595a613962b98abc646d8aaa90525fa71e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/audit_after_benchmark.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/audit_after_benchmark.json",
+      "sha256_quelle": "7cf5e59a2e85d5ae34c944e163dab4a396925ef074d7c4b747a607f0ef1f6ba3",
+      "anpassung": null,
+      "sha256_kopie": "7cf5e59a2e85d5ae34c944e163dab4a396925ef074d7c4b747a607f0ef1f6ba3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/benchmark_round_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/benchmark_round_1.log",
+      "sha256_quelle": "b7d73b47b4499f02f8679e290693322c6be6a57a92b9b56548c12de44523f01d",
+      "anpassung": null,
+      "sha256_kopie": "b7d73b47b4499f02f8679e290693322c6be6a57a92b9b56548c12de44523f01d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/benchmark_round_2.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/benchmark_round_2.log",
+      "sha256_quelle": "2eb8a630767ce752e59f900bce7525d2d517fd72353368cbf796e108d633afa4",
+      "anpassung": null,
+      "sha256_kopie": "2eb8a630767ce752e59f900bce7525d2d517fd72353368cbf796e108d633afa4"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/benchmark_round_3.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/benchmark_round_3.log",
+      "sha256_quelle": "49dc68722510326f9ff9128cee4e237a09820a75061e3bf549c163eefa812ef0",
+      "anpassung": null,
+      "sha256_kopie": "49dc68722510326f9ff9128cee4e237a09820a75061e3bf549c163eefa812ef0"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/extra_query_rewrites_and_aba.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/extra_query_rewrites_and_aba.json",
+      "sha256_quelle": "b5c0ba22809f2b512862f1f6389254c96fcc4b80f2541cd7ebf26132a81ae11c",
+      "anpassung": null,
+      "sha256_kopie": "b5c0ba22809f2b512862f1f6389254c96fcc4b80f2541cd7ebf26132a81ae11c"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/pg_benchmark_round_1.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/pg_benchmark_round_1.json",
+      "sha256_quelle": "864b2391572f05f8139059fe51441d0001fe43262d346c6f6063a1b3cc6d33ba",
+      "anpassung": null,
+      "sha256_kopie": "864b2391572f05f8139059fe51441d0001fe43262d346c6f6063a1b3cc6d33ba"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/pg_benchmark_round_2.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/pg_benchmark_round_2.json",
+      "sha256_quelle": "e6c2a2719f6a15eb6db823bccddf10fe2ddf34aa24b8b7beb881824cc25ec444",
+      "anpassung": null,
+      "sha256_kopie": "e6c2a2719f6a15eb6db823bccddf10fe2ddf34aa24b8b7beb881824cc25ec444"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/pg_benchmark_round_3.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/pg_benchmark_round_3.json",
+      "sha256_quelle": "cdaed64976dcd203bab71a5efaef7f438f9c753ae552a22cdd4f02777650afa3",
+      "anpassung": null,
+      "sha256_kopie": "cdaed64976dcd203bab71a5efaef7f438f9c753ae552a22cdd4f02777650afa3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/summary.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/benchmark_20261205T110904Z/summary.csv",
+      "sha256_quelle": "bcb4f8cea0c77407c4df39d3fc4aa4bcac1e7943bba441579e5114364be44574",
+      "anpassung": null,
+      "sha256_kopie": "bcb4f8cea0c77407c4df39d3fc4aa4bcac1e7943bba441579e5114364be44574"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/data_profile.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/data_profile.json",
+      "sha256_quelle": "0496a986dabd9defd8a54182b8da023b81e47ea3938a1fddb617ae7c170df36d",
+      "anpassung": null,
+      "sha256_kopie": "0496a986dabd9defd8a54182b8da023b81e47ea3938a1fddb617ae7c170df36d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/generator.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/generator.log",
+      "sha256_quelle": "28ff5808990e9561ab1e9b117e969a18aec89307cc2fdc9dc7a7a1f9d94f82bc",
+      "anpassung": null,
+      "sha256_kopie": "28ff5808990e9561ab1e9b117e969a18aec89307cc2fdc9dc7a7a1f9d94f82bc"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/indexanalyse_warm_2026-12-05.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/indexanalyse_warm_2026-12-05.json",
+      "sha256_quelle": "35f02929bb096e9baa70b1a50d92b4b7b8701a5f9fdcf616c4e48d97b7114e8e",
+      "anpassung": null,
+      "sha256_kopie": "35f02929bb096e9baa70b1a50d92b4b7b8701a5f9fdcf616c4e48d97b7114e8e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/indexanalyse_warm_2026-12-05.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/indexanalyse_warm_2026-12-05.log",
+      "sha256_quelle": "ba618fa34bbaf67fcae279ee092d1506a770c75dc9abc65b478053f08dc3f430",
+      "anpassung": null,
+      "sha256_kopie": "ba618fa34bbaf67fcae279ee092d1506a770c75dc9abc65b478053f08dc3f430"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/integrity_12.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/integrity_12.json",
+      "sha256_quelle": "afad16a07695b84b1a4e08e835ebc41bf235affd3a4050e2ecc66eeb7f2ba3c3",
+      "anpassung": null,
+      "sha256_kopie": "afad16a07695b84b1a4e08e835ebc41bf235affd3a4050e2ecc66eeb7f2ba3c3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/lauf_2026-12-05.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/lauf_2026-12-05.log",
+      "sha256_quelle": "0ba801546331fb05fe5f96dbb605c21673bcdb100199de99f55351fae97cbdd5",
+      "anpassung": null,
+      "sha256_kopie": "0ba801546331fb05fe5f96dbb605c21673bcdb100199de99f55351fae97cbdd5"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/negative_9.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/negative_9.json",
+      "sha256_quelle": "8e988421b4b5392fa24534450930334946e648ab80629255a0e55ca520d598f8",
+      "anpassung": null,
+      "sha256_kopie": "8e988421b4b5392fa24534450930334946e648ab80629255a0e55ca520d598f8"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/offline_verification.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/offline_verification.log",
+      "sha256_quelle": "f6bcc124cf2a967463f5c947915a7646ed4473da9b1431fcfd942e139ae72a5c",
+      "anpassung": null,
+      "sha256_kopie": "f6bcc124cf2a967463f5c947915a7646ed4473da9b1431fcfd942e139ae72a5c"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_1_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_1_1.log",
+      "sha256_quelle": "c836ab0cd8ef90831406688705a792b4c4300bcc37bb7714720b89286e646da0",
+      "anpassung": null,
+      "sha256_kopie": "c836ab0cd8ef90831406688705a792b4c4300bcc37bb7714720b89286e646da0"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_1_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_1_16.log",
+      "sha256_quelle": "061d331b5e535721b9662ed14430288aca7c1ac631743f0622ab255446ef1bd9",
+      "anpassung": null,
+      "sha256_kopie": "061d331b5e535721b9662ed14430288aca7c1ac631743f0622ab255446ef1bd9"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_1_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_1_4.log",
+      "sha256_quelle": "3afd10322fae2701fdbe1b63246a370c075c694e4cbd878914418cde98d5395e",
+      "anpassung": null,
+      "sha256_kopie": "3afd10322fae2701fdbe1b63246a370c075c694e4cbd878914418cde98d5395e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_2_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_2_1.log",
+      "sha256_quelle": "599cb828de80784459a90a13bbee06c21c69de261af7c7e0420559fdf7a5ee57",
+      "anpassung": null,
+      "sha256_kopie": "599cb828de80784459a90a13bbee06c21c69de261af7c7e0420559fdf7a5ee57"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_2_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_2_16.log",
+      "sha256_quelle": "94d80d51c8759b58d699fcccde574c1665a4c98f40ac4ff5da8804c64ae737e1",
+      "anpassung": null,
+      "sha256_kopie": "94d80d51c8759b58d699fcccde574c1665a4c98f40ac4ff5da8804c64ae737e1"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_2_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_2_4.log",
+      "sha256_quelle": "4b026043ae2cd82de6f7809b5d85458244e150bc6f57c14a4088a7e76521ba6b",
+      "anpassung": null,
+      "sha256_kopie": "4b026043ae2cd82de6f7809b5d85458244e150bc6f57c14a4088a7e76521ba6b"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_3_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_3_1.log",
+      "sha256_quelle": "469ab559cf7b209567b46b2837707e5e2ee30a24c2314d3e434763592348d177",
+      "anpassung": null,
+      "sha256_kopie": "469ab559cf7b209567b46b2837707e5e2ee30a24c2314d3e434763592348d177"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_3_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_3_16.log",
+      "sha256_quelle": "6cf129db3cddcf4ec2344cb42ac85df7c3181815f85bd35267a900f5271a7b9d",
+      "anpassung": null,
+      "sha256_kopie": "6cf129db3cddcf4ec2344cb42ac85df7c3181815f85bd35267a900f5271a7b9d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_3_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_3_4.log",
+      "sha256_quelle": "3d93bf62ff53a0e0509e9984401362b7298c18caf355a8dd6425631e4ba5a7e9",
+      "anpassung": null,
+      "sha256_kopie": "3d93bf62ff53a0e0509e9984401362b7298c18caf355a8dd6425631e4ba5a7e9"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_concurrency.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_concurrency.csv",
+      "sha256_quelle": "4536a1f71e0e6dbb52481a91adb32c809d24b085c2b1ef6cf6b534c0744320ed",
+      "anpassung": null,
+      "sha256_kopie": "4536a1f71e0e6dbb52481a91adb32c809d24b085c2b1ef6cf6b534c0744320ed"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_query.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/pgbench_query.sql",
+      "sha256_quelle": "185f2e79db578d38e50d1fe2f83df850f86f241c8438ba18eb16ad81393b41e8",
+      "anpassung": null,
+      "sha256_kopie": "185f2e79db578d38e50d1fe2f83df850f86f241c8438ba18eb16ad81393b41e8"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/postgres_copy_import.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/postgres_copy_import.log",
+      "sha256_quelle": "baa19351ee6852c9baf25631b1e08ed4ba2a5736c6947fcc8f763f64c4cec889",
+      "anpassung": null,
+      "sha256_kopie": "baa19351ee6852c9baf25631b1e08ed4ba2a5736c6947fcc8f763f64c4cec889"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/postgres_generator_verify.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/postgres_generator_verify.log",
+      "sha256_quelle": "03a74a031b75e4d39c7f988caaf4bd9dc75b952dfecf062b1fb29c75fcc2ea8d",
+      "anpassung": null,
+      "sha256_kopie": "03a74a031b75e4d39c7f988caaf4bd9dc75b952dfecf062b1fb29c75fcc2ea8d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/prepare.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/geraete_1m/prepare.json",
+      "sha256_quelle": "f64b21f50f2555c6203c6e46cdc6ddcadef1827c55533223d7fda3888dbba841",
+      "anpassung": null,
+      "sha256_kopie": "f64b21f50f2555c6203c6e46cdc6ddcadef1827c55533223d7fda3888dbba841"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/audit_after_validation.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/audit_after_validation.json",
+      "sha256_quelle": "8dae7526486e1bafceafa6d0c4749ab3399b46c12628dd97c700dc4d5348986b",
+      "anpassung": null,
+      "sha256_kopie": "8dae7526486e1bafceafa6d0c4749ab3399b46c12628dd97c700dc4d5348986b"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/KURZBERICHT.md",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/KURZBERICHT.md",
+      "sha256_quelle": "fca2084242d3f0fa81d62ef72f6305a397b56c7d96fc0239722309c9f7557332",
+      "anpassung": null,
+      "sha256_kopie": "fca2084242d3f0fa81d62ef72f6305a397b56c7d96fc0239722309c9f7557332"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q01_customer_history.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q01_customer_history.sql",
+      "sha256_quelle": "7f73d1327a4784ce4ab22000463e5d35878a62f4e964a39b7eb0827047954b8d",
+      "anpassung": null,
+      "sha256_kopie": "7f73d1327a4784ce4ab22000463e5d35878a62f4e964a39b7eb0827047954b8d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q02_upcoming_sessions_capacity.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q02_upcoming_sessions_capacity.sql",
+      "sha256_quelle": "932082a6cbe17ba71a7d03e7f13c438d19ebd7db5c522993ccbc8c04a92039aa",
+      "anpassung": null,
+      "sha256_kopie": "932082a6cbe17ba71a7d03e7f13c438d19ebd7db5c522993ccbc8c04a92039aa"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q03_available_equipment.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q03_available_equipment.sql",
+      "sha256_quelle": "5ac24fccbb4a0fd0912b208967a2ab1dcf29eff08d704859f799879e1e140e0c",
+      "anpassung": null,
+      "sha256_kopie": "5ac24fccbb4a0fd0912b208967a2ab1dcf29eff08d704859f799879e1e140e0c"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q04_unpaid_overdue_invoices.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q04_unpaid_overdue_invoices.sql",
+      "sha256_quelle": "1576bc8d1dd80e52da5a1e8dd928e41768b6fb69169862e816a46961bebb0e93",
+      "anpassung": null,
+      "sha256_kopie": "1576bc8d1dd80e52da5a1e8dd928e41768b6fb69169862e816a46961bebb0e93"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q05_monthly_revenue.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q05_monthly_revenue.sql",
+      "sha256_quelle": "142308753c471ed51727907dc748a632aa82a738c7c604b3ac19d98db56e0a82",
+      "anpassung": null,
+      "sha256_kopie": "142308753c471ed51727907dc748a632aa82a738c7c604b3ac19d98db56e0a82"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q06_instructor_schedule.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q06_instructor_schedule.sql",
+      "sha256_quelle": "b8e9282c5cac2a36b768dab0a086762b634ed272c544da537bdfe5f5e7a864c4",
+      "anpassung": null,
+      "sha256_kopie": "b8e9282c5cac2a36b768dab0a086762b634ed272c544da537bdfe5f5e7a864c4"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q07_equipment_allocation_overlap.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/Q07_equipment_allocation_overlap.sql",
+      "sha256_quelle": "358f0fc91bc6a988b2acb92a1b2345595a613962b98abc646d8aaa90525fa71e",
+      "anpassung": null,
+      "sha256_kopie": "358f0fc91bc6a988b2acb92a1b2345595a613962b98abc646d8aaa90525fa71e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/audit_after_benchmark.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/audit_after_benchmark.json",
+      "sha256_quelle": "a874f103dd257a246207c8ee6c9308aaf1edddfdf7b69ee42da9e41ea786acef",
+      "anpassung": null,
+      "sha256_kopie": "a874f103dd257a246207c8ee6c9308aaf1edddfdf7b69ee42da9e41ea786acef"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/benchmark_round_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/benchmark_round_1.log",
+      "sha256_quelle": "038bc27259eba65c2b7f16c5ead496682c1be709236ac390b69d725f851f1f39",
+      "anpassung": null,
+      "sha256_kopie": "038bc27259eba65c2b7f16c5ead496682c1be709236ac390b69d725f851f1f39"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/benchmark_round_2.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/benchmark_round_2.log",
+      "sha256_quelle": "b481836a06efbe87d727ac9fac161eccb6e6b3393128e7b20f324e1a4978f6a7",
+      "anpassung": null,
+      "sha256_kopie": "b481836a06efbe87d727ac9fac161eccb6e6b3393128e7b20f324e1a4978f6a7"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/benchmark_round_3.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/benchmark_round_3.log",
+      "sha256_quelle": "3e698fb143703266e3c32401c15958e60f14c9be66819da6122c8f57932fee2a",
+      "anpassung": null,
+      "sha256_kopie": "3e698fb143703266e3c32401c15958e60f14c9be66819da6122c8f57932fee2a"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/extra_query_rewrites_and_aba.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/extra_query_rewrites_and_aba.json",
+      "sha256_quelle": "d7678b70767042223eb7da32e4676aabb15218d0d10e56292651b37e3e45ebda",
+      "anpassung": null,
+      "sha256_kopie": "d7678b70767042223eb7da32e4676aabb15218d0d10e56292651b37e3e45ebda"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/pg_benchmark_round_1.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/pg_benchmark_round_1.json",
+      "sha256_quelle": "8276b73df73b1b1e4f0f0b66357ff3e9329b9df22e09f7c47a3d0ea9266c2e5b",
+      "anpassung": null,
+      "sha256_kopie": "8276b73df73b1b1e4f0f0b66357ff3e9329b9df22e09f7c47a3d0ea9266c2e5b"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/pg_benchmark_round_2.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/pg_benchmark_round_2.json",
+      "sha256_quelle": "cb2e911c3bbdd7f86074ba08af894e211a4fc5decb37128ee9c3dfc58c170e10",
+      "anpassung": null,
+      "sha256_kopie": "cb2e911c3bbdd7f86074ba08af894e211a4fc5decb37128ee9c3dfc58c170e10"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/pg_benchmark_round_3.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/pg_benchmark_round_3.json",
+      "sha256_quelle": "9f52adfd5512eb8287062ea828c8b12eaef2ed7c7620a598b09f83973fd6d072",
+      "anpassung": null,
+      "sha256_kopie": "9f52adfd5512eb8287062ea828c8b12eaef2ed7c7620a598b09f83973fd6d072"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/summary.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/benchmark_20261205T110741Z/summary.csv",
+      "sha256_quelle": "93c5421ca7b06dba00d6792e1c1f398425e94549f430082e3bc2e817c5cd9716",
+      "anpassung": null,
+      "sha256_kopie": "93c5421ca7b06dba00d6792e1c1f398425e94549f430082e3bc2e817c5cd9716"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/data_profile.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/data_profile.json",
+      "sha256_quelle": "294ef1d24db5271297ec88ba522d1b1641fff6b633720cf28a9ba423fc88a445",
+      "anpassung": null,
+      "sha256_kopie": "294ef1d24db5271297ec88ba522d1b1641fff6b633720cf28a9ba423fc88a445"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/generator.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/generator.log",
+      "sha256_quelle": "26245642a0432861facfe829770551de25acf43b26adafa7f7e5c21224e5d19a",
+      "anpassung": null,
+      "sha256_kopie": "26245642a0432861facfe829770551de25acf43b26adafa7f7e5c21224e5d19a"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/indexanalyse_warm_2026-12-05.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/indexanalyse_warm_2026-12-05.json",
+      "sha256_quelle": "dc66b26c41e3aa8ef2e24f010ae933db3b822757b40e5b2de71095d8dae7bd0a",
+      "anpassung": null,
+      "sha256_kopie": "dc66b26c41e3aa8ef2e24f010ae933db3b822757b40e5b2de71095d8dae7bd0a"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/indexanalyse_warm_2026-12-05.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/indexanalyse_warm_2026-12-05.log",
+      "sha256_quelle": "237a550c0dc3bad1d318e917070e77049ad390bdadedbbcb077bd5837acd7557",
+      "anpassung": null,
+      "sha256_kopie": "237a550c0dc3bad1d318e917070e77049ad390bdadedbbcb077bd5837acd7557"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/integrity_12.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/integrity_12.json",
+      "sha256_quelle": "afad16a07695b84b1a4e08e835ebc41bf235affd3a4050e2ecc66eeb7f2ba3c3",
+      "anpassung": null,
+      "sha256_kopie": "afad16a07695b84b1a4e08e835ebc41bf235affd3a4050e2ecc66eeb7f2ba3c3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/lauf_2026-12-05.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/lauf_2026-12-05.log",
+      "sha256_quelle": "f005f3994d93f5685f1ce53a0106d44fb08def5c3be498cd2e2eb0e7fe760bc3",
+      "anpassung": null,
+      "sha256_kopie": "f005f3994d93f5685f1ce53a0106d44fb08def5c3be498cd2e2eb0e7fe760bc3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/negative_9.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/negative_9.json",
+      "sha256_quelle": "8e988421b4b5392fa24534450930334946e648ab80629255a0e55ca520d598f8",
+      "anpassung": null,
+      "sha256_kopie": "8e988421b4b5392fa24534450930334946e648ab80629255a0e55ca520d598f8"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/negative_9_vor_runnerkorrektur_2026-12-05.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/negative_9_vor_runnerkorrektur_2026-12-05.json",
+      "sha256_quelle": "7c02aec0eede399825212302bd4f4c5dc7083107f7dcc1c16dd43bb81ae93d82",
+      "anpassung": null,
+      "sha256_kopie": "7c02aec0eede399825212302bd4f4c5dc7083107f7dcc1c16dd43bb81ae93d82"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/offline_verification.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/offline_verification.log",
+      "sha256_quelle": "a239c3ef16cf89a3ae6ed59535ba580464910a20ec4881c6e1b94b8086650b05",
+      "anpassung": null,
+      "sha256_kopie": "a239c3ef16cf89a3ae6ed59535ba580464910a20ec4881c6e1b94b8086650b05"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_1_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_1_1.log",
+      "sha256_quelle": "65be59c1cf06b804254dd9cabffb9052e034cf749d80af6dda3ec83ebdd8d2a0",
+      "anpassung": null,
+      "sha256_kopie": "65be59c1cf06b804254dd9cabffb9052e034cf749d80af6dda3ec83ebdd8d2a0"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_1_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_1_16.log",
+      "sha256_quelle": "06ff6ae8ae20d7e7b28221af8721f2eca6a6e0129c9600e7c3af4179b04b4adb",
+      "anpassung": null,
+      "sha256_kopie": "06ff6ae8ae20d7e7b28221af8721f2eca6a6e0129c9600e7c3af4179b04b4adb"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_1_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_1_4.log",
+      "sha256_quelle": "28f9d04b7b7a7e03274be32c1ff9be53b0f3ed781608e6e1222081e4a05ea557",
+      "anpassung": null,
+      "sha256_kopie": "28f9d04b7b7a7e03274be32c1ff9be53b0f3ed781608e6e1222081e4a05ea557"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_2_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_2_1.log",
+      "sha256_quelle": "e169231ad36919364692cd2058e84483b8e61833da22f3e77cf532d1012c961f",
+      "anpassung": null,
+      "sha256_kopie": "e169231ad36919364692cd2058e84483b8e61833da22f3e77cf532d1012c961f"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_2_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_2_16.log",
+      "sha256_quelle": "c9eb39e849201b5535d850c815843d0de060e4eeb5f41fbd8f0b827af777b0b2",
+      "anpassung": null,
+      "sha256_kopie": "c9eb39e849201b5535d850c815843d0de060e4eeb5f41fbd8f0b827af777b0b2"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_2_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_2_4.log",
+      "sha256_quelle": "595fcb7fdb17b68fccbd99f858abb55ba7c1e402afe7d92bfafc0e717264e48d",
+      "anpassung": null,
+      "sha256_kopie": "595fcb7fdb17b68fccbd99f858abb55ba7c1e402afe7d92bfafc0e717264e48d"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_3_1.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_3_1.log",
+      "sha256_quelle": "1c5d1a3a1e69d830d2bded6911648c24d44506f4ff56405f8b8ccf57e9a05425",
+      "anpassung": null,
+      "sha256_kopie": "1c5d1a3a1e69d830d2bded6911648c24d44506f4ff56405f8b8ccf57e9a05425"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_3_16.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_3_16.log",
+      "sha256_quelle": "ef32a96d050d859ec671cf40caca98716af2fb512d35048863ae8a8e8dc61fb3",
+      "anpassung": null,
+      "sha256_kopie": "ef32a96d050d859ec671cf40caca98716af2fb512d35048863ae8a8e8dc61fb3"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_3_4.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_3_4.log",
+      "sha256_quelle": "3de30c483010edb13cf7e36b7800c9112663f7d96b1a5c91c2c8c168f7f8769b",
+      "anpassung": null,
+      "sha256_kopie": "3de30c483010edb13cf7e36b7800c9112663f7d96b1a5c91c2c8c168f7f8769b"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_concurrency.csv",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_concurrency.csv",
+      "sha256_quelle": "ebff59f02fa34d05bb2c9e6a4a7b375bff64bd4c6cf621135bb387b15241a1c0",
+      "anpassung": null,
+      "sha256_kopie": "ebff59f02fa34d05bb2c9e6a4a7b375bff64bd4c6cf621135bb387b15241a1c0"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_query.sql",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/pgbench_query.sql",
+      "sha256_quelle": "185f2e79db578d38e50d1fe2f83df850f86f241c8438ba18eb16ad81393b41e8",
+      "anpassung": null,
+      "sha256_kopie": "185f2e79db578d38e50d1fe2f83df850f86f241c8438ba18eb16ad81393b41e8"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/postgres_copy_import.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/postgres_copy_import.log",
+      "sha256_quelle": "f0ad5757f437a6f9bbb516ba8697fdafc56b018d872b77b95026530f8e1312f0",
+      "anpassung": null,
+      "sha256_kopie": "f0ad5757f437a6f9bbb516ba8697fdafc56b018d872b77b95026530f8e1312f0"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/postgres_generator_verify.log",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/postgres_generator_verify.log",
+      "sha256_quelle": "7100fa774d5f42a32f564a7ad7c611936cdf247a527a70483cdc549180a1f4a5",
+      "anpassung": null,
+      "sha256_kopie": "7100fa774d5f42a32f564a7ad7c611936cdf247a527a70483cdc549180a1f4a5"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/prepare.json",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/results/standard_29k/prepare.json",
+      "sha256_quelle": "faa59e379c2f0de9682b85b6648ca7ce7bcce20f804c6011884af130162a373e",
+      "anpassung": null,
+      "sha256_kopie": "faa59e379c2f0de9682b85b6648ca7ce7bcce20f804c6011884af130162a373e"
+    },
+    {
+      "datei": "TauchDB_Reproduzierbare_Testsets_2026-12-02/scripts/indexanalyse.py",
+      "quelle": "TauchDB_Reproduzierbare_Testsets_2026-12-02/scripts/indexanalyse.py",
+      "sha256_quelle": "c0793898e676dbbbdcc189194eebbc0a33bcdf3f813e8b535844c8a76ddce425",
+      "anpassung": null,
+      "sha256_kopie": "c0793898e676dbbbdcc189194eebbc0a33bcdf3f813e8b535844c8a76ddce425"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/README.md",
+      "quelle": "SQL_Tests_2026-12-02/README.md",
+      "sha256_quelle": "29c54c5b32382abe468d370428df535f3b28ff759ef5d5a22e60a11e3011266e",
+      "anpassung": null,
+      "sha256_kopie": "29c54c5b32382abe468d370428df535f3b28ff759ef5d5a22e60a11e3011266e"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/ergebnisse/ERGEBNISSE.md",
+      "quelle": "SQL_Tests_2026-12-02/ergebnisse/ERGEBNISSE.md",
+      "sha256_quelle": "11c602ef681e847cc2d8264e61605ae32420ec92b9568b9e1d7167c961aaad14",
+      "anpassung": null,
+      "sha256_kopie": "11c602ef681e847cc2d8264e61605ae32420ec92b9568b9e1d7167c961aaad14"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/rahmenbedingungen/RAHMENBEDINGUNGEN.md",
+      "quelle": "SQL_Tests_2026-12-02/rahmenbedingungen/RAHMENBEDINGUNGEN.md",
+      "sha256_quelle": "d1e5b2b35fdcde5da20b7cd75f466aca1957552235ec74049ce0887dcd438d1f",
+      "anpassung": null,
+      "sha256_kopie": "d1e5b2b35fdcde5da20b7cd75f466aca1957552235ec74049ce0887dcd438d1f"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/ergebnisse/indexvergleich.csv",
+      "quelle": "SQL_Tests_2026-12-02/ergebnisse/indexvergleich.csv",
+      "sha256_quelle": "71ed4c617271674f90f7929b15c636963bff203fbcc8c658f3182995d70d68df",
+      "anpassung": null,
+      "sha256_kopie": "71ed4c617271674f90f7929b15c636963bff203fbcc8c658f3182995d70d68df"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/ergebnisse/lesezeiten.csv",
+      "quelle": "SQL_Tests_2026-12-02/ergebnisse/lesezeiten.csv",
+      "sha256_quelle": "ede981e1d86ed181c600c71c4e8a42e5dab7647e05f26f66cdf2dc062911c850",
+      "anpassung": null,
+      "sha256_kopie": "ede981e1d86ed181c600c71c4e8a42e5dab7647e05f26f66cdf2dc062911c850"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/00_schema.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/00_schema.sql",
+      "sha256_quelle": "ad8039c12a4e2f044dff4ee55e19ac4dd4ba44568fafd0db93bb7046e97d2ec8",
+      "anpassung": null,
+      "sha256_kopie": "ad8039c12a4e2f044dff4ee55e19ac4dd4ba44568fafd0db93bb7046e97d2ec8"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/01_tabellenzahlen.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/01_tabellenzahlen.sql",
+      "sha256_quelle": "868e810f67ea6b8bc9120e3d8d64886f951097573bae79f9b256c4d0ab577dc5",
+      "anpassung": null,
+      "sha256_kopie": "868e810f67ea6b8bc9120e3d8d64886f951097573bae79f9b256c4d0ab577dc5"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/02_integritaet.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/02_integritaet.sql",
+      "sha256_quelle": "ce1d15898cee603ac2ea98008cfb830e3fc2e072b70a2544b6d14b534a5f1dc3",
+      "anpassung": null,
+      "sha256_kopie": "ce1d15898cee603ac2ea98008cfb830e3fc2e072b70a2544b6d14b534a5f1dc3"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/03_datenprofil.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/03_datenprofil.sql",
+      "sha256_quelle": "d4b963178a1271a8d60029e7dcaa813395c89af7f7365ccae8cace45fa74749d",
+      "anpassung": null,
+      "sha256_kopie": "d4b963178a1271a8d60029e7dcaa813395c89af7f7365ccae8cace45fa74749d"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/04_indexinventar.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/04_indexinventar.sql",
+      "sha256_quelle": "493a9246d7996c0f072e3b01d5b3f83a8ca79eb18bddb6cf6594d2d0b4becaf1",
+      "anpassung": null,
+      "sha256_kopie": "493a9246d7996c0f072e3b01d5b3f83a8ca79eb18bddb6cf6594d2d0b4becaf1"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/05_workload.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/05_workload.sql",
+      "sha256_quelle": "16066e84360f093909af75bfe70be983ec439c2d453e3c1c3c08358a38a3408b",
+      "anpassung": null,
+      "sha256_kopie": "16066e84360f093909af75bfe70be983ec439c2d453e3c1c3c08358a38a3408b"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/06_ausfuehrungsplaene.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/06_ausfuehrungsplaene.sql",
+      "sha256_quelle": "1c80b9e3c1162724af24ed3c4457cabe49d957ad1f59f4a9fb3594969fc7e342",
+      "anpassung": null,
+      "sha256_kopie": "1c80b9e3c1162724af24ed3c4457cabe49d957ad1f59f4a9fb3594969fc7e342"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/07_indexvergleich.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/07_indexvergleich.sql",
+      "sha256_quelle": "ce8b3a142f7b7b3316ffd56f34535ec74eef7ca2121dc042313a2534cd924b23",
+      "anpassung": null,
+      "sha256_kopie": "ce8b3a142f7b7b3316ffd56f34535ec74eef7ca2121dc042313a2534cd924b23"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/08_schreibtest.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/08_schreibtest.sql",
+      "sha256_quelle": "d366f0d542b36b9eeb6d6fc372ba0ca3441ad683d15049774667a8b4cda19c37",
+      "anpassung": null,
+      "sha256_kopie": "d366f0d542b36b9eeb6d6fc372ba0ca3441ad683d15049774667a8b4cda19c37"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/09_geraetekonflikt_mit_treffer.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/09_geraetekonflikt_mit_treffer.sql",
+      "sha256_quelle": "fb928bc75a7bb23baffd1d4c957757c8ef655fef4871f9a036688ac82a4eccd5",
+      "anpassung": null,
+      "sha256_kopie": "fb928bc75a7bb23baffd1d4c957757c8ef655fef4871f9a036688ac82a4eccd5"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/ALLE_LESETESTS.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/ALLE_LESETESTS.sql",
+      "sha256_quelle": "4cf523353a26f5451bd95b87e3d089268847e1da84f94e6d91c68ad5d6d3ea81",
+      "anpassung": null,
+      "sha256_kopie": "4cf523353a26f5451bd95b87e3d089268847e1da84f94e6d91c68ad5d6d3ea81"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/negativ/N01_duplicate_customer_email.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/negativ/N01_duplicate_customer_email.sql",
+      "sha256_quelle": "db04e12c2119c0b3af62511b8a2897bf1e82daa75193f7a26865491306fe95ba",
+      "anpassung": null,
+      "sha256_kopie": "db04e12c2119c0b3af62511b8a2897bf1e82daa75193f7a26865491306fe95ba"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/negativ/N02_invalid_course_price.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/negativ/N02_invalid_course_price.sql",
+      "sha256_quelle": "cc1d0011ed84d075fe20010dc5f2717c9d5ca831f3c1ceaf83a76b56ed530de2",
+      "anpassung": null,
+      "sha256_kopie": "cc1d0011ed84d075fe20010dc5f2717c9d5ca831f3c1ceaf83a76b56ed530de2"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/negativ/N03_invalid_invoice_source.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/negativ/N03_invalid_invoice_source.sql",
+      "sha256_quelle": "aa9cc5c6f0dd64fe8aa2228f136f2d56b761fd6204a3d4834f40f00abe99e4eb",
+      "anpassung": null,
+      "sha256_kopie": "aa9cc5c6f0dd64fe8aa2228f136f2d56b761fd6204a3d4834f40f00abe99e4eb"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/negativ/N04_missing_allocation_detail.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/negativ/N04_missing_allocation_detail.sql",
+      "sha256_quelle": "2435380630e1769fca81d70bceca7cdd84bb09b821d533f8495dc6987a139525",
+      "anpassung": null,
+      "sha256_kopie": "2435380630e1769fca81d70bceca7cdd84bb09b821d533f8495dc6987a139525"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/negativ/N05_duplicate_active_booking.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/negativ/N05_duplicate_active_booking.sql",
+      "sha256_quelle": "d0554e36873045f2374b4974b2c01a87c94cbed6638de3a7f87e7eca2cb5886b",
+      "anpassung": null,
+      "sha256_kopie": "d0554e36873045f2374b4974b2c01a87c94cbed6638de3a7f87e7eca2cb5886b"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/negativ/N06_overlapping_equipment.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/negativ/N06_overlapping_equipment.sql",
+      "sha256_quelle": "0db6297af867fcbf7e226fca3d7a6866ae5d696e0dc354dc9c49126b69f73ef1",
+      "anpassung": null,
+      "sha256_kopie": "0db6297af867fcbf7e226fca3d7a6866ae5d696e0dc354dc9c49126b69f73ef1"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/negativ/N07_invoice_wrong_customer.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/negativ/N07_invoice_wrong_customer.sql",
+      "sha256_quelle": "cc9942c22b7d6a4db7562a188167788d28e825c034ced3ec24bb97c9cf9b526f",
+      "anpassung": null,
+      "sha256_kopie": "cc9942c22b7d6a4db7562a188167788d28e825c034ced3ec24bb97c9cf9b526f"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/negativ/N08_overlapping_customer_certification.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/negativ/N08_overlapping_customer_certification.sql",
+      "sha256_quelle": "19e3f0fcedb68635e2b9f37e527332b7ce9cb3d74937d8c653277525864aa53f",
+      "anpassung": null,
+      "sha256_kopie": "19e3f0fcedb68635e2b9f37e527332b7ce9cb3d74937d8c653277525864aa53f"
+    },
+    {
+      "datei": "SQL_Tests_2026-12-02/tests/negativ/N09_instructor_cross_type_overlap.sql",
+      "quelle": "SQL_Tests_2026-12-02/tests/negativ/N09_instructor_cross_type_overlap.sql",
+      "sha256_quelle": "3da20db9d90588f5abdecf57b09d9c4c57e3ddd20b48e2d30bee0ef60f41feb3",
+      "anpassung": null,
+      "sha256_kopie": "3da20db9d90588f5abdecf57b09d9c4c57e3ddd20b48e2d30bee0ef60f41feb3"
+    }
+  ]
+}

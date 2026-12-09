@@ -1,0 +1,307 @@
+{
+  "standard_29k_run1": {
+    "name": "standard_29k_run1",
+    "total_rows": 29462,
+    "check_count": 67553,
+    "check_passed": true,
+    "equipment_rows_share_pct": 29.31,
+    "business_rows_share_pct": 16.3,
+    "equipment_per_customer": 0.2,
+    "bookings_per_customer": 0.88,
+    "customers_with_confirmed_bookings_pct": 54.48,
+    "instructor_with_events_count": 4,
+    "instructors_inactive_count": 4,
+    "events_assigned_to_inactive": 0,
+    "instructor_top10pct_event_share_pct": 100.0,
+    "top_instructors": [
+      [
+        1,
+        290
+      ],
+      [
+        2,
+        84
+      ],
+      [
+        3,
+        22
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "equipment_defective_count": 42,
+    "defective_equipment_with_allocations": 42,
+    "equipment_retired_count": 0,
+    "status_events": {
+      "completed": 187,
+      "planned": 203,
+      "cancelled": 10
+    },
+    "status_allocations": {
+      "completed": 3357,
+      "active": 461
+    },
+    "booked_year_counts": {
+      "2026": 3000,
+      "2025": 1288,
+      "2028": 16,
+      "2027": 23,
+      "2024": 74
+    },
+    "invoice_year_counts": {
+      "2026": 2008,
+      "2025": 3275,
+      "2024": 67
+    },
+    "row_counts": {
+      "certifications": 4,
+      "customers": 5000,
+      "instructors": 80,
+      "customer_certifications": 5500,
+      "instructor_certifications": 80,
+      "courses": 6,
+      "dive_sites": 5,
+      "course_sessions": 300,
+      "dive_trips": 100,
+      "bookings": 4401,
+      "equipment": 1000,
+      "equipment_allocations": 3818,
+      "equipment_rentals": 2429,
+      "equipment_assignments": 389,
+      "equipment_maintenance": 1000,
+      "invoices": 5350
+    }
+  },
+  "equipment_100k_run1": {
+    "name": "equipment_100k_run1",
+    "total_rows": 100001,
+    "check_count": 271665,
+    "check_passed": true,
+    "equipment_rows_share_pct": 63.75,
+    "business_rows_share_pct": 4.8,
+    "equipment_per_customer": 1.475,
+    "bookings_per_customer": 0.88,
+    "customers_with_confirmed_bookings_pct": 54.48,
+    "instructor_with_events_count": 4,
+    "instructors_inactive_count": 4,
+    "events_assigned_to_inactive": 0,
+    "instructor_top10pct_event_share_pct": 100.0,
+    "top_instructors": [
+      [
+        1,
+        290
+      ],
+      [
+        2,
+        84
+      ],
+      [
+        3,
+        22
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "equipment_defective_count": 315,
+    "defective_equipment_with_allocations": 315,
+    "equipment_retired_count": 0,
+    "status_events": {
+      "completed": 187,
+      "planned": 203,
+      "cancelled": 10
+    },
+    "status_allocations": {
+      "completed": 24535,
+      "active": 3653
+    },
+    "booked_year_counts": {
+      "2026": 3000,
+      "2025": 1288,
+      "2028": 16,
+      "2027": 23,
+      "2024": 74
+    },
+    "invoice_year_counts": {
+      "2026": 2008,
+      "2025": 18622,
+      "2024": 144
+    },
+    "row_counts": {
+      "certifications": 4,
+      "customers": 5000,
+      "instructors": 80,
+      "customer_certifications": 5500,
+      "instructor_certifications": 80,
+      "courses": 6,
+      "dive_sites": 5,
+      "course_sessions": 300,
+      "dive_trips": 100,
+      "bookings": 4401,
+      "equipment": 7375,
+      "equipment_allocations": 28188,
+      "equipment_rentals": 17853,
+      "equipment_assignments": 2960,
+      "equipment_maintenance": 7375,
+      "invoices": 20774
+    }
+  },
+  "equipment_1m_run1": {
+    "name": "equipment_1m_run1",
+    "total_rows": 1000004,
+    "check_count": 2873237,
+    "check_passed": true,
+    "equipment_rows_share_pct": 76.75,
+    "business_rows_share_pct": 0.48,
+    "equipment_per_customer": 17.85,
+    "bookings_per_customer": 0.88,
+    "customers_with_confirmed_bookings_pct": 54.48,
+    "instructor_with_events_count": 4,
+    "instructors_inactive_count": 4,
+    "events_assigned_to_inactive": 0,
+    "instructor_top10pct_event_share_pct": 100.0,
+    "top_instructors": [
+      [
+        1,
+        290
+      ],
+      [
+        2,
+        84
+      ],
+      [
+        3,
+        22
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "equipment_defective_count": 3537,
+    "defective_equipment_with_allocations": 3537,
+    "equipment_retired_count": 0,
+    "status_events": {
+      "completed": 187,
+      "planned": 203,
+      "cancelled": 10
+    },
+    "status_allocations": {
+      "completed": 294268,
+      "active": 44868
+    },
+    "booked_year_counts": {
+      "2026": 3000,
+      "2025": 1288,
+      "2028": 16,
+      "2027": 23,
+      "2024": 74
+    },
+    "invoice_year_counts": {
+      "2026": 2008,
+      "2025": 214037,
+      "2024": 959
+    },
+    "row_counts": {
+      "certifications": 4,
+      "customers": 5000,
+      "instructors": 80,
+      "customer_certifications": 5500,
+      "instructor_certifications": 80,
+      "courses": 6,
+      "dive_sites": 5,
+      "course_sessions": 300,
+      "dive_trips": 100,
+      "bookings": 4401,
+      "equipment": 89252,
+      "equipment_allocations": 339136,
+      "equipment_rentals": 214083,
+      "equipment_assignments": 35801,
+      "equipment_maintenance": 89252,
+      "invoices": 217004
+    }
+  },
+  "operational_scaled": {
+    "name": "operational_scaled",
+    "total_rows": 156778,
+    "check_count": 400084,
+    "check_passed": true,
+    "equipment_rows_share_pct": 32.94,
+    "business_rows_share_pct": 19.24,
+    "equipment_per_customer": 0.3,
+    "bookings_per_customer": 1.384,
+    "customers_with_confirmed_bookings_pct": 69.11,
+    "instructor_with_events_count": 11,
+    "instructors_inactive_count": 10,
+    "events_assigned_to_inactive": 0,
+    "instructor_top10pct_event_share_pct": 100.0,
+    "top_instructors": [
+      [
+        1,
+        917
+      ],
+      [
+        2,
+        618
+      ],
+      [
+        3,
+        431
+      ],
+      [
+        4,
+        257
+      ],
+      [
+        5,
+        139
+      ]
+    ],
+    "equipment_defective_count": 235,
+    "defective_equipment_with_allocations": 235,
+    "equipment_retired_count": 0,
+    "status_events": {
+      "planned": 1505,
+      "completed": 934,
+      "cancelled": 61
+    },
+    "status_allocations": {
+      "completed": 19232,
+      "active": 3587
+    },
+    "booked_year_counts": {
+      "2026": 21307,
+      "2025": 5756,
+      "2028": 114,
+      "2027": 126,
+      "2024": 279,
+      "2029": 89
+    },
+    "invoice_year_counts": {
+      "2026": 14037,
+      "2025": 18109,
+      "2024": 251
+    },
+    "row_counts": {
+      "certifications": 4,
+      "customers": 20000,
+      "instructors": 180,
+      "customer_certifications": 22197,
+      "instructor_certifications": 180,
+      "courses": 6,
+      "dive_sites": 5,
+      "course_sessions": 1800,
+      "dive_trips": 700,
+      "bookings": 27671,
+      "equipment": 6000,
+      "equipment_allocations": 22819,
+      "equipment_rentals": 14356,
+      "equipment_assignments": 2463,
+      "equipment_maintenance": 6000,
+      "invoices": 32397
+    }
+  }
+}

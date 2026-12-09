@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/mnt/data/Portfolio3_TauchDB/work/tauchdb_generator-weitere_datenbankfunktionen/tauchdb_generator_v3.py", line 760, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/data/Portfolio3_TauchDB/work/tauchdb_generator-weitere_datenbankfunktionen/tauchdb_generator_v3.py", line 744, in main
+    generate(args)
+    ~~~~~~~~^^^^^^
+  File "/mnt/data/Portfolio3_TauchDB/work/tauchdb_generator-weitere_datenbankfunktionen/tauchdb_generator_v3.py", line 234, in generate
+    selected = rg.sample(candidates, occupied)
+  File "/usr/lib/python3.13/random.py", line 434, in sample
+    raise ValueError("Sample larger than population or is negative")
+ValueError: Sample larger than population or is negative

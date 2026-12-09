@@ -1,0 +1,38 @@
+[
+  {
+    "name": "kunden",
+    "value": 20000
+  },
+  {
+    "name": "buchungen",
+    "value": 111197
+  },
+  {
+    "name": "veranstaltungen",
+    "value": 10000
+  },
+  {
+    "name": "lehrer_gesamt",
+    "value": 180
+  },
+  {
+    "name": "lehrer_mit_veranstaltung",
+    "value": 25
+  },
+  {
+    "name": "ausgemusterte_geraete",
+    "value": 0
+  },
+  {
+    "name": "defekte_geraete_mit_historischer_belegung",
+    "value": 213
+  },
+  {
+    "name": "buchungen_vor_kundenerstellung",
+    "value": 109938
+  },
+  {
+    "name": "geplante_veranstaltungen_vor_snapshot",
+    "value": 2
+  }
+]

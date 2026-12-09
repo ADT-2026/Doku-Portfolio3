@@ -1,0 +1,1596 @@
+{
+  "04_indexinventar_original.sql": [
+    {
+      "sql": "SELECT p.tablename, p.indexname, p.indexdef,\n       pg_relation_size((quote_ident(p.schemaname) || '.' || quote_ident(p.indexname))::regclass) AS bytes\nFROM pg_indexes p\nWHERE p.schemaname = 'public'\nORDER BY p.tablename, p.indexname",
+      "row_count": 60,
+      "rows": [
+        {
+          "tablename": "bookings",
+          "indexname": "bookings_active_session_key",
+          "indexdef": "CREATE UNIQUE INDEX bookings_active_session_key ON public.bookings USING btree (customer_id, session_id) WHERE (booking_status <> 'cancelled'::\"BookingStatus\")",
+          "bytes": 942080
+        },
+        {
+          "tablename": "bookings",
+          "indexname": "bookings_active_trip_key",
+          "indexdef": "CREATE UNIQUE INDEX bookings_active_trip_key ON public.bookings USING btree (customer_id, trip_id) WHERE (booking_status <> 'cancelled'::\"BookingStatus\")",
+          "bytes": 925696
+        },
+        {
+          "tablename": "bookings",
+          "indexname": "bookings_pkey",
+          "indexdef": "CREATE UNIQUE INDEX bookings_pkey ON public.bookings USING btree (id)",
+          "bytes": 638976
+        },
+        {
+          "tablename": "bookings",
+          "indexname": "bookings_session_id_idx",
+          "indexdef": "CREATE INDEX bookings_session_id_idx ON public.bookings USING btree (session_id)",
+          "bytes": 385024
+        },
+        {
+          "tablename": "bookings",
+          "indexname": "bookings_trip_id_idx",
+          "indexdef": "CREATE INDEX bookings_trip_id_idx ON public.bookings USING btree (trip_id)",
+          "bytes": 262144
+        },
+        {
+          "tablename": "certifications",
+          "indexname": "certifications_name_organization_key",
+          "indexdef": "CREATE UNIQUE INDEX certifications_name_organization_key ON public.certifications USING btree (name, organization)",
+          "bytes": 16384
+        },
+        {
+          "tablename": "certifications",
+          "indexname": "certifications_pkey",
+          "indexdef": "CREATE UNIQUE INDEX certifications_pkey ON public.certifications USING btree (id)",
+          "bytes": 16384
+        },
+        {
+          "tablename": "course_sessions",
+          "indexname": "course_sessions_course_id_idx",
+          "indexdef": "CREATE INDEX course_sessions_course_id_idx ON public.course_sessions USING btree (course_id)",
+          "bytes": 40960
+        },
+        {
+          "tablename": "course_sessions",
+          "indexname": "course_sessions_instructor_id_start_at_idx",
+          "indexdef": "CREATE INDEX course_sessions_instructor_id_start_at_idx ON public.course_sessions USING btree (instructor_id, start_at)",
+          "bytes": 98304
+        },
+        {
+          "tablename": "course_sessions",
+          "indexname": "course_sessions_no_instructor_overlap",
+          "indexdef": "CREATE INDEX course_sessions_no_instructor_overlap ON public.course_sessions USING gist (instructor_id, tstzrange(start_at, end_at, '[)'::text)) WHERE (status <> 'cancelled'::\"ScheduleStatus\")",
+          "bytes": 131072
+        },
+        {
+          "tablename": "course_sessions",
+          "indexname": "course_sessions_pkey",
+          "indexdef": "CREATE UNIQUE INDEX course_sessions_pkey ON public.course_sessions USING btree (id)",
+          "bytes": 57344
+        },
+        {
+          "tablename": "courses",
+          "indexname": "courses_pkey",
+          "indexdef": "CREATE UNIQUE INDEX courses_pkey ON public.courses USING btree (id)",
+          "bytes": 16384
+        },
+        {
+          "tablename": "courses",
+          "indexname": "courses_required_certification_id_idx",
+          "indexdef": "CREATE INDEX courses_required_certification_id_idx ON public.courses USING btree (required_certification_id)",
+          "bytes": 16384
+        },
+        {
+          "tablename": "customer_certifications",
+          "indexname": "customer_certifications_certification_id_certificate_number_key",
+          "indexdef": "CREATE UNIQUE INDEX customer_certifications_certification_id_certificate_number_key ON public.customer_certifications USING btree (certification_id, certificate_number)",
+          "bytes": 1572864
+        },
+        {
+          "tablename": "customer_certifications",
+          "indexname": "customer_certifications_customer_id_certification_id_idx",
+          "indexdef": "CREATE INDEX customer_certifications_customer_id_certification_id_idx ON public.customer_certifications USING btree (customer_id, certification_id)",
+          "bytes": 516096
+        },
+        {
+          "tablename": "customer_certifications",
+          "indexname": "customer_certifications_no_overlap",
+          "indexdef": "CREATE INDEX customer_certifications_no_overlap ON public.customer_certifications USING gist (customer_id, certification_id, daterange(issued_at, COALESCE((expires_at + 1), 'infinity'::date), '[)'::text))",
+          "bytes": 1974272
+        },
+        {
+          "tablename": "customer_certifications",
+          "indexname": "customer_certifications_pkey",
+          "indexdef": "CREATE UNIQUE INDEX customer_certifications_pkey ON public.customer_certifications USING btree (id)",
+          "bytes": 516096
+        },
+        {
+          "tablename": "customers",
+          "indexname": "customers_email_key",
+          "indexdef": "CREATE UNIQUE INDEX customers_email_key ON public.customers USING btree (email)",
+          "bytes": 1187840
+        },
+        {
+          "tablename": "customers",
+          "indexname": "customers_email_lower_key",
+          "indexdef": "CREATE UNIQUE INDEX customers_email_lower_key ON public.customers USING btree (lower(email))",
+          "bytes": 1187840
+        },
+        {
+          "tablename": "customers",
+          "indexname": "customers_pkey",
+          "indexdef": "CREATE UNIQUE INDEX customers_pkey ON public.customers USING btree (id)",
+          "bytes": 466944
+        },
+        {
+          "tablename": "dive_sites",
+          "indexname": "dive_sites_pkey",
+          "indexdef": "CREATE UNIQUE INDEX dive_sites_pkey ON public.dive_sites USING btree (id)",
+          "bytes": 16384
+        },
+        {
+          "tablename": "dive_sites",
+          "indexname": "dive_sites_required_certification_id_idx",
+          "indexdef": "CREATE INDEX dive_sites_required_certification_id_idx ON public.dive_sites USING btree (required_certification_id)",
+          "bytes": 16384
+        },
+        {
+          "tablename": "dive_trips",
+          "indexname": "dive_trips_instructor_id_start_at_idx",
+          "indexdef": "CREATE INDEX dive_trips_instructor_id_start_at_idx ON public.dive_trips USING btree (instructor_id, start_at)",
+          "bytes": 40960
+        },
+        {
+          "tablename": "dive_trips",
+          "indexname": "dive_trips_no_instructor_overlap",
+          "indexdef": "CREATE INDEX dive_trips_no_instructor_overlap ON public.dive_trips USING gist (instructor_id, tstzrange(start_at, end_at, '[)'::text)) WHERE (status <> 'cancelled'::\"ScheduleStatus\")",
+          "bytes": 57344
+        },
+        {
+          "tablename": "dive_trips",
+          "indexname": "dive_trips_pkey",
+          "indexdef": "CREATE UNIQUE INDEX dive_trips_pkey ON public.dive_trips USING btree (id)",
+          "bytes": 32768
+        },
+        {
+          "tablename": "dive_trips",
+          "indexname": "dive_trips_site_id_idx",
+          "indexdef": "CREATE INDEX dive_trips_site_id_idx ON public.dive_trips USING btree (site_id)",
+          "bytes": 16384
+        },
+        {
+          "tablename": "equipment",
+          "indexname": "equipment_equipment_type_retired_at_idx",
+          "indexdef": "CREATE INDEX equipment_equipment_type_retired_at_idx ON public.equipment USING btree (equipment_type, retired_at)",
+          "bytes": 73728
+        },
+        {
+          "tablename": "equipment",
+          "indexname": "equipment_inventory_number_key",
+          "indexdef": "CREATE UNIQUE INDEX equipment_inventory_number_key ON public.equipment USING btree (inventory_number)",
+          "bytes": 204800
+        },
+        {
+          "tablename": "equipment",
+          "indexname": "equipment_pkey",
+          "indexdef": "CREATE UNIQUE INDEX equipment_pkey ON public.equipment USING btree (id)",
+          "bytes": 155648
+        },
+        {
+          "tablename": "equipment_allocations",
+          "indexname": "equipment_allocations_equipment_id_idx",
+          "indexdef": "CREATE INDEX equipment_allocations_equipment_id_idx ON public.equipment_allocations USING btree (equipment_id)",
+          "bytes": 319488
+        },
+        {
+          "tablename": "equipment_allocations",
+          "indexname": "equipment_allocations_id_allocation_type_key",
+          "indexdef": "CREATE UNIQUE INDEX equipment_allocations_id_allocation_type_key ON public.equipment_allocations USING btree (id, allocation_type)",
+          "bytes": 532480
+        },
+        {
+          "tablename": "equipment_allocations",
+          "indexname": "equipment_allocations_no_overlap",
+          "indexdef": "CREATE INDEX equipment_allocations_no_overlap ON public.equipment_allocations USING gist (equipment_id, tstzrange(start_at, end_at, '[)'::text)) WHERE (status <> 'cancelled'::\"AllocationStatus\")",
+          "bytes": 2031616
+        },
+        {
+          "tablename": "equipment_allocations",
+          "indexname": "equipment_allocations_pkey",
+          "indexdef": "CREATE UNIQUE INDEX equipment_allocations_pkey ON public.equipment_allocations USING btree (id)",
+          "bytes": 532480
+        },
+        {
+          "tablename": "equipment_allocations",
+          "indexname": "equipment_allocations_start_at_end_at_idx",
+          "indexdef": "CREATE INDEX equipment_allocations_start_at_end_at_idx ON public.equipment_allocations USING btree (start_at, end_at)",
+          "bytes": 376832
+        },
+        {
+          "tablename": "equipment_assignments",
+          "indexname": "equipment_assignments_allocation_id_allocation_type_key",
+          "indexdef": "CREATE UNIQUE INDEX equipment_assignments_allocation_id_allocation_type_key ON public.equipment_assignments USING btree (allocation_id, allocation_type)",
+          "bytes": 73728
+        },
+        {
+          "tablename": "equipment_assignments",
+          "indexname": "equipment_assignments_allocation_id_key",
+          "indexdef": "CREATE UNIQUE INDEX equipment_assignments_allocation_id_key ON public.equipment_assignments USING btree (allocation_id)",
+          "bytes": 73728
+        },
+        {
+          "tablename": "equipment_assignments",
+          "indexname": "equipment_assignments_booking_id_idx",
+          "indexdef": "CREATE INDEX equipment_assignments_booking_id_idx ON public.equipment_assignments USING btree (booking_id)",
+          "bytes": 90112
+        },
+        {
+          "tablename": "equipment_assignments",
+          "indexname": "equipment_assignments_pkey",
+          "indexdef": "CREATE UNIQUE INDEX equipment_assignments_pkey ON public.equipment_assignments USING btree (id)",
+          "bytes": 73728
+        },
+        {
+          "tablename": "equipment_maintenance",
+          "indexname": "equipment_maintenance_allocation_id_allocation_type_key",
+          "indexdef": "CREATE UNIQUE INDEX equipment_maintenance_allocation_id_allocation_type_key ON public.equipment_maintenance USING btree (allocation_id, allocation_type)",
+          "bytes": 155648
+        },
+        {
+          "tablename": "equipment_maintenance",
+          "indexname": "equipment_maintenance_allocation_id_key",
+          "indexdef": "CREATE UNIQUE INDEX equipment_maintenance_allocation_id_key ON public.equipment_maintenance USING btree (allocation_id)",
+          "bytes": 155648
+        },
+        {
+          "tablename": "equipment_maintenance",
+          "indexname": "equipment_maintenance_pkey",
+          "indexdef": "CREATE UNIQUE INDEX equipment_maintenance_pkey ON public.equipment_maintenance USING btree (id)",
+          "bytes": 155648
+        },
+        {
+          "tablename": "equipment_rentals",
+          "indexname": "equipment_rentals_allocation_id_allocation_type_key",
+          "indexdef": "CREATE UNIQUE INDEX equipment_rentals_allocation_id_allocation_type_key ON public.equipment_rentals USING btree (allocation_id, allocation_type)",
+          "bytes": 344064
+        },
+        {
+          "tablename": "equipment_rentals",
+          "indexname": "equipment_rentals_allocation_id_key",
+          "indexdef": "CREATE UNIQUE INDEX equipment_rentals_allocation_id_key ON public.equipment_rentals USING btree (allocation_id)",
+          "bytes": 344064
+        },
+        {
+          "tablename": "equipment_rentals",
+          "indexname": "equipment_rentals_customer_id_idx",
+          "indexdef": "CREATE INDEX equipment_rentals_customer_id_idx ON public.equipment_rentals USING btree (customer_id)",
+          "bytes": 360448
+        },
+        {
+          "tablename": "equipment_rentals",
+          "indexname": "equipment_rentals_pkey",
+          "indexdef": "CREATE UNIQUE INDEX equipment_rentals_pkey ON public.equipment_rentals USING btree (id)",
+          "bytes": 344064
+        },
+        {
+          "tablename": "instructor_certifications",
+          "indexname": "instructor_certifications_certification_id_certificate_numb_key",
+          "indexdef": "CREATE UNIQUE INDEX instructor_certifications_certification_id_certificate_numb_key ON public.instructor_certifications USING btree (certification_id, certificate_number)",
+          "bytes": 16384
+        },
+        {
+          "tablename": "instructor_certifications",
+          "indexname": "instructor_certifications_instructor_id_certification_id_idx",
+          "indexdef": "CREATE INDEX instructor_certifications_instructor_id_certification_id_idx ON public.instructor_certifications USING btree (instructor_id, certification_id)",
+          "bytes": 16384
+        },
+        {
+          "tablename": "instructor_certifications",
+          "indexname": "instructor_certifications_no_overlap",
+          "indexdef": "CREATE INDEX instructor_certifications_no_overlap ON public.instructor_certifications USING gist (instructor_id, certification_id, daterange(issued_at, COALESCE((expires_at + 1), 'infinity'::date), '[)'::text))",
+          "bytes": 8192
+        },
+        {
+          "tablename": "instructor_certifications",
+          "indexname": "instructor_certifications_pkey",
+          "indexdef": "CREATE UNIQUE INDEX instructor_certifications_pkey ON public.instructor_certifications USING btree (id)",
+          "bytes": 16384
+        },
+        {
+          "tablename": "instructors",
+          "indexname": "instructors_email_key",
+          "indexdef": "CREATE UNIQUE INDEX instructors_email_key ON public.instructors USING btree (email)",
+          "bytes": 32768
+        },
+        {
+          "tablename": "instructors",
+          "indexname": "instructors_email_lower_key",
+          "indexdef": "CREATE UNIQUE INDEX instructors_email_lower_key ON public.instructors USING btree (lower(email))",
+          "bytes": 32768
+        },
+        {
+          "tablename": "instructors",
+          "indexname": "instructors_pkey",
+          "indexdef": "CREATE UNIQUE INDEX instructors_pkey ON public.instructors USING btree (id)",
+          "bytes": 16384
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_booking_id_idx",
+          "indexdef": "CREATE INDEX invoices_booking_id_idx ON public.invoices USING btree (booking_id)",
+          "bytes": 524288
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_booking_id_key",
+          "indexdef": "CREATE UNIQUE INDEX invoices_booking_id_key ON public.invoices USING btree (booking_id)",
+          "bytes": 524288
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_customer_id_idx",
+          "indexdef": "CREATE INDEX invoices_customer_id_idx ON public.invoices USING btree (customer_id)",
+          "bytes": 671744
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_invoice_number_key",
+          "indexdef": "CREATE UNIQUE INDEX invoices_invoice_number_key ON public.invoices USING btree (invoice_number)",
+          "bytes": 1040384
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_paid_at_due_at_idx",
+          "indexdef": "CREATE INDEX invoices_paid_at_due_at_idx ON public.invoices USING btree (paid_at, due_at)",
+          "bytes": 524288
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_pkey",
+          "indexdef": "CREATE UNIQUE INDEX invoices_pkey ON public.invoices USING btree (id)",
+          "bytes": 745472
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_rental_id_idx",
+          "indexdef": "CREATE INDEX invoices_rental_id_idx ON public.invoices USING btree (rental_id)",
+          "bytes": 712704
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_rental_id_key",
+          "indexdef": "CREATE UNIQUE INDEX invoices_rental_id_key ON public.invoices USING btree (rental_id)",
+          "bytes": 712704
+        }
+      ]
+    },
+    {
+      "sql": "SELECT indexname, indexdef\nFROM pg_indexes\nWHERE schemaname = 'public'\n  AND indexname IN ('invoices_booking_id_key', 'invoices_booking_id_idx',\n                    'invoices_rental_id_key', 'invoices_rental_id_idx')\nORDER BY indexname",
+      "row_count": 4,
+      "rows": [
+        {
+          "indexname": "invoices_booking_id_idx",
+          "indexdef": "CREATE INDEX invoices_booking_id_idx ON public.invoices USING btree (booking_id)"
+        },
+        {
+          "indexname": "invoices_booking_id_key",
+          "indexdef": "CREATE UNIQUE INDEX invoices_booking_id_key ON public.invoices USING btree (booking_id)"
+        },
+        {
+          "indexname": "invoices_rental_id_idx",
+          "indexdef": "CREATE INDEX invoices_rental_id_idx ON public.invoices USING btree (rental_id)"
+        },
+        {
+          "indexname": "invoices_rental_id_key",
+          "indexdef": "CREATE UNIQUE INDEX invoices_rental_id_key ON public.invoices USING btree (rental_id)"
+        }
+      ]
+    },
+    {
+      "sql": "SELECT conrelid::regclass AS tabelle, contype, count(*) AS anzahl\nFROM pg_constraint\nWHERE connamespace = 'public'::regnamespace\nGROUP BY conrelid, contype ORDER BY conrelid::regclass::text, contype",
+      "row_count": 49,
+      "rows": [
+        {
+          "tabelle": "bookings",
+          "contype": "c",
+          "anzahl": 2
+        },
+        {
+          "tabelle": "bookings",
+          "contype": "f",
+          "anzahl": 3
+        },
+        {
+          "tabelle": "bookings",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "certifications",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "courses",
+          "contype": "c",
+          "anzahl": 2
+        },
+        {
+          "tabelle": "courses",
+          "contype": "f",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "courses",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "course_sessions",
+          "contype": "c",
+          "anzahl": 2
+        },
+        {
+          "tabelle": "course_sessions",
+          "contype": "f",
+          "anzahl": 2
+        },
+        {
+          "tabelle": "course_sessions",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "course_sessions",
+          "contype": "x",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "customer_certifications",
+          "contype": "c",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "customer_certifications",
+          "contype": "f",
+          "anzahl": 2
+        },
+        {
+          "tabelle": "customer_certifications",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "customer_certifications",
+          "contype": "x",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "customers",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "dive_sites",
+          "contype": "c",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "dive_sites",
+          "contype": "f",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "dive_sites",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "dive_trips",
+          "contype": "c",
+          "anzahl": 3
+        },
+        {
+          "tabelle": "dive_trips",
+          "contype": "f",
+          "anzahl": 2
+        },
+        {
+          "tabelle": "dive_trips",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "dive_trips",
+          "contype": "x",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_allocations",
+          "contype": "c",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_allocations",
+          "contype": "f",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_allocations",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_allocations",
+          "contype": "t",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_allocations",
+          "contype": "x",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_assignments",
+          "contype": "c",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_assignments",
+          "contype": "f",
+          "anzahl": 2
+        },
+        {
+          "tabelle": "equipment_assignments",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_assignments",
+          "contype": "t",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_maintenance",
+          "contype": "c",
+          "anzahl": 2
+        },
+        {
+          "tabelle": "equipment_maintenance",
+          "contype": "f",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_maintenance",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_maintenance",
+          "contype": "t",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_rentals",
+          "contype": "c",
+          "anzahl": 2
+        },
+        {
+          "tabelle": "equipment_rentals",
+          "contype": "f",
+          "anzahl": 2
+        },
+        {
+          "tabelle": "equipment_rentals",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "equipment_rentals",
+          "contype": "t",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "instructor_certifications",
+          "contype": "c",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "instructor_certifications",
+          "contype": "f",
+          "anzahl": 2
+        },
+        {
+          "tabelle": "instructor_certifications",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "instructor_certifications",
+          "contype": "x",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "instructors",
+          "contype": "p",
+          "anzahl": 1
+        },
+        {
+          "tabelle": "invoices",
+          "contype": "c",
+          "anzahl": 4
+        },
+        {
+          "tabelle": "invoices",
+          "contype": "f",
+          "anzahl": 3
+        },
+        {
+          "tabelle": "invoices",
+          "contype": "p",
+          "anzahl": 1
+        }
+      ]
+    },
+    {
+      "sql": "SELECT tgrelid::regclass AS tabelle, tgname, tgenabled\nFROM pg_trigger\nWHERE NOT tgisinternal AND tgrelid IN (\n    SELECT oid FROM pg_class WHERE relnamespace = 'public'::regnamespace\n) ORDER BY tgrelid::regclass::text, tgname",
+      "row_count": 8,
+      "rows": [
+        {
+          "tabelle": "bookings",
+          "tgname": "bookings_rules",
+          "tgenabled": "O"
+        },
+        {
+          "tabelle": "course_sessions",
+          "tgname": "course_sessions_instructor_availability",
+          "tgenabled": "O"
+        },
+        {
+          "tabelle": "dive_trips",
+          "tgname": "dive_trips_instructor_availability",
+          "tgenabled": "O"
+        },
+        {
+          "tabelle": "equipment_allocations",
+          "tgname": "equipment_allocations_detail_required",
+          "tgenabled": "O"
+        },
+        {
+          "tabelle": "equipment_assignments",
+          "tgname": "equipment_assignments_keep_allocation",
+          "tgenabled": "O"
+        },
+        {
+          "tabelle": "equipment_maintenance",
+          "tgname": "equipment_maintenance_keep_allocation",
+          "tgenabled": "O"
+        },
+        {
+          "tabelle": "equipment_rentals",
+          "tgname": "equipment_rentals_keep_allocation",
+          "tgenabled": "O"
+        },
+        {
+          "tabelle": "invoices",
+          "tgname": "invoices_customer_check",
+          "tgenabled": "O"
+        }
+      ]
+    },
+    {
+      "sql": "SELECT relname, relrowsecurity FROM pg_class\nWHERE relnamespace = 'public'::regnamespace AND relkind = 'r' ORDER BY relname",
+      "row_count": 16,
+      "rows": [
+        {
+          "relname": "bookings",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "certifications",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "course_sessions",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "courses",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "customer_certifications",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "customers",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "dive_sites",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "dive_trips",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "equipment",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "equipment_allocations",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "equipment_assignments",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "equipment_maintenance",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "equipment_rentals",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "instructor_certifications",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "instructors",
+          "relrowsecurity": true
+        },
+        {
+          "relname": "invoices",
+          "relrowsecurity": true
+        }
+      ]
+    }
+  ],
+  "12_redundante_indexanalyse.sql": [
+    {
+      "sql": "SELECT p.tablename,p.indexname,pg_size_pretty(pg_relation_size(\n  (quote_ident(p.schemaname)||'.'||quote_ident(p.indexname))::regclass)) AS groesse,\n  p.indexdef\nFROM pg_indexes p WHERE p.schemaname='public' AND p.tablename IN ('invoices','bookings')\nORDER BY p.tablename,p.indexname",
+      "row_count": 13,
+      "rows": [
+        {
+          "tablename": "bookings",
+          "indexname": "bookings_active_session_key",
+          "groesse": "920 kB",
+          "indexdef": "CREATE UNIQUE INDEX bookings_active_session_key ON public.bookings USING btree (customer_id, session_id) WHERE (booking_status <> 'cancelled'::\"BookingStatus\")"
+        },
+        {
+          "tablename": "bookings",
+          "indexname": "bookings_active_trip_key",
+          "groesse": "904 kB",
+          "indexdef": "CREATE UNIQUE INDEX bookings_active_trip_key ON public.bookings USING btree (customer_id, trip_id) WHERE (booking_status <> 'cancelled'::\"BookingStatus\")"
+        },
+        {
+          "tablename": "bookings",
+          "indexname": "bookings_pkey",
+          "groesse": "624 kB",
+          "indexdef": "CREATE UNIQUE INDEX bookings_pkey ON public.bookings USING btree (id)"
+        },
+        {
+          "tablename": "bookings",
+          "indexname": "bookings_session_id_idx",
+          "groesse": "376 kB",
+          "indexdef": "CREATE INDEX bookings_session_id_idx ON public.bookings USING btree (session_id)"
+        },
+        {
+          "tablename": "bookings",
+          "indexname": "bookings_trip_id_idx",
+          "groesse": "256 kB",
+          "indexdef": "CREATE INDEX bookings_trip_id_idx ON public.bookings USING btree (trip_id)"
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_booking_id_idx",
+          "groesse": "512 kB",
+          "indexdef": "CREATE INDEX invoices_booking_id_idx ON public.invoices USING btree (booking_id)"
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_booking_id_key",
+          "groesse": "512 kB",
+          "indexdef": "CREATE UNIQUE INDEX invoices_booking_id_key ON public.invoices USING btree (booking_id)"
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_customer_id_idx",
+          "groesse": "656 kB",
+          "indexdef": "CREATE INDEX invoices_customer_id_idx ON public.invoices USING btree (customer_id)"
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_invoice_number_key",
+          "groesse": "1016 kB",
+          "indexdef": "CREATE UNIQUE INDEX invoices_invoice_number_key ON public.invoices USING btree (invoice_number)"
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_paid_at_due_at_idx",
+          "groesse": "512 kB",
+          "indexdef": "CREATE INDEX invoices_paid_at_due_at_idx ON public.invoices USING btree (paid_at, due_at)"
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_pkey",
+          "groesse": "728 kB",
+          "indexdef": "CREATE UNIQUE INDEX invoices_pkey ON public.invoices USING btree (id)"
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_rental_id_idx",
+          "groesse": "696 kB",
+          "indexdef": "CREATE INDEX invoices_rental_id_idx ON public.invoices USING btree (rental_id)"
+        },
+        {
+          "tablename": "invoices",
+          "indexname": "invoices_rental_id_key",
+          "groesse": "696 kB",
+          "indexdef": "CREATE UNIQUE INDEX invoices_rental_id_key ON public.invoices USING btree (rental_id)"
+        }
+      ]
+    },
+    {
+      "sql": "SELECT indexname, indexdef FROM pg_indexes WHERE schemaname='public'\nAND indexname IN ('invoices_booking_id_idx','invoices_booking_id_key',\n                  'invoices_rental_id_idx','invoices_rental_id_key')\nORDER BY indexname",
+      "row_count": 4,
+      "rows": [
+        {
+          "indexname": "invoices_booking_id_idx",
+          "indexdef": "CREATE INDEX invoices_booking_id_idx ON public.invoices USING btree (booking_id)"
+        },
+        {
+          "indexname": "invoices_booking_id_key",
+          "indexdef": "CREATE UNIQUE INDEX invoices_booking_id_key ON public.invoices USING btree (booking_id)"
+        },
+        {
+          "indexname": "invoices_rental_id_idx",
+          "indexdef": "CREATE INDEX invoices_rental_id_idx ON public.invoices USING btree (rental_id)"
+        },
+        {
+          "indexname": "invoices_rental_id_key",
+          "indexdef": "CREATE UNIQUE INDEX invoices_rental_id_key ON public.invoices USING btree (rental_id)"
+        }
+      ]
+    }
+  ],
+  "13_db_groessen_und_indexnutzung.sql": [
+    {
+      "sql": "SELECT current_database() AS database,version() AS serverversion,\n current_setting('shared_buffers') AS shared_buffers,\n current_setting('work_mem') AS work_mem,\n pg_size_pretty(pg_database_size(current_database())) AS db_size",
+      "row_count": 1,
+      "rows": [
+        {
+          "database": "tauchdb_bench",
+          "serverversion": "PostgreSQL 17.11 (Debian 17.11-1.pgdg13+2) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+          "shared_buffers": "128MB",
+          "work_mem": "4MB",
+          "db_size": "44 MB"
+        }
+      ]
+    },
+    {
+      "sql": "SELECT relname AS table_name,n_live_tup AS geschatzte_zeilen,\n pg_size_pretty(pg_total_relation_size(relid)) AS total_size,\n seq_scan,idx_scan,n_tup_ins,n_tup_upd,n_tup_del\nFROM pg_stat_user_tables WHERE schemaname='public'\nORDER BY pg_total_relation_size(relid) DESC",
+      "row_count": 16,
+      "rows": [
+        {
+          "table_name": "invoices",
+          "geschatzte_zeilen": 32397,
+          "total_size": "7920 kB",
+          "seq_scan": 17,
+          "idx_scan": 7,
+          "n_tup_ins": 32397,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "customer_certifications",
+          "geschatzte_zeilen": 22197,
+          "total_size": "6040 kB",
+          "seq_scan": 14,
+          "idx_scan": 37883,
+          "n_tup_ins": 22198,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "equipment_allocations",
+          "geschatzte_zeilen": 22819,
+          "total_size": "5264 kB",
+          "seq_scan": 15,
+          "idx_scan": 68465,
+          "n_tup_ins": 22821,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "bookings",
+          "geschatzte_zeilen": 27671,
+          "total_size": "5152 kB",
+          "seq_scan": 17,
+          "idx_scan": 68150,
+          "n_tup_ins": 27672,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "customers",
+          "geschatzte_zeilen": 20000,
+          "total_size": "5112 kB",
+          "seq_scan": 7,
+          "idx_scan": 96622,
+          "n_tup_ins": 20001,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "equipment_rentals",
+          "geschatzte_zeilen": 14356,
+          "total_size": "2472 kB",
+          "seq_scan": 12,
+          "idx_scan": 43072,
+          "n_tup_ins": 14356,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "equipment",
+          "geschatzte_zeilen": 6000,
+          "total_size": "1224 kB",
+          "seq_scan": 7,
+          "idx_scan": 22821,
+          "n_tup_ins": 6000,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "equipment_maintenance",
+          "geschatzte_zeilen": 6000,
+          "total_size": "1128 kB",
+          "seq_scan": 9,
+          "idx_scan": 6001,
+          "n_tup_ins": 6000,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "equipment_assignments",
+          "geschatzte_zeilen": 2463,
+          "total_size": "552 kB",
+          "seq_scan": 11,
+          "idx_scan": 2464,
+          "n_tup_ins": 2463,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "course_sessions",
+          "geschatzte_zeilen": 1800,
+          "total_size": "472 kB",
+          "seq_scan": 14,
+          "idx_scan": 44672,
+          "n_tup_ins": 1800,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "dive_trips",
+          "geschatzte_zeilen": 700,
+          "total_size": "232 kB",
+          "seq_scan": 13,
+          "idx_scan": 18109,
+          "n_tup_ins": 700,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "instructors",
+          "geschatzte_zeilen": 180,
+          "total_size": "128 kB",
+          "seq_scan": 6,
+          "idx_scan": 2681,
+          "n_tup_ins": 180,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "instructor_certifications",
+          "geschatzte_zeilen": 180,
+          "total_size": "104 kB",
+          "seq_scan": 11,
+          "idx_scan": 181,
+          "n_tup_ins": 180,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "dive_sites",
+          "geschatzte_zeilen": 5,
+          "total_size": "48 kB",
+          "seq_scan": 7,
+          "idx_scan": 8128,
+          "n_tup_ins": 5,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "courses",
+          "geschatzte_zeilen": 6,
+          "total_size": "48 kB",
+          "seq_scan": 9,
+          "idx_scan": 21479,
+          "n_tup_ins": 6,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        },
+        {
+          "table_name": "certifications",
+          "geschatzte_zeilen": 4,
+          "total_size": "48 kB",
+          "seq_scan": 5,
+          "idx_scan": 22386,
+          "n_tup_ins": 4,
+          "n_tup_upd": 0,
+          "n_tup_del": 0
+        }
+      ]
+    },
+    {
+      "sql": "SELECT s.relname AS table_name,s.indexrelname AS indexname,\n s.idx_scan,s.idx_tup_read,s.idx_tup_fetch,\n pg_size_pretty(pg_relation_size(s.indexrelid)) AS index_size\nFROM pg_stat_user_indexes s\nWHERE schemaname='public'\nORDER BY pg_relation_size(s.indexrelid) DESC",
+      "row_count": 60,
+      "rows": [
+        {
+          "table_name": "equipment_allocations",
+          "indexname": "equipment_allocations_no_overlap",
+          "idx_scan": 22821,
+          "idx_tup_read": 22821,
+          "idx_tup_fetch": 22821,
+          "index_size": "1984 kB"
+        },
+        {
+          "table_name": "customer_certifications",
+          "indexname": "customer_certifications_no_overlap",
+          "idx_scan": 37878,
+          "idx_tup_read": 37878,
+          "idx_tup_fetch": 37878,
+          "index_size": "1928 kB"
+        },
+        {
+          "table_name": "customer_certifications",
+          "indexname": "customer_certifications_certification_id_certificate_number_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "1536 kB"
+        },
+        {
+          "table_name": "customers",
+          "indexname": "customers_email_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "1160 kB"
+        },
+        {
+          "table_name": "customers",
+          "indexname": "customers_email_lower_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "1160 kB"
+        },
+        {
+          "table_name": "invoices",
+          "indexname": "invoices_invoice_number_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "1016 kB"
+        },
+        {
+          "table_name": "bookings",
+          "indexname": "bookings_active_session_key",
+          "idx_scan": 1,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "920 kB"
+        },
+        {
+          "table_name": "bookings",
+          "indexname": "bookings_active_trip_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "904 kB"
+        },
+        {
+          "table_name": "invoices",
+          "indexname": "invoices_pkey",
+          "idx_scan": 3,
+          "idx_tup_read": 3,
+          "idx_tup_fetch": 3,
+          "index_size": "728 kB"
+        },
+        {
+          "table_name": "invoices",
+          "indexname": "invoices_rental_id_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "696 kB"
+        },
+        {
+          "table_name": "invoices",
+          "indexname": "invoices_rental_id_idx",
+          "idx_scan": 2,
+          "idx_tup_read": 2,
+          "idx_tup_fetch": 2,
+          "index_size": "696 kB"
+        },
+        {
+          "table_name": "invoices",
+          "indexname": "invoices_customer_id_idx",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "656 kB"
+        },
+        {
+          "table_name": "bookings",
+          "indexname": "bookings_pkey",
+          "idx_scan": 38549,
+          "idx_tup_read": 38549,
+          "idx_tup_fetch": 38549,
+          "index_size": "624 kB"
+        },
+        {
+          "table_name": "equipment_allocations",
+          "indexname": "equipment_allocations_pkey",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "520 kB"
+        },
+        {
+          "table_name": "equipment_allocations",
+          "indexname": "equipment_allocations_id_allocation_type_key",
+          "idx_scan": 45640,
+          "idx_tup_read": 45640,
+          "idx_tup_fetch": 45640,
+          "index_size": "520 kB"
+        },
+        {
+          "table_name": "invoices",
+          "indexname": "invoices_booking_id_idx",
+          "idx_scan": 2,
+          "idx_tup_read": 2,
+          "idx_tup_fetch": 2,
+          "index_size": "512 kB"
+        },
+        {
+          "table_name": "invoices",
+          "indexname": "invoices_paid_at_due_at_idx",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "512 kB"
+        },
+        {
+          "table_name": "invoices",
+          "indexname": "invoices_booking_id_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "512 kB"
+        },
+        {
+          "table_name": "customer_certifications",
+          "indexname": "customer_certifications_customer_id_certification_id_idx",
+          "idx_scan": 4,
+          "idx_tup_read": 4,
+          "idx_tup_fetch": 4,
+          "index_size": "504 kB"
+        },
+        {
+          "table_name": "customer_certifications",
+          "indexname": "customer_certifications_pkey",
+          "idx_scan": 1,
+          "idx_tup_read": 1,
+          "idx_tup_fetch": 1,
+          "index_size": "504 kB"
+        },
+        {
+          "table_name": "customers",
+          "indexname": "customers_pkey",
+          "idx_scan": 96622,
+          "idx_tup_read": 96622,
+          "idx_tup_fetch": 96622,
+          "index_size": "456 kB"
+        },
+        {
+          "table_name": "bookings",
+          "indexname": "bookings_session_id_idx",
+          "idx_scan": 21480,
+          "idx_tup_read": 164426,
+          "idx_tup_fetch": 20151,
+          "index_size": "376 kB"
+        },
+        {
+          "table_name": "equipment_allocations",
+          "indexname": "equipment_allocations_start_at_end_at_idx",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "368 kB"
+        },
+        {
+          "table_name": "equipment_rentals",
+          "indexname": "equipment_rentals_customer_id_idx",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "352 kB"
+        },
+        {
+          "table_name": "equipment_rentals",
+          "indexname": "equipment_rentals_pkey",
+          "idx_scan": 28715,
+          "idx_tup_read": 28715,
+          "idx_tup_fetch": 28715,
+          "index_size": "336 kB"
+        },
+        {
+          "table_name": "equipment_rentals",
+          "indexname": "equipment_rentals_allocation_id_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "336 kB"
+        },
+        {
+          "table_name": "equipment_rentals",
+          "indexname": "equipment_rentals_allocation_id_allocation_type_key",
+          "idx_scan": 14357,
+          "idx_tup_read": 14356,
+          "idx_tup_fetch": 14356,
+          "index_size": "336 kB"
+        },
+        {
+          "table_name": "equipment_allocations",
+          "indexname": "equipment_allocations_equipment_id_idx",
+          "idx_scan": 4,
+          "idx_tup_read": 4,
+          "idx_tup_fetch": 4,
+          "index_size": "312 kB"
+        },
+        {
+          "table_name": "bookings",
+          "indexname": "bookings_trip_id_idx",
+          "idx_scan": 8120,
+          "idx_tup_read": 74601,
+          "idx_tup_fetch": 22683,
+          "index_size": "256 kB"
+        },
+        {
+          "table_name": "equipment",
+          "indexname": "equipment_inventory_number_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "200 kB"
+        },
+        {
+          "table_name": "equipment",
+          "indexname": "equipment_pkey",
+          "idx_scan": 22821,
+          "idx_tup_read": 22821,
+          "idx_tup_fetch": 22821,
+          "index_size": "152 kB"
+        },
+        {
+          "table_name": "equipment_maintenance",
+          "indexname": "equipment_maintenance_pkey",
+          "idx_scan": 1,
+          "idx_tup_read": 1,
+          "idx_tup_fetch": 1,
+          "index_size": "152 kB"
+        },
+        {
+          "table_name": "equipment_maintenance",
+          "indexname": "equipment_maintenance_allocation_id_allocation_type_key",
+          "idx_scan": 6000,
+          "idx_tup_read": 6000,
+          "idx_tup_fetch": 6000,
+          "index_size": "152 kB"
+        },
+        {
+          "table_name": "equipment_maintenance",
+          "indexname": "equipment_maintenance_allocation_id_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "152 kB"
+        },
+        {
+          "table_name": "course_sessions",
+          "indexname": "course_sessions_no_instructor_overlap",
+          "idx_scan": 4879,
+          "idx_tup_read": 1754,
+          "idx_tup_fetch": 1754,
+          "index_size": "128 kB"
+        },
+        {
+          "table_name": "course_sessions",
+          "indexname": "course_sessions_instructor_id_start_at_idx",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "96 kB"
+        },
+        {
+          "table_name": "equipment_assignments",
+          "indexname": "equipment_assignments_booking_id_idx",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "88 kB"
+        },
+        {
+          "table_name": "equipment_assignments",
+          "indexname": "equipment_assignments_pkey",
+          "idx_scan": 1,
+          "idx_tup_read": 1,
+          "idx_tup_fetch": 1,
+          "index_size": "72 kB"
+        },
+        {
+          "table_name": "equipment",
+          "indexname": "equipment_equipment_type_retired_at_idx",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "72 kB"
+        },
+        {
+          "table_name": "equipment_assignments",
+          "indexname": "equipment_assignments_allocation_id_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "72 kB"
+        },
+        {
+          "table_name": "equipment_assignments",
+          "indexname": "equipment_assignments_allocation_id_allocation_type_key",
+          "idx_scan": 2463,
+          "idx_tup_read": 2463,
+          "idx_tup_fetch": 2463,
+          "index_size": "72 kB"
+        },
+        {
+          "table_name": "course_sessions",
+          "indexname": "course_sessions_pkey",
+          "idx_scan": 39793,
+          "idx_tup_read": 39793,
+          "idx_tup_fetch": 39793,
+          "index_size": "56 kB"
+        },
+        {
+          "table_name": "dive_trips",
+          "indexname": "dive_trips_no_instructor_overlap",
+          "idx_scan": 3125,
+          "idx_tup_read": 686,
+          "idx_tup_fetch": 686,
+          "index_size": "56 kB"
+        },
+        {
+          "table_name": "course_sessions",
+          "indexname": "course_sessions_course_id_idx",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "40 kB"
+        },
+        {
+          "table_name": "dive_trips",
+          "indexname": "dive_trips_instructor_id_start_at_idx",
+          "idx_scan": 4,
+          "idx_tup_read": 4,
+          "idx_tup_fetch": 4,
+          "index_size": "40 kB"
+        },
+        {
+          "table_name": "instructors",
+          "indexname": "instructors_email_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "32 kB"
+        },
+        {
+          "table_name": "instructors",
+          "indexname": "instructors_email_lower_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "32 kB"
+        },
+        {
+          "table_name": "dive_trips",
+          "indexname": "dive_trips_pkey",
+          "idx_scan": 14980,
+          "idx_tup_read": 15679,
+          "idx_tup_fetch": 15679,
+          "index_size": "32 kB"
+        },
+        {
+          "table_name": "instructors",
+          "indexname": "instructors_pkey",
+          "idx_scan": 2681,
+          "idx_tup_read": 2681,
+          "idx_tup_fetch": 2681,
+          "index_size": "16 kB"
+        },
+        {
+          "table_name": "dive_trips",
+          "indexname": "dive_trips_site_id_idx",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "16 kB"
+        },
+        {
+          "table_name": "dive_sites",
+          "indexname": "dive_sites_required_certification_id_idx",
+          "idx_scan": 4,
+          "idx_tup_read": 4,
+          "idx_tup_fetch": 4,
+          "index_size": "16 kB"
+        },
+        {
+          "table_name": "courses",
+          "indexname": "courses_required_certification_id_idx",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "16 kB"
+        },
+        {
+          "table_name": "instructor_certifications",
+          "indexname": "instructor_certifications_certification_id_certificate_numb_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "16 kB"
+        },
+        {
+          "table_name": "instructor_certifications",
+          "indexname": "instructor_certifications_instructor_id_certification_id_idx",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "16 kB"
+        },
+        {
+          "table_name": "certifications",
+          "indexname": "certifications_name_organization_key",
+          "idx_scan": 0,
+          "idx_tup_read": 0,
+          "idx_tup_fetch": 0,
+          "index_size": "16 kB"
+        },
+        {
+          "table_name": "dive_sites",
+          "indexname": "dive_sites_pkey",
+          "idx_scan": 8124,
+          "idx_tup_read": 8124,
+          "idx_tup_fetch": 8124,
+          "index_size": "16 kB"
+        },
+        {
+          "table_name": "courses",
+          "indexname": "courses_pkey",
+          "idx_scan": 21479,
+          "idx_tup_read": 21479,
+          "idx_tup_fetch": 21479,
+          "index_size": "16 kB"
+        },
+        {
+          "table_name": "instructor_certifications",
+          "indexname": "instructor_certifications_pkey",
+          "idx_scan": 1,
+          "idx_tup_read": 1,
+          "idx_tup_fetch": 1,
+          "index_size": "16 kB"
+        },
+        {
+          "table_name": "certifications",
+          "indexname": "certifications_pkey",
+          "idx_scan": 22386,
+          "idx_tup_read": 22386,
+          "idx_tup_fetch": 22386,
+          "index_size": "16 kB"
+        },
+        {
+          "table_name": "instructor_certifications",
+          "indexname": "instructor_certifications_no_overlap",
+          "idx_scan": 180,
+          "idx_tup_read": 180,
+          "idx_tup_fetch": 180,
+          "index_size": "8192 bytes"
+        }
+      ]
+    }
+  ],
+  "14_weitere_konsistenzpruefungen.sql": [
+    {
+      "sql": "SELECT 'booked_after_start' AS test, count(*) AS fehler\nFROM public.bookings b\nLEFT JOIN public.course_sessions s ON s.id=b.session_id\nLEFT JOIN public.dive_trips t ON t.id=b.trip_id\nWHERE b.booked_at > COALESCE(s.start_at,t.start_at)",
+      "row_count": 1,
+      "rows": [
+        {
+          "test": "booked_after_start",
+          "fehler": 0
+        }
+      ]
+    },
+    {
+      "sql": "SELECT 'invoice_customer_mismatch' AS test, count(*) AS fehler\nFROM public.invoices i JOIN public.bookings b ON b.id=i.booking_id\nWHERE i.customer_id<>b.customer_id",
+      "row_count": 1,
+      "rows": [
+        {
+          "test": "invoice_customer_mismatch",
+          "fehler": 0
+        }
+      ]
+    },
+    {
+      "sql": "SELECT 'allocation_overlap' AS test, count(*) AS fehler\nFROM public.equipment_allocations a JOIN public.equipment_allocations b\n ON a.equipment_id=b.equipment_id AND a.id<b.id\nWHERE a.status<>'cancelled' AND b.status<>'cancelled'\nAND tstzrange(a.start_at,a.end_at,'[)') && tstzrange(b.start_at,b.end_at,'[)')",
+      "row_count": 1,
+      "rows": [
+        {
+          "test": "allocation_overlap",
+          "fehler": 0
+        }
+      ]
+    },
+    {
+      "sql": "SELECT 'invoice_dates' AS test, count(*) AS fehler FROM public.invoices\nWHERE due_at<issued_at OR (paid_at IS NOT NULL AND paid_at::date<issued_at)",
+      "row_count": 1,
+      "rows": [
+        {
+          "test": "invoice_dates",
+          "fehler": 0
+        }
+      ]
+    },
+    {
+      "sql": "SELECT 'booking_before_customer_created' AS diagnostic, count(*) AS findings\nFROM public.bookings b JOIN public.customers c ON b.customer_id=c.id\nWHERE b.booked_at<c.created_at",
+      "row_count": 1,
+      "rows": [
+        {
+          "diagnostic": "booking_before_customer_created",
+          "findings": 27335
+        }
+      ]
+    },
+    {
+      "sql": "SELECT 'instructors_without_events' AS diagnostic,count(*) AS findings\nFROM public.instructors i WHERE NOT EXISTS (SELECT 1 FROM course_sessions s WHERE s.instructor_id=i.id)\n AND NOT EXISTS (SELECT 1 FROM dive_trips t WHERE t.instructor_id=i.id)",
+      "row_count": 1,
+      "rows": [
+        {
+          "diagnostic": "instructors_without_events",
+          "findings": 169
+        }
+      ]
+    }
+  ]
+}

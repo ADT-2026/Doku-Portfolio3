@@ -1,0 +1,13 @@
+profil,abfrage,vorher_ms,nachher_ms,faktor,index_bytes,ergebnisse_identisch
+standard_29k,Q1 Kundenhistorie,0.0925,0.008,11.5625,196608,True
+standard_29k,Q2 Kursbelegung,0.405,0.403,1.0049627791563276,16384,True
+standard_29k,Q4 Offene Rechnungen,0.275,0.025,11.0,73728,True
+geraete_100k,Q1 Kundenhistorie,0.094,0.0075,12.533333333333333,196608,True
+geraete_100k,Q2 Kursbelegung,0.41,0.408,1.0049019607843137,16384,True
+geraete_100k,Q4 Offene Rechnungen,0.6205,0.0285,21.771929824561404,163840,True
+betrieb_157k,Q1 Kundenhistorie,0.569,0.01,56.89999999999999,1138688,True
+betrieb_157k,Q2 Kursbelegung,2.4385000000000003,2.332,1.0456689536878219,57344,True
+betrieb_157k,Q4 Offene Rechnungen,0.6815,0.028,24.339285714285715,376832,True
+geraete_1m,Q1 Kundenhistorie,0.077,0.0075,10.266666666666667,196608,True
+geraete_1m,Q2 Kursbelegung,0.4125,0.394,1.046954314720812,16384,True
+geraete_1m,Q4 Offene Rechnungen,5.802,0.031,187.16129032258064,1253376,True

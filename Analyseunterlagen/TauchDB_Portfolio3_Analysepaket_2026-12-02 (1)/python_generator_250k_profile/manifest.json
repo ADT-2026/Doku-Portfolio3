@@ -1,0 +1,49 @@
+{
+  "generator_version": "3.0",
+  "seed": 123,
+  "parameters": {
+    "customers": 10000,
+    "instructors": 200,
+    "sessions": 1800,
+    "trips": 400,
+    "equipment": 16000,
+    "years": 4,
+    "start_year": 2025,
+    "as_of_date": "2026-11-22"
+  },
+  "rows_by_table": {
+    "certifications": 4,
+    "customers": 10000,
+    "instructors": 200,
+    "customer_certifications": 11049,
+    "instructor_certifications": 200,
+    "courses": 6,
+    "dive_sites": 5,
+    "course_sessions": 1800,
+    "dive_trips": 400,
+    "bookings": 24721,
+    "equipment": 16000,
+    "equipment_allocations": 60819,
+    "equipment_rentals": 38403,
+    "equipment_assignments": 6416,
+    "equipment_maintenance": 16000,
+    "invoices": 54580
+  },
+  "total_rows": 240603,
+  "coverage_features": {
+    "expired_certificates": 714,
+    "cancelled_events": 54,
+    "full_events": 249,
+    "cancelled_bookings": 481,
+    "empty_events": 59,
+    "assignments": 6416,
+    "rentals": 38403,
+    "maintenance": 16000
+  },
+  "generation_seconds": 2.814,
+  "notes": [
+    "Synthetisch, reproduzierbar",
+    "Keine repräsentative empirische Nachfragekalibrierung",
+    "Nicht alle SQL-Constraints werden durch Negativtests abgedeckt"
+  ]
+}

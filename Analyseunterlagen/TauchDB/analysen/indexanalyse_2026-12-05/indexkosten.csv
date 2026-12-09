@@ -1,0 +1,6 @@
+profil,zeilen,buchungen,rechnungen,bisherige_indizes_KiB,historienindex_KiB,rechnungsindex_KiB,kursindex_KiB,doppelte_rechnungsindizes_KiB,zusaetzliche_detailredundanz_KiB,netto_Q1_Q4_ohne_rechnungsduplikate_KiB
+standard_29k,29462,4401,5350,5184.0,192.0,72.0,16.0,224.0,128.0,40.0
+geraete_100k,100001,4401,20774,13720.0,192.0,160.0,16.0,928.0,672.0,-576.0
+betrieb_157k,156778,27671,32397,22600.0,1112.0,368.0,56.0,1208.0,560.0,272.0
+geraete_1m,1000004,4401,217004,120888.0,192.0,1224.0,16.0,9928.0,7480.0,-8512.0
+betrieb_100k_buchungen,302698,111197,87393,38576.0,4424.0,1200.0,160.0,2752.0,560.0,2872.0

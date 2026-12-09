@@ -1,0 +1,18 @@
+{
+  "bookings.csv": "970c95c62a87406485e0cf9f5d5bb3f2b9cc15cb86964a22bc7b339276f7ded8",
+  "certifications.csv": "d5c685448a0437733836cb18b4e369ca508293da8ae73c88cdcbccb1a20d4f2b",
+  "course_sessions.csv": "ab94ee191510b5e0f1f8eb19f331df8328e8e8f54e0f0d2d61a564b0ade9f45c",
+  "courses.csv": "4f26ff4b9a3faf87ee84cab887598f71505e67a8afc27c6e67bafc119620437d",
+  "customer_certifications.csv": "cf8ee250d57e16d738951ff9c75770064b2239f3e8cc01f52c2e75f960e0ba12",
+  "customers.csv": "4e44fa2a199aea49b2302b5f00aeb38dd874d159417936f9423b5035eeb66c99",
+  "dive_sites.csv": "ffba31e4506c548e97db2eee26ebc0d14d88828bf7059bdc53a774dcb8e4f802",
+  "dive_trips.csv": "e6bcd45f2f3b501fa2b5a126649fea30cd7906376b8be8816e2df582375bbb61",
+  "equipment.csv": "59b8448ae5c599b9de3b127dbc330e44208c0316d8d2e5c1403130599892c9a0",
+  "equipment_allocations.csv": "bd3fa4859e988fb99f28b1b7c50b46840bce7cd295f8f47113b540ac0d509868",
+  "equipment_assignments.csv": "d0266ecd821366b4c520249e3abbfd1f12ab837b9261166c9186615d223acb78",
+  "equipment_maintenance.csv": "2e443e812935222c5681cd9ff87d89713ffdb22902a4d57bc574f216e862bf8a",
+  "equipment_rentals.csv": "21d47057c65f226800c8c19e844f5a0a827b755f82d87191b31d7c026675ecea",
+  "instructor_certifications.csv": "c693ea73a6ba4cad274ac843095f78db000f7ec92c1e380bea486ad351d8b512",
+  "instructors.csv": "d1b4192eda68a02e9e2870fab87c5c619bf3313ea857597ba4827ebcbd7975da",
+  "invoices.csv": "bc478f6322b6e7c1861bf5cb6e6396a02ef3945d5633678d23d715bb2faa47c0"
+}

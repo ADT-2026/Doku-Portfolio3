@@ -1,0 +1,252 @@
+{
+  "environment": {
+    "timestamp": "2026-12-02",
+    "project": "dmnfppjwgwxyiyjaxpqv",
+    "region": "eu-central-1",
+    "postgres_version": "17.12",
+    "supabase_plan": "free",
+    "free_database_quota_mb": 500,
+    "database_bytes_final": 64321203,
+    "repository_commit": "8db0b11f32f421f0cbf338e3e94dd54f498f4429",
+    "generator_branch_commit": "fcb0a6500b37b0121850253b050480e5b8e281cd"
+  },
+  "server_dataset": {
+    "rows_total": 263778,
+    "tables": {
+      "bookings": 100105,
+      "certifications": 10,
+      "course_sessions": 2017,
+      "courses": 7,
+      "customer_certifications": 46,
+      "customers": 10028,
+      "dive_sites": 8,
+      "dive_trips": 12,
+      "equipment": 8036,
+      "equipment_allocations": 24089,
+      "equipment_assignments": 67,
+      "equipment_maintenance": 8007,
+      "equipment_rentals": 16015,
+      "instructor_certifications": 15,
+      "instructors": 205,
+      "invoices": 95111
+    },
+    "source": "SQL generate_series and project baseline; not imported Python CSVs"
+  },
+  "generator_dataset": {
+    "rows_total": 240603,
+    "seed": 123,
+    "runs_generation_seconds": [
+      2.814,
+      2.75
+    ],
+    "csv_files": 16,
+    "byte_identical_across_runs": true,
+    "offline_checks": 686870,
+    "offline_errors": 0,
+    "profile": {
+      "customers": 10000,
+      "instructors": 200,
+      "sessions": 1800,
+      "trips": 400,
+      "equipment": 16000,
+      "years": 4,
+      "start_year": 2025,
+      "as_of_date": "2026-11-22"
+    },
+    "source": "original Python generator v3; independent CSV-only profile"
+  },
+  "tests": {
+    "session_baseline": [
+      71.831,
+      63.312,
+      62.358,
+      63.172,
+      65.697,
+      63.516
+    ],
+    "session_rewrite": [
+      4.063,
+      3.761,
+      3.8,
+      3.779,
+      3.907,
+      3.744
+    ],
+    "history_baseline_A": [
+      22.214,
+      193.294,
+      20.606,
+      9.59,
+      21.38,
+      17.499
+    ],
+    "history_index_B": [
+      0.197,
+      0.152,
+      0.152,
+      0.152,
+      0.156,
+      0.164
+    ],
+    "history_baseline_A2": [
+      8.958,
+      7.711,
+      7.852,
+      7.667,
+      7.625,
+      7.701
+    ],
+    "history_active_existing_index": [
+      0.252,
+      0.177,
+      0.174
+    ],
+    "equipment_range_gist": [
+      6.954,
+      6.798,
+      6.889,
+      6.848,
+      6.955,
+      7.531
+    ],
+    "equipment_scalar": [
+      4.531,
+      4.809,
+      4.48,
+      4.419,
+      4.559,
+      4.486
+    ],
+    "invoice_monthly_all": [
+      250.373,
+      48.199,
+      47.366,
+      46.739,
+      46.824
+    ],
+    "invoice_insert_1000_rows": [
+      320.151,
+      176.217,
+      161.629,
+      153.779,
+      151.452
+    ],
+    "invoice_insert_triggers_ms": [
+      68.429,
+      62.818,
+      60.262,
+      58.1,
+      57.302
+    ]
+  },
+  "evidence": {
+    "session_result_rows_each": 50,
+    "session_differences": 0,
+    "equipment_busy_range_count": 0,
+    "equipment_busy_scalar_count": 0,
+    "benchmark_index_bytes": 4087808,
+    "duplicate_invoice_booking_index_bytes": 2039808,
+    "duplicate_invoice_rental_index_bytes": 606208,
+    "benchmark_indexes_remaining": 0,
+    "integrity_errors": {
+      "overbooked": 0,
+      "duplicate_active_bookings": 0,
+      "invoice_customer_mismatch": 0,
+      "missing_allocation_detail": 0,
+      "equipment_interval_overlaps": 0,
+      "benchmark_invoice_amount_mismatch": 0,
+      "booking_target_violations": 0,
+      "session_cert_violations": 0,
+      "booked_after_start": 0,
+      "instructor_cross_conflicts": 0,
+      "invoice_dates": 0,
+      "capacity_violations": 0
+    }
+  },
+  "limitations": [
+    "Supabase Free shared CPU and warm cache",
+    "Client/network latency not included in EXPLAIN execution times",
+    "Independent SQL-generated live dataset; no Python CSV upload to DB",
+    "No true simultaneous client load test",
+    "No COPY import benchmark",
+    "No demonstrated write regression for new history index",
+    "Synthetic distributions uniform in event occupancy and booking counts"
+  ],
+  "summary": {
+    "session_baseline": {
+      "n": 6,
+      "median_ms": 63.414,
+      "min_ms": 62.358,
+      "max_ms": 71.831
+    },
+    "session_rewrite": {
+      "n": 6,
+      "median_ms": 3.7895,
+      "min_ms": 3.744,
+      "max_ms": 4.063
+    },
+    "history_baseline_A": {
+      "n": 6,
+      "median_ms": 20.993,
+      "min_ms": 9.59,
+      "max_ms": 193.294
+    },
+    "history_index_B": {
+      "n": 6,
+      "median_ms": 0.154,
+      "min_ms": 0.152,
+      "max_ms": 0.197
+    },
+    "history_baseline_A2": {
+      "n": 6,
+      "median_ms": 7.706,
+      "min_ms": 7.625,
+      "max_ms": 8.958
+    },
+    "history_active_existing_index": {
+      "n": 3,
+      "median_ms": 0.177,
+      "min_ms": 0.174,
+      "max_ms": 0.252
+    },
+    "equipment_range_gist": {
+      "n": 6,
+      "median_ms": 6.9215,
+      "min_ms": 6.798,
+      "max_ms": 7.531
+    },
+    "equipment_scalar": {
+      "n": 6,
+      "median_ms": 4.5085,
+      "min_ms": 4.419,
+      "max_ms": 4.809
+    },
+    "invoice_monthly_all": {
+      "n": 5,
+      "median_ms": 47.366,
+      "min_ms": 46.739,
+      "max_ms": 250.373
+    },
+    "invoice_insert_1000_rows": {
+      "n": 5,
+      "median_ms": 161.629,
+      "min_ms": 151.452,
+      "max_ms": 320.151
+    },
+    "invoice_insert_triggers_ms": {
+      "n": 5,
+      "median_ms": 60.262,
+      "min_ms": 57.302,
+      "max_ms": 68.429
+    }
+  },
+  "effects": {
+    "sessions_speedup_x": 16.73,
+    "sessions_ms_saved": 59.625,
+    "history_speedup_against_post_baseline_x": 50.04,
+    "history_ms_saved_against_post_baseline": 7.552,
+    "equipment_scalar_speedup_x": 1.54,
+    "equipment_scalar_ms_saved": 2.413,
+    "invoice_insert_median_per_row_ms": 0.1616
+  }
+}

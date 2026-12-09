@@ -1,0 +1,91 @@
+COMMAND: /usr/local/bin/python /work/source/generator/tauchdb_generator_v3.py --mode verify --negative --database test --out /work/results/betrieb_100k_buchungen/data
+{
+  "passed": true,
+  "checks": {
+    "count_certifications": true,
+    "count_customers": true,
+    "count_instructors": true,
+    "count_customer_certifications": true,
+    "count_instructor_certifications": true,
+    "count_courses": true,
+    "count_dive_sites": true,
+    "count_course_sessions": true,
+    "count_dive_trips": true,
+    "count_bookings": true,
+    "count_equipment": true,
+    "count_equipment_allocations": true,
+    "count_equipment_rentals": true,
+    "count_equipment_assignments": true,
+    "count_equipment_maintenance": true,
+    "count_invoices": true,
+    "booking_exactly_one_target": true,
+    "invoice_exactly_one_source": true,
+    "invoice_customer_matching": true,
+    "alloc_detail_present": true,
+    "overbooked_sessions": true,
+    "overbooked_trips": true,
+    "duplicate_active_session_bookings": true,
+    "duplicate_active_trip_bookings": true,
+    "equipment_time_conflicts": true,
+    "instructor_cross_table_conflicts": true,
+    "booking_required_cert_missing": true,
+    "trip_required_cert_missing": true
+  },
+  "negative_tests": [
+    {
+      "name": "duplicate_customer_email",
+      "expected": "23505",
+      "actual": "23505",
+      "passed": true
+    },
+    {
+      "name": "invalid_course_price",
+      "expected": "23514",
+      "actual": "23514",
+      "passed": true
+    },
+    {
+      "name": "invalid_invoice_source",
+      "expected": "23514",
+      "actual": "23514",
+      "passed": true
+    },
+    {
+      "name": "missing_allocation_detail",
+      "expected": "23514",
+      "actual": "23514",
+      "passed": true
+    },
+    {
+      "name": "duplicate_active_booking",
+      "expected": "23505",
+      "actual": "23505",
+      "passed": true
+    },
+    {
+      "name": "overlapping_equipment",
+      "expected": "23P01",
+      "actual": "23P01",
+      "passed": true
+    },
+    {
+      "name": "invoice_wrong_customer",
+      "expected": "23514",
+      "actual": "23514",
+      "passed": true
+    },
+    {
+      "name": "overlapping_customer_certification",
+      "expected": "23P01",
+      "actual": "23P01",
+      "passed": true
+    },
+    {
+      "name": "instructor_cross_type_overlap",
+      "expected": "23P01",
+      "actual": "23P01",
+      "passed": true
+    }
+  ],
+  "report": "/work/results/betrieb_100k_buchungen/data/validation_report.json"
+}

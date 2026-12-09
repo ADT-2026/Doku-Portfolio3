@@ -1,0 +1,10 @@
+ Container tauchdb_tests_geraete_1m-db-1 Starting 
+ Container tauchdb_tests_geraete_1m-db-1 Started 
+ Container tauchdb_tests_geraete_1m-db-1 Waiting 
+ Container tauchdb_tests_geraete_1m-db-1 Healthy 
+ Container tauchdb_tests_geraete_1m-runner-run-3525710456ab Creating 
+ Container tauchdb_tests_geraete_1m-runner-run-3525710456ab Created 
+customer_history {'A1': 0.087, 'B': 0.005, 'A2': 0.087}
+upcoming_sessions_capacity {'A1': 0.3985, 'B': 0.3985, 'A2': 0.397}
+unpaid_overdue_invoices {'A1': 4.971, 'B': 0.024, 'A2': 4.9239999999999995}
+INDEXANALYSE ERFOLGREICH: geraete_1m

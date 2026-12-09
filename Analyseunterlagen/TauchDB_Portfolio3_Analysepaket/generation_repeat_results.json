@@ -1,0 +1,214 @@
+{
+  "summary": {
+    "standard_29k": {
+      "profile": {
+        "customers": 5000,
+        "instructors": 80,
+        "sessions": 300,
+        "trips": 100,
+        "equipment": 1000,
+        "years": 4
+      },
+      "rows": 29462,
+      "median_generation_s": 0.427,
+      "run_generation_seconds": [
+        0.427,
+        0.453,
+        0.426
+      ],
+      "repeat_sha_matches": [
+        16,
+        16,
+        16
+      ],
+      "runtime_note": "includes CSV-writing; excludes validation/import/Python import"
+    },
+    "equipment_100k": {
+      "profile": {
+        "customers": 5000,
+        "instructors": 80,
+        "sessions": 300,
+        "trips": 100,
+        "equipment": 7375,
+        "years": 4
+      },
+      "rows": 100001,
+      "median_generation_s": 0.851,
+      "run_generation_seconds": [
+        0.851,
+        0.8,
+        0.86
+      ],
+      "repeat_sha_matches": [
+        16,
+        16,
+        16
+      ],
+      "runtime_note": "includes CSV-writing; excludes validation/import/Python import"
+    },
+    "equipment_1m": {
+      "profile": {
+        "customers": 5000,
+        "instructors": 80,
+        "sessions": 300,
+        "trips": 100,
+        "equipment": 89252,
+        "years": 4
+      },
+      "rows": 1000004,
+      "median_generation_s": 5.731,
+      "run_generation_seconds": [
+        5.983,
+        5.731,
+        5.464
+      ],
+      "repeat_sha_matches": [
+        16,
+        16,
+        16
+      ],
+      "runtime_note": "includes CSV-writing; excludes validation/import/Python import"
+    },
+    "operational_scaled": {
+      "profile": {
+        "customers": 20000,
+        "instructors": 180,
+        "sessions": 1800,
+        "trips": 700,
+        "equipment": 6000,
+        "years": 5
+      },
+      "rows": 156778,
+      "median_generation_s": 1.558,
+      "run_generation_seconds": [
+        1.686,
+        1.509,
+        1.558
+      ],
+      "repeat_sha_matches": [
+        16,
+        16,
+        16
+      ],
+      "runtime_note": "includes CSV-writing; excludes validation/import/Python import"
+    }
+  },
+  "runs": [
+    {
+      "name": "standard_29k",
+      "run": 1,
+      "internal_generation_seconds": 0.427,
+      "rows": 29462,
+      "sha_matches": 16
+    },
+    {
+      "name": "standard_29k",
+      "run": 2,
+      "exit_code": 0,
+      "error": "",
+      "wall_seconds": 1.48,
+      "max_rss_mb": 109.99609375,
+      "rows": 29462,
+      "internal_generation_seconds": 0.453,
+      "sha_matches": 16
+    },
+    {
+      "name": "standard_29k",
+      "run": 3,
+      "exit_code": 0,
+      "error": "",
+      "wall_seconds": 1.17,
+      "max_rss_mb": 110.12109375,
+      "rows": 29462,
+      "internal_generation_seconds": 0.426,
+      "sha_matches": 16
+    },
+    {
+      "name": "equipment_100k",
+      "run": 1,
+      "internal_generation_seconds": 0.851,
+      "rows": 100001,
+      "sha_matches": 16
+    },
+    {
+      "name": "equipment_100k",
+      "run": 2,
+      "exit_code": 0,
+      "error": "",
+      "wall_seconds": 1.6,
+      "max_rss_mb": 113.67578125,
+      "rows": 100001,
+      "internal_generation_seconds": 0.8,
+      "sha_matches": 16
+    },
+    {
+      "name": "equipment_100k",
+      "run": 3,
+      "exit_code": 0,
+      "error": "",
+      "wall_seconds": 1.64,
+      "max_rss_mb": 113.6328125,
+      "rows": 100001,
+      "internal_generation_seconds": 0.86,
+      "sha_matches": 16
+    },
+    {
+      "name": "equipment_1m",
+      "run": 1,
+      "internal_generation_seconds": 5.983,
+      "rows": 1000004,
+      "sha_matches": 16
+    },
+    {
+      "name": "equipment_1m",
+      "run": 2,
+      "exit_code": 0,
+      "error": "",
+      "wall_seconds": 6.47,
+      "max_rss_mb": 164.2421875,
+      "rows": 1000004,
+      "internal_generation_seconds": 5.731,
+      "sha_matches": 16
+    },
+    {
+      "name": "equipment_1m",
+      "run": 3,
+      "exit_code": 0,
+      "error": "",
+      "wall_seconds": 6.17,
+      "max_rss_mb": 164.359375,
+      "rows": 1000004,
+      "internal_generation_seconds": 5.464,
+      "sha_matches": 16
+    },
+    {
+      "name": "operational_scaled",
+      "run": 1,
+      "internal_generation_seconds": 1.686,
+      "rows": 156778,
+      "sha_matches": 16
+    },
+    {
+      "name": "operational_scaled",
+      "run": 2,
+      "exit_code": 0,
+      "error": "",
+      "wall_seconds": 2.19,
+      "max_rss_mb": 115.2578125,
+      "rows": 156778,
+      "internal_generation_seconds": 1.509,
+      "sha_matches": 16
+    },
+    {
+      "name": "operational_scaled",
+      "run": 3,
+      "exit_code": 0,
+      "error": "",
+      "wall_seconds": 2.3,
+      "max_rss_mb": 115.13671875,
+      "rows": 156778,
+      "internal_generation_seconds": 1.558,
+      "sha_matches": 16
+    }
+  ]
+}

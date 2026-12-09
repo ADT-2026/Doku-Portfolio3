@@ -1,0 +1,62 @@
+[
+  {
+    "name": "booking_exactly_one_target",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "name": "invoice_exactly_one_source",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "name": "invoice_customer_matching",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "name": "alloc_detail_present",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "name": "overbooked_sessions",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "name": "overbooked_trips",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "name": "duplicate_active_session_bookings",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "name": "duplicate_active_trip_bookings",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "name": "equipment_time_conflicts",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "name": "instructor_cross_table_conflicts",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "name": "booking_required_cert_missing",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "name": "trip_required_cert_missing",
+    "violations": 0,
+    "passed": true
+  }
+]

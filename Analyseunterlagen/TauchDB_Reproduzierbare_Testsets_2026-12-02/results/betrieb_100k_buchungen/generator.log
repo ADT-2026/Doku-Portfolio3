@@ -1,0 +1,50 @@
+COMMAND: /usr/local/bin/python /work/source/generator/tauchdb_generator_v3.py --mode generate --out /work/results/betrieb_100k_buchungen/data --seed 42 --start-year 2025 --as-of-date 2026-11-22 --quiet --customers 20000 --instructors 180 --sessions 7500 --trips 2500 --equipment 6000 --years 5
+{
+  "generator_version": "3.0",
+  "seed": 42,
+  "parameters": {
+    "customers": 20000,
+    "instructors": 180,
+    "sessions": 7500,
+    "trips": 2500,
+    "equipment": 6000,
+    "years": 5,
+    "start_year": 2025,
+    "as_of_date": "2026-11-22"
+  },
+  "rows_by_table": {
+    "certifications": 4,
+    "customers": 20000,
+    "instructors": 180,
+    "customer_certifications": 22197,
+    "instructor_certifications": 180,
+    "courses": 6,
+    "dive_sites": 5,
+    "course_sessions": 7500,
+    "dive_trips": 2500,
+    "bookings": 111197,
+    "equipment": 6000,
+    "equipment_allocations": 22768,
+    "equipment_rentals": 14388,
+    "equipment_assignments": 2380,
+    "equipment_maintenance": 6000,
+    "invoices": 87393
+  },
+  "total_rows": 302698,
+  "coverage_features": {
+    "expired_certificates": 1390,
+    "cancelled_events": 244,
+    "full_events": 1117,
+    "cancelled_bookings": 2215,
+    "empty_events": 272,
+    "assignments": 2380,
+    "rentals": 14388,
+    "maintenance": 6000
+  },
+  "generation_seconds": 1.217,
+  "notes": [
+    "Synthetisch, reproduzierbar",
+    "Keine repräsentative empirische Nachfragekalibrierung",
+    "Nicht alle SQL-Constraints werden durch Negativtests abgedeckt"
+  ]
+}

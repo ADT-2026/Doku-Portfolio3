@@ -1,0 +1,87 @@
+{
+  "equal_csv_files": 16,
+  "csv_file_count": 16,
+  "all_identical": true,
+  "hashes": [
+    {
+      "file": "bookings.csv",
+      "sha256": "feca90a976fb6a6c6d4b5a8342a397c57ea5ccb56242a704b6f32a78f96028b4",
+      "identical": true
+    },
+    {
+      "file": "certifications.csv",
+      "sha256": "d5c685448a0437733836cb18b4e369ca508293da8ae73c88cdcbccb1a20d4f2b",
+      "identical": true
+    },
+    {
+      "file": "course_sessions.csv",
+      "sha256": "7e1a410f21251e76bd34ee3191e11d725c8882c2ce2b5ebf8edc532281a25e3a",
+      "identical": true
+    },
+    {
+      "file": "courses.csv",
+      "sha256": "4f26ff4b9a3faf87ee84cab887598f71505e67a8afc27c6e67bafc119620437d",
+      "identical": true
+    },
+    {
+      "file": "customer_certifications.csv",
+      "sha256": "0895e6d589da5164428723840e08b5815d6fd7b2bfcbc96c0ad681def0eca7f2",
+      "identical": true
+    },
+    {
+      "file": "customers.csv",
+      "sha256": "9cd18019512679bdd54d80153c3502ac3faaeadc4eb4d246a6b5c3d7b8dd2209",
+      "identical": true
+    },
+    {
+      "file": "dive_sites.csv",
+      "sha256": "ffba31e4506c548e97db2eee26ebc0d14d88828bf7059bdc53a774dcb8e4f802",
+      "identical": true
+    },
+    {
+      "file": "dive_trips.csv",
+      "sha256": "d6623f5721f90c04080fa0f04551e988651df3ef497e5cf9e7b9ebb579906e38",
+      "identical": true
+    },
+    {
+      "file": "equipment.csv",
+      "sha256": "d8daabdea4c4a138ac46c06b486d971119afeefc56cc6e8a700d3c0202efc3a6",
+      "identical": true
+    },
+    {
+      "file": "equipment_allocations.csv",
+      "sha256": "3d15c716f1deb5552e2e2b1aa58c5944d4eb3fa73d60772d6d2196a2b9031819",
+      "identical": true
+    },
+    {
+      "file": "equipment_assignments.csv",
+      "sha256": "0a8ea75f4785f449690bc79efacd523619e0618669550ff04a8a93eca5d31738",
+      "identical": true
+    },
+    {
+      "file": "equipment_maintenance.csv",
+      "sha256": "8899365dd1e096cb839deddf248f37b1ad5cf9c3e3450e62deaae31e40a57f60",
+      "identical": true
+    },
+    {
+      "file": "equipment_rentals.csv",
+      "sha256": "8db480e0c8eb106ebc81e10fa42a76c4d3a886fdfa2c34e17e37c14c2a898a35",
+      "identical": true
+    },
+    {
+      "file": "instructor_certifications.csv",
+      "sha256": "651649d6c091190b51e01b667429c755e744a781f963cc3ae2004d3f30784c38",
+      "identical": true
+    },
+    {
+      "file": "instructors.csv",
+      "sha256": "71ed56481d79564139d57208bd6c9932dbe6c0609acfff954f1870d75e4f7573",
+      "identical": true
+    },
+    {
+      "file": "invoices.csv",
+      "sha256": "6b9a40cfa3f8753ffcb10057aa104c68be68a12dd480668417f13460a8b6d53b",
+      "identical": true
+    }
+  ]
+}

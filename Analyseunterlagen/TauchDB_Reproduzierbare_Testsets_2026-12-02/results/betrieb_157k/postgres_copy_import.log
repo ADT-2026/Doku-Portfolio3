@@ -1,0 +1,2 @@
+COMMAND: /usr/local/bin/python /work/source/generator/tauchdb_generator_v3.py --mode load --database test --out /work/results/betrieb_157k/data
+Imported 156,778 rows into tauchdb_bench in 1.67s

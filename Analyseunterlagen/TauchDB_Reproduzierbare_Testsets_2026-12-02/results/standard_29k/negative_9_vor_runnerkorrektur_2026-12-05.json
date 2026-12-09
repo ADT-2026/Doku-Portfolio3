@@ -1,0 +1,56 @@
+[
+  {
+    "test": "N01_duplicate_customer_email",
+    "expected": "23505",
+    "observed": "42601",
+    "passed": false
+  },
+  {
+    "test": "N02_invalid_course_price",
+    "expected": "23514",
+    "observed": "42601",
+    "passed": false
+  },
+  {
+    "test": "N03_invalid_invoice_source",
+    "expected": "23514",
+    "observed": "42601",
+    "passed": false
+  },
+  {
+    "test": "N04_missing_allocation_detail",
+    "expected": "23514",
+    "observed": "42601",
+    "passed": false
+  },
+  {
+    "test": "N05_duplicate_active_booking",
+    "expected": "23505",
+    "observed": "42601",
+    "passed": false
+  },
+  {
+    "test": "N06_overlapping_equipment",
+    "expected": "23P01",
+    "observed": "42601",
+    "passed": false
+  },
+  {
+    "test": "N07_invoice_wrong_customer",
+    "expected": "23514",
+    "observed": "42601",
+    "passed": false
+  },
+  {
+    "test": "N08_overlapping_customer_certification",
+    "expected": "23P01",
+    "observed": "42601",
+    "passed": false
+  },
+  {
+    "test": "N09_instructor_cross_type_overlap",
+    "expected": "23P01",
+    "observed": "42601",
+    "passed": false
+  }
+]

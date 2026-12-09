@@ -1,0 +1,2317 @@
+{
+  "tested_at_utc": "2026-12-05T12:09:25.929862+01:00",
+  "database": "tauchdb_bench",
+  "host": "db",
+  "settings": {
+    "reps": 30,
+    "warmup": 5,
+    "as_of_date": "2026-11-22"
+  },
+  "baseline": {
+    "customer_history": {
+      "hypothesis": "Possible missing btree (customer_id,booked_at DESC,id DESC)",
+      "n": 30,
+      "median_ms": 2.32219,
+      "p95_ms": 2.35252,
+      "min_ms": 2.16562,
+      "max_ms": 2.38933,
+      "result_sha256": "0e234a82259a3ea09aa4cc2ddfc1743ea4ecc00a1293a0eafc3896aea88471ed",
+      "row_count": 22,
+      "explain": {
+        "planning_ms": 0.016,
+        "execution_ms": 2.123,
+        "plan_nodes": [
+          {
+            "node": "Limit",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 6,
+            "actual_rows": 22,
+            "shared_hits": 896,
+            "shared_reads": 0
+          },
+          {
+            "node": "Sort",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 6,
+            "actual_rows": 22,
+            "shared_hits": 896,
+            "shared_reads": 0
+          },
+          {
+            "node": "Seq Scan",
+            "relation": "bookings",
+            "index": null,
+            "estimated_rows": 6,
+            "actual_rows": 22,
+            "shared_hits": 896,
+            "shared_reads": 0
+          }
+        ],
+        "plan_json": {
+          "Plan": {
+            "Node Type": "Limit",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Startup Cost": 2286.04,
+            "Total Cost": 2286.06,
+            "Plan Rows": 6,
+            "Plan Width": 20,
+            "Actual Startup Time": 2.118,
+            "Actual Total Time": 2.119,
+            "Actual Rows": 22,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 896,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Sort",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Startup Cost": 2286.04,
+                "Total Cost": 2286.06,
+                "Plan Rows": 6,
+                "Plan Width": 20,
+                "Actual Startup Time": 2.118,
+                "Actual Total Time": 2.118,
+                "Actual Rows": 22,
+                "Actual Loops": 1,
+                "Sort Key": [
+                  "booked_at DESC",
+                  "id DESC"
+                ],
+                "Sort Method": "quicksort",
+                "Sort Space Used": 26,
+                "Sort Space Type": "Memory",
+                "Shared Hit Blocks": 896,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Seq Scan",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Relation Name": "bookings",
+                    "Alias": "bookings",
+                    "Startup Cost": 0.0,
+                    "Total Cost": 2285.96,
+                    "Plan Rows": 6,
+                    "Plan Width": 20,
+                    "Actual Startup Time": 0.063,
+                    "Actual Total Time": 2.116,
+                    "Actual Rows": 22,
+                    "Actual Loops": 1,
+                    "Filter": "(customer_id = '1304'::smallint)",
+                    "Rows Removed by Filter": 111175,
+                    "Shared Hit Blocks": 896,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 0,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.016,
+          "Triggers": [],
+          "Execution Time": 2.123
+        }
+      }
+    },
+    "upcoming_sessions_capacity": {
+      "hypothesis": "Partial index on planned sessions may be unnecessary at 300 sessions",
+      "n": 30,
+      "median_ms": 2.62475,
+      "p95_ms": 5.63142,
+      "min_ms": 2.59629,
+      "max_ms": 5.77475,
+      "result_sha256": "5fa926d3e356bf4cde5613191cc064de71429aefce7713883447aca3b506b800",
+      "row_count": 50,
+      "explain": {
+        "planning_ms": 0.057,
+        "execution_ms": 10.13,
+        "plan_nodes": [
+          {
+            "node": "Limit",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 50,
+            "actual_rows": 50,
+            "shared_hits": 960,
+            "shared_reads": 0
+          },
+          {
+            "node": "Sort",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 904,
+            "actual_rows": 50,
+            "shared_hits": 960,
+            "shared_reads": 0
+          },
+          {
+            "node": "Aggregate",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 904,
+            "actual_rows": 1478,
+            "shared_hits": 960,
+            "shared_reads": 0
+          },
+          {
+            "node": "Hash Join",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 13135,
+            "actual_rows": 16857,
+            "shared_hits": 960,
+            "shared_reads": 0
+          },
+          {
+            "node": "Seq Scan",
+            "relation": "bookings",
+            "index": null,
+            "estimated_rows": 108973,
+            "actual_rows": 108982,
+            "shared_hits": 896,
+            "shared_reads": 0
+          },
+          {
+            "node": "Hash",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 904,
+            "actual_rows": 1478,
+            "shared_hits": 64,
+            "shared_reads": 0
+          },
+          {
+            "node": "Seq Scan",
+            "relation": "course_sessions",
+            "index": null,
+            "estimated_rows": 904,
+            "actual_rows": 1478,
+            "shared_hits": 64,
+            "shared_reads": 0
+          }
+        ],
+        "plan_json": {
+          "Plan": {
+            "Node Type": "Limit",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Startup Cost": 2883.43,
+            "Total Cost": 2883.56,
+            "Plan Rows": 50,
+            "Plan Width": 24,
+            "Actual Startup Time": 10.119,
+            "Actual Total Time": 10.123,
+            "Actual Rows": 50,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 960,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Sort",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Startup Cost": 2883.43,
+                "Total Cost": 2885.69,
+                "Plan Rows": 904,
+                "Plan Width": 24,
+                "Actual Startup Time": 10.119,
+                "Actual Total Time": 10.121,
+                "Actual Rows": 50,
+                "Actual Loops": 1,
+                "Sort Key": [
+                  "s.start_at",
+                  "s.id"
+                ],
+                "Sort Method": "top-N heapsort",
+                "Sort Space Used": 31,
+                "Sort Space Type": "Memory",
+                "Shared Hit Blocks": 960,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Aggregate",
+                    "Strategy": "Hashed",
+                    "Partial Mode": "Simple",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Startup Cost": 2844.36,
+                    "Total Cost": 2853.4,
+                    "Plan Rows": 904,
+                    "Plan Width": 24,
+                    "Actual Startup Time": 9.976,
+                    "Actual Total Time": 10.05,
+                    "Actual Rows": 1478,
+                    "Actual Loops": 1,
+                    "Group Key": [
+                      "s.id"
+                    ],
+                    "Planned Partitions": 0,
+                    "HashAgg Batches": 1,
+                    "Peak Memory Usage": 321,
+                    "Disk Usage": 0,
+                    "Shared Hit Blocks": 960,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0,
+                    "Plans": [
+                      {
+                        "Node Type": "Hash Join",
+                        "Parent Relationship": "Outer",
+                        "Parallel Aware": false,
+                        "Async Capable": false,
+                        "Join Type": "Right",
+                        "Startup Cost": 206.55,
+                        "Total Cost": 2778.69,
+                        "Plan Rows": 13135,
+                        "Plan Width": 20,
+                        "Actual Startup Time": 0.502,
+                        "Actual Total Time": 8.958,
+                        "Actual Rows": 16857,
+                        "Actual Loops": 1,
+                        "Inner Unique": true,
+                        "Hash Cond": "(b.session_id = s.id)",
+                        "Shared Hit Blocks": 960,
+                        "Shared Read Blocks": 0,
+                        "Shared Dirtied Blocks": 0,
+                        "Shared Written Blocks": 0,
+                        "Local Hit Blocks": 0,
+                        "Local Read Blocks": 0,
+                        "Local Dirtied Blocks": 0,
+                        "Local Written Blocks": 0,
+                        "Temp Read Blocks": 0,
+                        "Temp Written Blocks": 0,
+                        "Plans": [
+                          {
+                            "Node Type": "Seq Scan",
+                            "Parent Relationship": "Outer",
+                            "Parallel Aware": false,
+                            "Async Capable": false,
+                            "Relation Name": "bookings",
+                            "Alias": "b",
+                            "Startup Cost": 0.0,
+                            "Total Cost": 2285.96,
+                            "Plan Rows": 108973,
+                            "Plan Width": 8,
+                            "Actual Startup Time": 0.001,
+                            "Actual Total Time": 4.562,
+                            "Actual Rows": 108982,
+                            "Actual Loops": 1,
+                            "Filter": "(booking_status = 'confirmed'::\"BookingStatus\")",
+                            "Rows Removed by Filter": 2215,
+                            "Shared Hit Blocks": 896,
+                            "Shared Read Blocks": 0,
+                            "Shared Dirtied Blocks": 0,
+                            "Shared Written Blocks": 0,
+                            "Local Hit Blocks": 0,
+                            "Local Read Blocks": 0,
+                            "Local Dirtied Blocks": 0,
+                            "Local Written Blocks": 0,
+                            "Temp Read Blocks": 0,
+                            "Temp Written Blocks": 0
+                          },
+                          {
+                            "Node Type": "Hash",
+                            "Parent Relationship": "Inner",
+                            "Parallel Aware": false,
+                            "Async Capable": false,
+                            "Startup Cost": 195.25,
+                            "Total Cost": 195.25,
+                            "Plan Rows": 904,
+                            "Plan Width": 16,
+                            "Actual Startup Time": 0.483,
+                            "Actual Total Time": 0.483,
+                            "Actual Rows": 1478,
+                            "Actual Loops": 1,
+                            "Hash Buckets": 2048,
+                            "Original Hash Buckets": 1024,
+                            "Hash Batches": 1,
+                            "Original Hash Batches": 1,
+                            "Peak Memory Usage": 92,
+                            "Shared Hit Blocks": 64,
+                            "Shared Read Blocks": 0,
+                            "Shared Dirtied Blocks": 0,
+                            "Shared Written Blocks": 0,
+                            "Local Hit Blocks": 0,
+                            "Local Read Blocks": 0,
+                            "Local Dirtied Blocks": 0,
+                            "Local Written Blocks": 0,
+                            "Temp Read Blocks": 0,
+                            "Temp Written Blocks": 0,
+                            "Plans": [
+                              {
+                                "Node Type": "Seq Scan",
+                                "Parent Relationship": "Outer",
+                                "Parallel Aware": false,
+                                "Async Capable": false,
+                                "Relation Name": "course_sessions",
+                                "Alias": "s",
+                                "Startup Cost": 0.0,
+                                "Total Cost": 195.25,
+                                "Plan Rows": 904,
+                                "Plan Width": 16,
+                                "Actual Startup Time": 0.002,
+                                "Actual Total Time": 0.413,
+                                "Actual Rows": 1478,
+                                "Actual Loops": 1,
+                                "Filter": "((start_at >= '2026-11-22'::date) AND (start_at < '2027-11-22'::date) AND (status = 'planned'::\"ScheduleStatus\"))",
+                                "Rows Removed by Filter": 6022,
+                                "Shared Hit Blocks": 64,
+                                "Shared Read Blocks": 0,
+                                "Shared Dirtied Blocks": 0,
+                                "Shared Written Blocks": 0,
+                                "Local Hit Blocks": 0,
+                                "Local Read Blocks": 0,
+                                "Local Dirtied Blocks": 0,
+                                "Local Written Blocks": 0,
+                                "Temp Read Blocks": 0,
+                                "Temp Written Blocks": 0
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 12,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.057,
+          "Triggers": [],
+          "Execution Time": 10.13
+        }
+      }
+    },
+    "available_equipment": {
+      "hypothesis": "Existing equipment_type btree + GiST exclusion index may already be best",
+      "n": 30,
+      "median_ms": 0.72277,
+      "p95_ms": 0.74446,
+      "min_ms": 0.6005,
+      "max_ms": 0.792,
+      "result_sha256": "672c8ef2885e76dd0bec108e8206d0118f97ebfc16f9a1a16dc2463aca737820",
+      "row_count": 50,
+      "explain": {
+        "planning_ms": 0.074,
+        "execution_ms": 0.505,
+        "plan_nodes": [
+          {
+            "node": "Limit",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 50,
+            "actual_rows": 50,
+            "shared_hits": 67,
+            "shared_reads": 0
+          },
+          {
+            "node": "Merge Join",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 797,
+            "actual_rows": 50,
+            "shared_hits": 67,
+            "shared_reads": 0
+          },
+          {
+            "node": "Index Scan",
+            "relation": "equipment",
+            "index": "equipment_pkey",
+            "estimated_rows": 828,
+            "actual_rows": 51,
+            "shared_hits": 8,
+            "shared_reads": 0
+          },
+          {
+            "node": "Index Scan",
+            "relation": "equipment_allocations",
+            "index": "equipment_allocations_equipment_id_idx",
+            "estimated_rows": 228,
+            "actual_rows": 3,
+            "shared_hits": 59,
+            "shared_reads": 0
+          }
+        ],
+        "plan_json": {
+          "Plan": {
+            "Node Type": "Limit",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Startup Cost": 0.57,
+            "Total Cost": 73.42,
+            "Plan Rows": 50,
+            "Plan Width": 15,
+            "Actual Startup Time": 0.06,
+            "Actual Total Time": 0.5,
+            "Actual Rows": 50,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 67,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Merge Join",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Join Type": "Anti",
+                "Startup Cost": 0.57,
+                "Total Cost": 1161.8,
+                "Plan Rows": 797,
+                "Plan Width": 15,
+                "Actual Startup Time": 0.059,
+                "Actual Total Time": 0.498,
+                "Actual Rows": 50,
+                "Actual Loops": 1,
+                "Inner Unique": false,
+                "Merge Cond": "(e.id = a.equipment_id)",
+                "Shared Hit Blocks": 67,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Index Scan",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Scan Direction": "Forward",
+                    "Index Name": "equipment_pkey",
+                    "Relation Name": "equipment",
+                    "Alias": "e",
+                    "Startup Cost": 0.28,
+                    "Total Cost": 295.28,
+                    "Plan Rows": 828,
+                    "Plan Width": 15,
+                    "Actual Startup Time": 0.003,
+                    "Actual Total Time": 0.026,
+                    "Actual Rows": 51,
+                    "Actual Loops": 1,
+                    "Filter": "((retired_at IS NULL) AND (condition <> 'defective'::\"EquipmentCondition\") AND (equipment_type = 'Atemregler'::text))",
+                    "Rows Removed by Filter": 321,
+                    "Shared Hit Blocks": 8,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0
+                  },
+                  {
+                    "Node Type": "Index Scan",
+                    "Parent Relationship": "Inner",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Scan Direction": "Forward",
+                    "Index Name": "equipment_allocations_equipment_id_idx",
+                    "Relation Name": "equipment_allocations",
+                    "Alias": "a",
+                    "Startup Cost": 0.29,
+                    "Total Cost": 863.57,
+                    "Plan Rows": 228,
+                    "Plan Width": 4,
+                    "Actual Startup Time": 0.056,
+                    "Actual Total Time": 0.469,
+                    "Actual Rows": 3,
+                    "Actual Loops": 1,
+                    "Filter": "((status <> 'cancelled'::\"AllocationStatus\") AND (tstzrange(start_at, end_at, '[)'::text) && '[\"2026-11-22 10:00:00+01\",\"2026-11-23 10:00:00+01\")'::tstzrange))",
+                    "Rows Removed by Filter": 5666,
+                    "Shared Hit Blocks": 59,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 12,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.074,
+          "Triggers": [],
+          "Execution Time": 0.505
+        }
+      }
+    },
+    "unpaid_overdue_invoices": {
+      "hypothesis": "Existing index (paid_at,due_at) may already be sufficient",
+      "n": 30,
+      "median_ms": 0.98169,
+      "p95_ms": 1.00631,
+      "min_ms": 0.96708,
+      "max_ms": 1.05629,
+      "result_sha256": "cfaee850f9d10649f7696f838a1717011d1a449a878aef962b6bb4f4b227c9e4",
+      "row_count": 100,
+      "explain": {
+        "planning_ms": 0.02,
+        "execution_ms": 1.462,
+        "plan_nodes": [
+          {
+            "node": "Limit",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 100,
+            "actual_rows": 100,
+            "shared_hits": 865,
+            "shared_reads": 0
+          },
+          {
+            "node": "Sort",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 26703,
+            "actual_rows": 100,
+            "shared_hits": 865,
+            "shared_reads": 0
+          },
+          {
+            "node": "Bitmap Heap Scan",
+            "relation": "invoices",
+            "index": null,
+            "estimated_rows": 26703,
+            "actual_rows": 10176,
+            "shared_hits": 865,
+            "shared_reads": 0
+          },
+          {
+            "node": "Bitmap Index Scan",
+            "relation": null,
+            "index": "invoices_paid_at_due_at_idx",
+            "estimated_rows": 26703,
+            "actual_rows": 10176,
+            "shared_hits": 18,
+            "shared_reads": 0
+          }
+        ],
+        "plan_json": {
+          "Plan": {
+            "Node Type": "Limit",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Startup Cost": 2692.36,
+            "Total Cost": 2692.61,
+            "Plan Rows": 100,
+            "Plan Width": 17,
+            "Actual Startup Time": 1.451,
+            "Actual Total Time": 1.457,
+            "Actual Rows": 100,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 865,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Sort",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Startup Cost": 2692.36,
+                "Total Cost": 2759.11,
+                "Plan Rows": 26703,
+                "Plan Width": 17,
+                "Actual Startup Time": 1.451,
+                "Actual Total Time": 1.453,
+                "Actual Rows": 100,
+                "Actual Loops": 1,
+                "Sort Key": [
+                  "due_at",
+                  "id"
+                ],
+                "Sort Method": "top-N heapsort",
+                "Sort Space Used": 36,
+                "Sort Space Type": "Memory",
+                "Shared Hit Blocks": 865,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Bitmap Heap Scan",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Relation Name": "invoices",
+                    "Alias": "invoices",
+                    "Startup Cost": 442.0,
+                    "Total Cost": 1671.79,
+                    "Plan Rows": 26703,
+                    "Plan Width": 17,
+                    "Actual Startup Time": 0.235,
+                    "Actual Total Time": 0.975,
+                    "Actual Rows": 10176,
+                    "Actual Loops": 1,
+                    "Recheck Cond": "((paid_at IS NULL) AND (due_at < '2026-11-22'::date))",
+                    "Rows Removed by Index Recheck": 0,
+                    "Exact Heap Blocks": 847,
+                    "Lossy Heap Blocks": 0,
+                    "Shared Hit Blocks": 865,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0,
+                    "Plans": [
+                      {
+                        "Node Type": "Bitmap Index Scan",
+                        "Parent Relationship": "Outer",
+                        "Parallel Aware": false,
+                        "Async Capable": false,
+                        "Index Name": "invoices_paid_at_due_at_idx",
+                        "Startup Cost": 0.0,
+                        "Total Cost": 435.32,
+                        "Plan Rows": 26703,
+                        "Plan Width": 0,
+                        "Actual Startup Time": 0.193,
+                        "Actual Total Time": 0.193,
+                        "Actual Rows": 10176,
+                        "Actual Loops": 1,
+                        "Index Cond": "((paid_at IS NULL) AND (due_at < '2026-11-22'::date))",
+                        "Shared Hit Blocks": 18,
+                        "Shared Read Blocks": 0,
+                        "Shared Dirtied Blocks": 0,
+                        "Shared Written Blocks": 0,
+                        "Local Hit Blocks": 0,
+                        "Local Read Blocks": 0,
+                        "Local Dirtied Blocks": 0,
+                        "Local Written Blocks": 0,
+                        "Temp Read Blocks": 0,
+                        "Temp Written Blocks": 0
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 0,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.02,
+          "Triggers": [],
+          "Execution Time": 1.462
+        }
+      }
+    },
+    "monthly_revenue": {
+      "hypothesis": "Large share aggregated: seq scan may be optimal; materialize only for frequent reporting",
+      "n": 30,
+      "median_ms": 14.62998,
+      "p95_ms": 14.82676,
+      "min_ms": 10.37421,
+      "max_ms": 14.84413,
+      "result_sha256": "26508f67ae583c1cc333c6f2a0b4b298b2c0a9ecc8337db36834259610daef23",
+      "row_count": 23,
+      "explain": {
+        "planning_ms": 0.036,
+        "execution_ms": 14.0,
+        "plan_nodes": [
+          {
+            "node": "Sort",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 770,
+            "actual_rows": 23,
+            "shared_hits": 896,
+            "shared_reads": 0
+          },
+          {
+            "node": "Aggregate",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 770,
+            "actual_rows": 23,
+            "shared_hits": 896,
+            "shared_reads": 0
+          },
+          {
+            "node": "Seq Scan",
+            "relation": "invoices",
+            "index": null,
+            "estimated_rows": 86402,
+            "actual_rows": 86419,
+            "shared_hits": 896,
+            "shared_reads": 0
+          }
+        ],
+        "plan_json": {
+          "Plan": {
+            "Node Type": "Sort",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Startup Cost": 3555.24,
+            "Total Cost": 3557.17,
+            "Plan Rows": 770,
+            "Plan Width": 44,
+            "Actual Startup Time": 13.993,
+            "Actual Total Time": 13.994,
+            "Actual Rows": 23,
+            "Actual Loops": 1,
+            "Sort Key": [
+              "((date_trunc('month'::text, (issued_at)::timestamp without time zone))::date)"
+            ],
+            "Sort Method": "quicksort",
+            "Sort Space Used": 25,
+            "Sort Space Type": "Memory",
+            "Shared Hit Blocks": 896,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Aggregate",
+                "Strategy": "Hashed",
+                "Partial Mode": "Simple",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Startup Cost": 3502.93,
+                "Total Cost": 3518.33,
+                "Plan Rows": 770,
+                "Plan Width": 44,
+                "Actual Startup Time": 13.987,
+                "Actual Total Time": 13.991,
+                "Actual Rows": 23,
+                "Actual Loops": 1,
+                "Group Key": [
+                  "(date_trunc('month'::text, (issued_at)::timestamp without time zone))::date"
+                ],
+                "Planned Partitions": 0,
+                "HashAgg Batches": 1,
+                "Peak Memory Usage": 57,
+                "Disk Usage": 0,
+                "Shared Hit Blocks": 896,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Seq Scan",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Relation Name": "invoices",
+                    "Alias": "invoices",
+                    "Startup Cost": 0.0,
+                    "Total Cost": 2854.91,
+                    "Plan Rows": 86402,
+                    "Plan Width": 9,
+                    "Actual Startup Time": 0.002,
+                    "Actual Total Time": 8.479,
+                    "Actual Rows": 86419,
+                    "Actual Loops": 1,
+                    "Filter": "((issued_at >= '2025-01-01'::date) AND (issued_at < '2029-01-01'::date))",
+                    "Rows Removed by Filter": 974,
+                    "Shared Hit Blocks": 896,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 0,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.036,
+          "Triggers": [],
+          "Execution Time": 14.0
+        }
+      }
+    },
+    "instructor_schedule": {
+      "hypothesis": "Existing (instructor_id,start_at) should support lookup",
+      "n": 30,
+      "median_ms": 0.13804,
+      "p95_ms": 0.17029,
+      "min_ms": 0.12875,
+      "max_ms": 0.1925,
+      "result_sha256": "1322774048e259594cb983d9d27c4288f60faaac13de41d4bb414a697f462674",
+      "row_count": 100,
+      "explain": {
+        "planning_ms": 0.011,
+        "execution_ms": 0.03,
+        "plan_nodes": [
+          {
+            "node": "Limit",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 100,
+            "actual_rows": 100,
+            "shared_hits": 98,
+            "shared_reads": 0
+          },
+          {
+            "node": "Incremental Sort",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 849,
+            "actual_rows": 100,
+            "shared_hits": 98,
+            "shared_reads": 0
+          },
+          {
+            "node": "Index Scan",
+            "relation": "course_sessions",
+            "index": "course_sessions_instructor_id_start_at_idx",
+            "estimated_rows": 849,
+            "actual_rows": 101,
+            "shared_hits": 98,
+            "shared_reads": 0
+          }
+        ],
+        "plan_json": {
+          "Plan": {
+            "Node Type": "Limit",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Startup Cost": 0.6,
+            "Total Cost": 29.99,
+            "Plan Rows": 100,
+            "Plan Width": 28,
+            "Actual Startup Time": 0.01,
+            "Actual Total Time": 0.026,
+            "Actual Rows": 100,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 98,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Incremental Sort",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Startup Cost": 0.6,
+                "Total Cost": 250.09,
+                "Plan Rows": 849,
+                "Plan Width": 28,
+                "Actual Startup Time": 0.01,
+                "Actual Total Time": 0.022,
+                "Actual Rows": 100,
+                "Actual Loops": 1,
+                "Sort Key": [
+                  "start_at",
+                  "id"
+                ],
+                "Presorted Key": [
+                  "start_at"
+                ],
+                "Full-sort Groups": {
+                  "Group Count": 4,
+                  "Sort Methods Used": [
+                    "quicksort"
+                  ],
+                  "Sort Space Memory": {
+                    "Average Sort Space Used": 27,
+                    "Peak Sort Space Used": 27
+                  }
+                },
+                "Shared Hit Blocks": 98,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Index Scan",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Scan Direction": "Forward",
+                    "Index Name": "course_sessions_instructor_id_start_at_idx",
+                    "Relation Name": "course_sessions",
+                    "Alias": "course_sessions",
+                    "Startup Cost": 0.28,
+                    "Total Cost": 216.89,
+                    "Plan Rows": 849,
+                    "Plan Width": 28,
+                    "Actual Startup Time": 0.003,
+                    "Actual Total Time": 0.015,
+                    "Actual Rows": 101,
+                    "Actual Loops": 1,
+                    "Index Cond": "((instructor_id = '1'::smallint) AND (start_at >= '2025-01-01'::date))",
+                    "Rows Removed by Index Recheck": 0,
+                    "Shared Hit Blocks": 98,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 0,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.011,
+          "Triggers": [],
+          "Execution Time": 0.03
+        }
+      }
+    },
+    "equipment_allocation_overlap": {
+      "hypothesis": "Existing GiST exclusion index already covers equipment_id plus overlap",
+      "n": 30,
+      "median_ms": 0.0375,
+      "p95_ms": 0.05768,
+      "min_ms": 0.03488,
+      "max_ms": 0.09083,
+      "result_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "row_count": 0,
+      "explain": {
+        "planning_ms": 0.012,
+        "execution_ms": 0.004,
+        "plan_nodes": [
+          {
+            "node": "Limit",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 1,
+            "actual_rows": 0,
+            "shared_hits": 3,
+            "shared_reads": 0
+          },
+          {
+            "node": "Sort",
+            "relation": null,
+            "index": null,
+            "estimated_rows": 1,
+            "actual_rows": 0,
+            "shared_hits": 3,
+            "shared_reads": 0
+          },
+          {
+            "node": "Index Scan",
+            "relation": "equipment_allocations",
+            "index": "equipment_allocations_equipment_id_idx",
+            "estimated_rows": 1,
+            "actual_rows": 0,
+            "shared_hits": 3,
+            "shared_reads": 0
+          }
+        ],
+        "plan_json": {
+          "Plan": {
+            "Node Type": "Limit",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Startup Cost": 8.55,
+            "Total Cost": 8.55,
+            "Plan Rows": 1,
+            "Plan Width": 24,
+            "Actual Startup Time": 0.002,
+            "Actual Total Time": 0.002,
+            "Actual Rows": 0,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 3,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Sort",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Startup Cost": 8.55,
+                "Total Cost": 8.55,
+                "Plan Rows": 1,
+                "Plan Width": 24,
+                "Actual Startup Time": 0.002,
+                "Actual Total Time": 0.002,
+                "Actual Rows": 0,
+                "Actual Loops": 1,
+                "Sort Key": [
+                  "start_at",
+                  "id"
+                ],
+                "Sort Method": "quicksort",
+                "Sort Space Used": 25,
+                "Sort Space Type": "Memory",
+                "Shared Hit Blocks": 3,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Index Scan",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Scan Direction": "Forward",
+                    "Index Name": "equipment_allocations_equipment_id_idx",
+                    "Relation Name": "equipment_allocations",
+                    "Alias": "equipment_allocations",
+                    "Startup Cost": 0.29,
+                    "Total Cost": 8.54,
+                    "Plan Rows": 1,
+                    "Plan Width": 24,
+                    "Actual Startup Time": 0.002,
+                    "Actual Total Time": 0.002,
+                    "Actual Rows": 0,
+                    "Actual Loops": 1,
+                    "Index Cond": "(equipment_id = '30'::smallint)",
+                    "Rows Removed by Index Recheck": 0,
+                    "Filter": "((status <> 'cancelled'::\"AllocationStatus\") AND (tstzrange(start_at, end_at, '[)'::text) && '[\"2026-11-22 08:00:00+01\",\"2026-11-29 08:00:00+01\")'::tstzrange))",
+                    "Rows Removed by Filter": 10,
+                    "Shared Hit Blocks": 3,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 0,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.012,
+          "Triggers": [],
+          "Execution Time": 0.004
+        }
+      }
+    }
+  },
+  "index_experiments": {
+    "customer_history": {
+      "ddl": "CREATE INDEX ix_bench_bookings_customer_booked ON bookings (customer_id,booked_at DESC,id DESC)",
+      "build_ms": 21.231,
+      "after": {
+        "n": 30,
+        "median_ms": 0.05071,
+        "p95_ms": 0.0591,
+        "min_ms": 0.04929,
+        "max_ms": 0.06279,
+        "result_sha256": "0e234a82259a3ea09aa4cc2ddfc1743ea4ecc00a1293a0eafc3896aea88471ed",
+        "row_count": 22,
+        "explain": {
+          "planning_ms": 0.012,
+          "execution_ms": 0.013,
+          "plan_nodes": [
+            {
+              "node": "Limit",
+              "relation": null,
+              "index": null,
+              "estimated_rows": 6,
+              "actual_rows": 22,
+              "shared_hits": 25,
+              "shared_reads": 0
+            },
+            {
+              "node": "Sort",
+              "relation": null,
+              "index": null,
+              "estimated_rows": 6,
+              "actual_rows": 22,
+              "shared_hits": 25,
+              "shared_reads": 0
+            },
+            {
+              "node": "Bitmap Heap Scan",
+              "relation": "bookings",
+              "index": null,
+              "estimated_rows": 6,
+              "actual_rows": 22,
+              "shared_hits": 25,
+              "shared_reads": 0
+            },
+            {
+              "node": "Bitmap Index Scan",
+              "relation": null,
+              "index": "ix_bench_bookings_customer_booked",
+              "estimated_rows": 6,
+              "actual_rows": 22,
+              "shared_hits": 3,
+              "shared_reads": 0
+            }
+          ],
+          "plan_json": {
+            "Plan": {
+              "Node Type": "Limit",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 27.14,
+              "Total Cost": 27.16,
+              "Plan Rows": 6,
+              "Plan Width": 20,
+              "Actual Startup Time": 0.009,
+              "Actual Total Time": 0.011,
+              "Actual Rows": 22,
+              "Actual Loops": 1,
+              "Shared Hit Blocks": 25,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0,
+              "Plans": [
+                {
+                  "Node Type": "Sort",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Startup Cost": 27.14,
+                  "Total Cost": 27.16,
+                  "Plan Rows": 6,
+                  "Plan Width": 20,
+                  "Actual Startup Time": 0.009,
+                  "Actual Total Time": 0.009,
+                  "Actual Rows": 22,
+                  "Actual Loops": 1,
+                  "Sort Key": [
+                    "booked_at DESC",
+                    "id DESC"
+                  ],
+                  "Sort Method": "quicksort",
+                  "Sort Space Used": 26,
+                  "Sort Space Type": "Memory",
+                  "Shared Hit Blocks": 25,
+                  "Shared Read Blocks": 0,
+                  "Shared Dirtied Blocks": 0,
+                  "Shared Written Blocks": 0,
+                  "Local Hit Blocks": 0,
+                  "Local Read Blocks": 0,
+                  "Local Dirtied Blocks": 0,
+                  "Local Written Blocks": 0,
+                  "Temp Read Blocks": 0,
+                  "Temp Written Blocks": 0,
+                  "Plans": [
+                    {
+                      "Node Type": "Bitmap Heap Scan",
+                      "Parent Relationship": "Outer",
+                      "Parallel Aware": false,
+                      "Async Capable": false,
+                      "Relation Name": "bookings",
+                      "Alias": "bookings",
+                      "Startup Cost": 4.46,
+                      "Total Cost": 27.07,
+                      "Plan Rows": 6,
+                      "Plan Width": 20,
+                      "Actual Startup Time": 0.003,
+                      "Actual Total Time": 0.007,
+                      "Actual Rows": 22,
+                      "Actual Loops": 1,
+                      "Recheck Cond": "(customer_id = '1304'::smallint)",
+                      "Rows Removed by Index Recheck": 0,
+                      "Exact Heap Blocks": 22,
+                      "Lossy Heap Blocks": 0,
+                      "Shared Hit Blocks": 25,
+                      "Shared Read Blocks": 0,
+                      "Shared Dirtied Blocks": 0,
+                      "Shared Written Blocks": 0,
+                      "Local Hit Blocks": 0,
+                      "Local Read Blocks": 0,
+                      "Local Dirtied Blocks": 0,
+                      "Local Written Blocks": 0,
+                      "Temp Read Blocks": 0,
+                      "Temp Written Blocks": 0,
+                      "Plans": [
+                        {
+                          "Node Type": "Bitmap Index Scan",
+                          "Parent Relationship": "Outer",
+                          "Parallel Aware": false,
+                          "Async Capable": false,
+                          "Index Name": "ix_bench_bookings_customer_booked",
+                          "Startup Cost": 0.0,
+                          "Total Cost": 4.46,
+                          "Plan Rows": 6,
+                          "Plan Width": 0,
+                          "Actual Startup Time": 0.001,
+                          "Actual Total Time": 0.002,
+                          "Actual Rows": 22,
+                          "Actual Loops": 1,
+                          "Index Cond": "(customer_id = '1304'::smallint)",
+                          "Shared Hit Blocks": 3,
+                          "Shared Read Blocks": 0,
+                          "Shared Dirtied Blocks": 0,
+                          "Shared Written Blocks": 0,
+                          "Local Hit Blocks": 0,
+                          "Local Read Blocks": 0,
+                          "Local Dirtied Blocks": 0,
+                          "Local Written Blocks": 0,
+                          "Temp Read Blocks": 0,
+                          "Temp Written Blocks": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "Planning": {
+              "Shared Hit Blocks": 0,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0
+            },
+            "Planning Time": 0.012,
+            "Triggers": [],
+            "Execution Time": 0.013
+          }
+        }
+      },
+      "results_identical": true,
+      "median_speedup": 45.794,
+      "index_size_pretty": "4424 kB",
+      "index_bytes": 4530176,
+      "write_after": {
+        "n": 30,
+        "median_ms": 0.07471,
+        "p95_ms": 0.14936
+      }
+    },
+    "upcoming_sessions_capacity": {
+      "ddl": "CREATE INDEX ix_bench_sessions_planned_start ON course_sessions (start_at,id) WHERE status='planned'",
+      "build_ms": 0.974,
+      "after": {
+        "n": 30,
+        "median_ms": 2.28119,
+        "p95_ms": 5.25949,
+        "min_ms": 2.26579,
+        "max_ms": 5.30867,
+        "result_sha256": "5fa926d3e356bf4cde5613191cc064de71429aefce7713883447aca3b506b800",
+        "row_count": 50,
+        "explain": {
+          "planning_ms": 0.05,
+          "execution_ms": 9.637,
+          "plan_nodes": [
+            {
+              "node": "Limit",
+              "relation": null,
+              "index": null,
+              "estimated_rows": 50,
+              "actual_rows": 50,
+              "shared_hits": 966,
+              "shared_reads": 0
+            },
+            {
+              "node": "Sort",
+              "relation": null,
+              "index": null,
+              "estimated_rows": 904,
+              "actual_rows": 50,
+              "shared_hits": 966,
+              "shared_reads": 0
+            },
+            {
+              "node": "Aggregate",
+              "relation": null,
+              "index": null,
+              "estimated_rows": 904,
+              "actual_rows": 1478,
+              "shared_hits": 966,
+              "shared_reads": 0
+            },
+            {
+              "node": "Hash Join",
+              "relation": null,
+              "index": null,
+              "estimated_rows": 13135,
+              "actual_rows": 16857,
+              "shared_hits": 966,
+              "shared_reads": 0
+            },
+            {
+              "node": "Seq Scan",
+              "relation": "bookings",
+              "index": null,
+              "estimated_rows": 108973,
+              "actual_rows": 108982,
+              "shared_hits": 896,
+              "shared_reads": 0
+            },
+            {
+              "node": "Hash",
+              "relation": null,
+              "index": null,
+              "estimated_rows": 904,
+              "actual_rows": 1478,
+              "shared_hits": 70,
+              "shared_reads": 0
+            },
+            {
+              "node": "Bitmap Heap Scan",
+              "relation": "course_sessions",
+              "index": null,
+              "estimated_rows": 904,
+              "actual_rows": 1478,
+              "shared_hits": 70,
+              "shared_reads": 0
+            },
+            {
+              "node": "Bitmap Index Scan",
+              "relation": null,
+              "index": "ix_bench_sessions_planned_start",
+              "estimated_rows": 904,
+              "actual_rows": 1478,
+              "shared_hits": 7,
+              "shared_reads": 0
+            }
+          ],
+          "plan_json": {
+            "Plan": {
+              "Node Type": "Limit",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 2797.55,
+              "Total Cost": 2797.68,
+              "Plan Rows": 50,
+              "Plan Width": 24,
+              "Actual Startup Time": 9.627,
+              "Actual Total Time": 9.63,
+              "Actual Rows": 50,
+              "Actual Loops": 1,
+              "Shared Hit Blocks": 966,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0,
+              "Plans": [
+                {
+                  "Node Type": "Sort",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Startup Cost": 2797.55,
+                  "Total Cost": 2799.81,
+                  "Plan Rows": 904,
+                  "Plan Width": 24,
+                  "Actual Startup Time": 9.626,
+                  "Actual Total Time": 9.628,
+                  "Actual Rows": 50,
+                  "Actual Loops": 1,
+                  "Sort Key": [
+                    "s.start_at",
+                    "s.id"
+                  ],
+                  "Sort Method": "top-N heapsort",
+                  "Sort Space Used": 31,
+                  "Sort Space Type": "Memory",
+                  "Shared Hit Blocks": 966,
+                  "Shared Read Blocks": 0,
+                  "Shared Dirtied Blocks": 0,
+                  "Shared Written Blocks": 0,
+                  "Local Hit Blocks": 0,
+                  "Local Read Blocks": 0,
+                  "Local Dirtied Blocks": 0,
+                  "Local Written Blocks": 0,
+                  "Temp Read Blocks": 0,
+                  "Temp Written Blocks": 0,
+                  "Plans": [
+                    {
+                      "Node Type": "Aggregate",
+                      "Strategy": "Hashed",
+                      "Partial Mode": "Simple",
+                      "Parent Relationship": "Outer",
+                      "Parallel Aware": false,
+                      "Async Capable": false,
+                      "Startup Cost": 2758.48,
+                      "Total Cost": 2767.52,
+                      "Plan Rows": 904,
+                      "Plan Width": 24,
+                      "Actual Startup Time": 9.487,
+                      "Actual Total Time": 9.556,
+                      "Actual Rows": 1478,
+                      "Actual Loops": 1,
+                      "Group Key": [
+                        "s.id"
+                      ],
+                      "Planned Partitions": 0,
+                      "HashAgg Batches": 1,
+                      "Peak Memory Usage": 321,
+                      "Disk Usage": 0,
+                      "Shared Hit Blocks": 966,
+                      "Shared Read Blocks": 0,
+                      "Shared Dirtied Blocks": 0,
+                      "Shared Written Blocks": 0,
+                      "Local Hit Blocks": 0,
+                      "Local Read Blocks": 0,
+                      "Local Dirtied Blocks": 0,
+                      "Local Written Blocks": 0,
+                      "Temp Read Blocks": 0,
+                      "Temp Written Blocks": 0,
+                      "Plans": [
+                        {
+                          "Node Type": "Hash Join",
+                          "Parent Relationship": "Outer",
+                          "Parallel Aware": false,
+                          "Async Capable": false,
+                          "Join Type": "Right",
+                          "Startup Cost": 120.67,
+                          "Total Cost": 2692.81,
+                          "Plan Rows": 13135,
+                          "Plan Width": 20,
+                          "Actual Startup Time": 0.194,
+                          "Actual Total Time": 8.503,
+                          "Actual Rows": 16857,
+                          "Actual Loops": 1,
+                          "Inner Unique": true,
+                          "Hash Cond": "(b.session_id = s.id)",
+                          "Shared Hit Blocks": 966,
+                          "Shared Read Blocks": 0,
+                          "Shared Dirtied Blocks": 0,
+                          "Shared Written Blocks": 0,
+                          "Local Hit Blocks": 0,
+                          "Local Read Blocks": 0,
+                          "Local Dirtied Blocks": 0,
+                          "Local Written Blocks": 0,
+                          "Temp Read Blocks": 0,
+                          "Temp Written Blocks": 0,
+                          "Plans": [
+                            {
+                              "Node Type": "Seq Scan",
+                              "Parent Relationship": "Outer",
+                              "Parallel Aware": false,
+                              "Async Capable": false,
+                              "Relation Name": "bookings",
+                              "Alias": "b",
+                              "Startup Cost": 0.0,
+                              "Total Cost": 2285.96,
+                              "Plan Rows": 108973,
+                              "Plan Width": 8,
+                              "Actual Startup Time": 0.001,
+                              "Actual Total Time": 4.519,
+                              "Actual Rows": 108982,
+                              "Actual Loops": 1,
+                              "Filter": "(booking_status = 'confirmed'::\"BookingStatus\")",
+                              "Rows Removed by Filter": 2215,
+                              "Shared Hit Blocks": 896,
+                              "Shared Read Blocks": 0,
+                              "Shared Dirtied Blocks": 0,
+                              "Shared Written Blocks": 0,
+                              "Local Hit Blocks": 0,
+                              "Local Read Blocks": 0,
+                              "Local Dirtied Blocks": 0,
+                              "Local Written Blocks": 0,
+                              "Temp Read Blocks": 0,
+                              "Temp Written Blocks": 0
+                            },
+                            {
+                              "Node Type": "Hash",
+                              "Parent Relationship": "Inner",
+                              "Parallel Aware": false,
+                              "Async Capable": false,
+                              "Startup Cost": 109.37,
+                              "Total Cost": 109.37,
+                              "Plan Rows": 904,
+                              "Plan Width": 16,
+                              "Actual Startup Time": 0.176,
+                              "Actual Total Time": 0.176,
+                              "Actual Rows": 1478,
+                              "Actual Loops": 1,
+                              "Hash Buckets": 2048,
+                              "Original Hash Buckets": 1024,
+                              "Hash Batches": 1,
+                              "Original Hash Batches": 1,
+                              "Peak Memory Usage": 92,
+                              "Shared Hit Blocks": 70,
+                              "Shared Read Blocks": 0,
+                              "Shared Dirtied Blocks": 0,
+                              "Shared Written Blocks": 0,
+                              "Local Hit Blocks": 0,
+                              "Local Read Blocks": 0,
+                              "Local Dirtied Blocks": 0,
+                              "Local Written Blocks": 0,
+                              "Temp Read Blocks": 0,
+                              "Temp Written Blocks": 0,
+                              "Plans": [
+                                {
+                                  "Node Type": "Bitmap Heap Scan",
+                                  "Parent Relationship": "Outer",
+                                  "Parallel Aware": false,
+                                  "Async Capable": false,
+                                  "Relation Name": "course_sessions",
+                                  "Alias": "s",
+                                  "Startup Cost": 29.55,
+                                  "Total Cost": 109.37,
+                                  "Plan Rows": 904,
+                                  "Plan Width": 16,
+                                  "Actual Startup Time": 0.029,
+                                  "Actual Total Time": 0.107,
+                                  "Actual Rows": 1478,
+                                  "Actual Loops": 1,
+                                  "Recheck Cond": "((start_at >= '2026-11-22'::date) AND (start_at < '2027-11-22'::date) AND (status = 'planned'::\"ScheduleStatus\"))",
+                                  "Rows Removed by Index Recheck": 0,
+                                  "Exact Heap Blocks": 63,
+                                  "Lossy Heap Blocks": 0,
+                                  "Shared Hit Blocks": 70,
+                                  "Shared Read Blocks": 0,
+                                  "Shared Dirtied Blocks": 0,
+                                  "Shared Written Blocks": 0,
+                                  "Local Hit Blocks": 0,
+                                  "Local Read Blocks": 0,
+                                  "Local Dirtied Blocks": 0,
+                                  "Local Written Blocks": 0,
+                                  "Temp Read Blocks": 0,
+                                  "Temp Written Blocks": 0,
+                                  "Plans": [
+                                    {
+                                      "Node Type": "Bitmap Index Scan",
+                                      "Parent Relationship": "Outer",
+                                      "Parallel Aware": false,
+                                      "Async Capable": false,
+                                      "Index Name": "ix_bench_sessions_planned_start",
+                                      "Startup Cost": 0.0,
+                                      "Total Cost": 29.32,
+                                      "Plan Rows": 904,
+                                      "Plan Width": 0,
+                                      "Actual Startup Time": 0.027,
+                                      "Actual Total Time": 0.027,
+                                      "Actual Rows": 1478,
+                                      "Actual Loops": 1,
+                                      "Index Cond": "((start_at >= '2026-11-22'::date) AND (start_at < '2027-11-22'::date))",
+                                      "Shared Hit Blocks": 7,
+                                      "Shared Read Blocks": 0,
+                                      "Shared Dirtied Blocks": 0,
+                                      "Shared Written Blocks": 0,
+                                      "Local Hit Blocks": 0,
+                                      "Local Read Blocks": 0,
+                                      "Local Dirtied Blocks": 0,
+                                      "Local Written Blocks": 0,
+                                      "Temp Read Blocks": 0,
+                                      "Temp Written Blocks": 0
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "Planning": {
+              "Shared Hit Blocks": 12,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0
+            },
+            "Planning Time": 0.05,
+            "Triggers": [],
+            "Execution Time": 9.637
+          }
+        }
+      },
+      "results_identical": true,
+      "median_speedup": 1.151,
+      "index_size_pretty": "160 kB",
+      "index_bytes": 163840
+    },
+    "unpaid_overdue_invoices": {
+      "ddl": "CREATE INDEX ix_bench_invoices_due_unpaid ON invoices (due_at,id) WHERE paid_at IS NULL",
+      "build_ms": 10.627,
+      "after": {
+        "n": 30,
+        "median_ms": 0.092,
+        "p95_ms": 0.10015,
+        "min_ms": 0.08521,
+        "max_ms": 0.135,
+        "result_sha256": "cfaee850f9d10649f7696f838a1717011d1a449a878aef962b6bb4f4b227c9e4",
+        "row_count": 100,
+        "explain": {
+          "planning_ms": 0.013,
+          "execution_ms": 0.028,
+          "plan_nodes": [
+            {
+              "node": "Limit",
+              "relation": null,
+              "index": null,
+              "estimated_rows": 100,
+              "actual_rows": 100,
+              "shared_hits": 101,
+              "shared_reads": 0
+            },
+            {
+              "node": "Index Scan",
+              "relation": "invoices",
+              "index": "ix_bench_invoices_due_unpaid",
+              "estimated_rows": 26703,
+              "actual_rows": 100,
+              "shared_hits": 101,
+              "shared_reads": 0
+            }
+          ],
+          "plan_json": {
+            "Plan": {
+              "Node Type": "Limit",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 0.29,
+              "Total Cost": 16.35,
+              "Plan Rows": 100,
+              "Plan Width": 17,
+              "Actual Startup Time": 0.004,
+              "Actual Total Time": 0.024,
+              "Actual Rows": 100,
+              "Actual Loops": 1,
+              "Shared Hit Blocks": 101,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0,
+              "Plans": [
+                {
+                  "Node Type": "Index Scan",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Scan Direction": "Forward",
+                  "Index Name": "ix_bench_invoices_due_unpaid",
+                  "Relation Name": "invoices",
+                  "Alias": "invoices",
+                  "Startup Cost": 0.29,
+                  "Total Cost": 4287.51,
+                  "Plan Rows": 26703,
+                  "Plan Width": 17,
+                  "Actual Startup Time": 0.004,
+                  "Actual Total Time": 0.019,
+                  "Actual Rows": 100,
+                  "Actual Loops": 1,
+                  "Index Cond": "(due_at < '2026-11-22'::date)",
+                  "Rows Removed by Index Recheck": 0,
+                  "Shared Hit Blocks": 101,
+                  "Shared Read Blocks": 0,
+                  "Shared Dirtied Blocks": 0,
+                  "Shared Written Blocks": 0,
+                  "Local Hit Blocks": 0,
+                  "Local Read Blocks": 0,
+                  "Local Dirtied Blocks": 0,
+                  "Local Written Blocks": 0,
+                  "Temp Read Blocks": 0,
+                  "Temp Written Blocks": 0
+                }
+              ]
+            },
+            "Planning": {
+              "Shared Hit Blocks": 0,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0
+            },
+            "Planning Time": 0.013,
+            "Triggers": [],
+            "Execution Time": 0.028
+          }
+        }
+      },
+      "results_identical": true,
+      "median_speedup": 10.671,
+      "index_size_pretty": "1200 kB",
+      "index_bytes": 1228800
+    }
+  },
+  "concurrency": [
+    {
+      "workers": 1,
+      "queries": 30,
+      "wall_s": 0.0732,
+      "throughput_qps": 410.08,
+      "median_ms": 2.33804,
+      "p95_ms": 2.37047
+    },
+    {
+      "workers": 4,
+      "queries": 120,
+      "wall_s": 0.0958,
+      "throughput_qps": 1253.0,
+      "median_ms": 2.71252,
+      "p95_ms": 3.55052
+    },
+    {
+      "workers": 16,
+      "queries": 480,
+      "wall_s": 0.264,
+      "throughput_qps": 1818.06,
+      "median_ms": 6.15627,
+      "p95_ms": 14.07748
+    }
+  ],
+  "notes": [
+    "All candidate index DDL rolled back",
+    "Query times include Python driver and result fetch",
+    "EXPLAIN timings are PostgreSQL engine-only"
+  ],
+  "db_version": "PostgreSQL 17.11 (Debian 17.11-1.pgdg13+2) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "role": "postgres",
+  "table_estimates": {
+    "bookings": 111197,
+    "certifications": 4,
+    "course_sessions": 7500,
+    "courses": 6,
+    "customer_certifications": 22197,
+    "customers": 20000,
+    "dive_sites": 5,
+    "dive_trips": 2500,
+    "equipment": 6000,
+    "equipment_allocations": 22768,
+    "equipment_assignments": 2380,
+    "equipment_maintenance": 6000,
+    "equipment_rentals": 14388,
+    "instructor_certifications": 180,
+    "instructors": 180,
+    "invoices": 87393
+  },
+  "indexes_before": [
+    {
+      "table": "bookings",
+      "name": "bookings_active_session_key",
+      "definition": "CREATE UNIQUE INDEX bookings_active_session_key ON public.bookings USING btree (customer_id, session_id) WHERE (booking_status <> 'cancelled'::\"BookingStatus\")"
+    },
+    {
+      "table": "bookings",
+      "name": "bookings_active_trip_key",
+      "definition": "CREATE UNIQUE INDEX bookings_active_trip_key ON public.bookings USING btree (customer_id, trip_id) WHERE (booking_status <> 'cancelled'::\"BookingStatus\")"
+    },
+    {
+      "table": "bookings",
+      "name": "bookings_pkey",
+      "definition": "CREATE UNIQUE INDEX bookings_pkey ON public.bookings USING btree (id)"
+    },
+    {
+      "table": "bookings",
+      "name": "bookings_session_id_idx",
+      "definition": "CREATE INDEX bookings_session_id_idx ON public.bookings USING btree (session_id)"
+    },
+    {
+      "table": "bookings",
+      "name": "bookings_trip_id_idx",
+      "definition": "CREATE INDEX bookings_trip_id_idx ON public.bookings USING btree (trip_id)"
+    },
+    {
+      "table": "certifications",
+      "name": "certifications_name_organization_key",
+      "definition": "CREATE UNIQUE INDEX certifications_name_organization_key ON public.certifications USING btree (name, organization)"
+    },
+    {
+      "table": "certifications",
+      "name": "certifications_pkey",
+      "definition": "CREATE UNIQUE INDEX certifications_pkey ON public.certifications USING btree (id)"
+    },
+    {
+      "table": "course_sessions",
+      "name": "course_sessions_course_id_idx",
+      "definition": "CREATE INDEX course_sessions_course_id_idx ON public.course_sessions USING btree (course_id)"
+    },
+    {
+      "table": "course_sessions",
+      "name": "course_sessions_instructor_id_start_at_idx",
+      "definition": "CREATE INDEX course_sessions_instructor_id_start_at_idx ON public.course_sessions USING btree (instructor_id, start_at)"
+    },
+    {
+      "table": "course_sessions",
+      "name": "course_sessions_no_instructor_overlap",
+      "definition": "CREATE INDEX course_sessions_no_instructor_overlap ON public.course_sessions USING gist (instructor_id, tstzrange(start_at, end_at, '[)'::text)) WHERE (status <> 'cancelled'::\"ScheduleStatus\")"
+    },
+    {
+      "table": "course_sessions",
+      "name": "course_sessions_pkey",
+      "definition": "CREATE UNIQUE INDEX course_sessions_pkey ON public.course_sessions USING btree (id)"
+    },
+    {
+      "table": "courses",
+      "name": "courses_pkey",
+      "definition": "CREATE UNIQUE INDEX courses_pkey ON public.courses USING btree (id)"
+    },
+    {
+      "table": "courses",
+      "name": "courses_required_certification_id_idx",
+      "definition": "CREATE INDEX courses_required_certification_id_idx ON public.courses USING btree (required_certification_id)"
+    },
+    {
+      "table": "customer_certifications",
+      "name": "customer_certifications_certification_id_certificate_number_key",
+      "definition": "CREATE UNIQUE INDEX customer_certifications_certification_id_certificate_number_key ON public.customer_certifications USING btree (certification_id, certificate_number)"
+    },
+    {
+      "table": "customer_certifications",
+      "name": "customer_certifications_customer_id_certification_id_idx",
+      "definition": "CREATE INDEX customer_certifications_customer_id_certification_id_idx ON public.customer_certifications USING btree (customer_id, certification_id)"
+    },
+    {
+      "table": "customer_certifications",
+      "name": "customer_certifications_no_overlap",
+      "definition": "CREATE INDEX customer_certifications_no_overlap ON public.customer_certifications USING gist (customer_id, certification_id, daterange(issued_at, COALESCE((expires_at + 1), 'infinity'::date), '[)'::text))"
+    },
+    {
+      "table": "customer_certifications",
+      "name": "customer_certifications_pkey",
+      "definition": "CREATE UNIQUE INDEX customer_certifications_pkey ON public.customer_certifications USING btree (id)"
+    },
+    {
+      "table": "customers",
+      "name": "customers_email_key",
+      "definition": "CREATE UNIQUE INDEX customers_email_key ON public.customers USING btree (email)"
+    },
+    {
+      "table": "customers",
+      "name": "customers_email_lower_key",
+      "definition": "CREATE UNIQUE INDEX customers_email_lower_key ON public.customers USING btree (lower(email))"
+    },
+    {
+      "table": "customers",
+      "name": "customers_pkey",
+      "definition": "CREATE UNIQUE INDEX customers_pkey ON public.customers USING btree (id)"
+    },
+    {
+      "table": "dive_sites",
+      "name": "dive_sites_pkey",
+      "definition": "CREATE UNIQUE INDEX dive_sites_pkey ON public.dive_sites USING btree (id)"
+    },
+    {
+      "table": "dive_sites",
+      "name": "dive_sites_required_certification_id_idx",
+      "definition": "CREATE INDEX dive_sites_required_certification_id_idx ON public.dive_sites USING btree (required_certification_id)"
+    },
+    {
+      "table": "dive_trips",
+      "name": "dive_trips_instructor_id_start_at_idx",
+      "definition": "CREATE INDEX dive_trips_instructor_id_start_at_idx ON public.dive_trips USING btree (instructor_id, start_at)"
+    },
+    {
+      "table": "dive_trips",
+      "name": "dive_trips_no_instructor_overlap",
+      "definition": "CREATE INDEX dive_trips_no_instructor_overlap ON public.dive_trips USING gist (instructor_id, tstzrange(start_at, end_at, '[)'::text)) WHERE (status <> 'cancelled'::\"ScheduleStatus\")"
+    },
+    {
+      "table": "dive_trips",
+      "name": "dive_trips_pkey",
+      "definition": "CREATE UNIQUE INDEX dive_trips_pkey ON public.dive_trips USING btree (id)"
+    },
+    {
+      "table": "dive_trips",
+      "name": "dive_trips_site_id_idx",
+      "definition": "CREATE INDEX dive_trips_site_id_idx ON public.dive_trips USING btree (site_id)"
+    },
+    {
+      "table": "equipment",
+      "name": "equipment_equipment_type_retired_at_idx",
+      "definition": "CREATE INDEX equipment_equipment_type_retired_at_idx ON public.equipment USING btree (equipment_type, retired_at)"
+    },
+    {
+      "table": "equipment",
+      "name": "equipment_inventory_number_key",
+      "definition": "CREATE UNIQUE INDEX equipment_inventory_number_key ON public.equipment USING btree (inventory_number)"
+    },
+    {
+      "table": "equipment",
+      "name": "equipment_pkey",
+      "definition": "CREATE UNIQUE INDEX equipment_pkey ON public.equipment USING btree (id)"
+    },
+    {
+      "table": "equipment_allocations",
+      "name": "equipment_allocations_equipment_id_idx",
+      "definition": "CREATE INDEX equipment_allocations_equipment_id_idx ON public.equipment_allocations USING btree (equipment_id)"
+    },
+    {
+      "table": "equipment_allocations",
+      "name": "equipment_allocations_id_allocation_type_key",
+      "definition": "CREATE UNIQUE INDEX equipment_allocations_id_allocation_type_key ON public.equipment_allocations USING btree (id, allocation_type)"
+    },
+    {
+      "table": "equipment_allocations",
+      "name": "equipment_allocations_no_overlap",
+      "definition": "CREATE INDEX equipment_allocations_no_overlap ON public.equipment_allocations USING gist (equipment_id, tstzrange(start_at, end_at, '[)'::text)) WHERE (status <> 'cancelled'::\"AllocationStatus\")"
+    },
+    {
+      "table": "equipment_allocations",
+      "name": "equipment_allocations_pkey",
+      "definition": "CREATE UNIQUE INDEX equipment_allocations_pkey ON public.equipment_allocations USING btree (id)"
+    },
+    {
+      "table": "equipment_allocations",
+      "name": "equipment_allocations_start_at_end_at_idx",
+      "definition": "CREATE INDEX equipment_allocations_start_at_end_at_idx ON public.equipment_allocations USING btree (start_at, end_at)"
+    },
+    {
+      "table": "equipment_assignments",
+      "name": "equipment_assignments_allocation_id_allocation_type_key",
+      "definition": "CREATE UNIQUE INDEX equipment_assignments_allocation_id_allocation_type_key ON public.equipment_assignments USING btree (allocation_id, allocation_type)"
+    },
+    {
+      "table": "equipment_assignments",
+      "name": "equipment_assignments_allocation_id_key",
+      "definition": "CREATE UNIQUE INDEX equipment_assignments_allocation_id_key ON public.equipment_assignments USING btree (allocation_id)"
+    },
+    {
+      "table": "equipment_assignments",
+      "name": "equipment_assignments_booking_id_idx",
+      "definition": "CREATE INDEX equipment_assignments_booking_id_idx ON public.equipment_assignments USING btree (booking_id)"
+    },
+    {
+      "table": "equipment_assignments",
+      "name": "equipment_assignments_pkey",
+      "definition": "CREATE UNIQUE INDEX equipment_assignments_pkey ON public.equipment_assignments USING btree (id)"
+    },
+    {
+      "table": "equipment_maintenance",
+      "name": "equipment_maintenance_allocation_id_allocation_type_key",
+      "definition": "CREATE UNIQUE INDEX equipment_maintenance_allocation_id_allocation_type_key ON public.equipment_maintenance USING btree (allocation_id, allocation_type)"
+    },
+    {
+      "table": "equipment_maintenance",
+      "name": "equipment_maintenance_allocation_id_key",
+      "definition": "CREATE UNIQUE INDEX equipment_maintenance_allocation_id_key ON public.equipment_maintenance USING btree (allocation_id)"
+    },
+    {
+      "table": "equipment_maintenance",
+      "name": "equipment_maintenance_pkey",
+      "definition": "CREATE UNIQUE INDEX equipment_maintenance_pkey ON public.equipment_maintenance USING btree (id)"
+    },
+    {
+      "table": "equipment_rentals",
+      "name": "equipment_rentals_allocation_id_allocation_type_key",
+      "definition": "CREATE UNIQUE INDEX equipment_rentals_allocation_id_allocation_type_key ON public.equipment_rentals USING btree (allocation_id, allocation_type)"
+    },
+    {
+      "table": "equipment_rentals",
+      "name": "equipment_rentals_allocation_id_key",
+      "definition": "CREATE UNIQUE INDEX equipment_rentals_allocation_id_key ON public.equipment_rentals USING btree (allocation_id)"
+    },
+    {
+      "table": "equipment_rentals",
+      "name": "equipment_rentals_customer_id_idx",
+      "definition": "CREATE INDEX equipment_rentals_customer_id_idx ON public.equipment_rentals USING btree (customer_id)"
+    },
+    {
+      "table": "equipment_rentals",
+      "name": "equipment_rentals_pkey",
+      "definition": "CREATE UNIQUE INDEX equipment_rentals_pkey ON public.equipment_rentals USING btree (id)"
+    },
+    {
+      "table": "instructor_certifications",
+      "name": "instructor_certifications_certification_id_certificate_numb_key",
+      "definition": "CREATE UNIQUE INDEX instructor_certifications_certification_id_certificate_numb_key ON public.instructor_certifications USING btree (certification_id, certificate_number)"
+    },
+    {
+      "table": "instructor_certifications",
+      "name": "instructor_certifications_instructor_id_certification_id_idx",
+      "definition": "CREATE INDEX instructor_certifications_instructor_id_certification_id_idx ON public.instructor_certifications USING btree (instructor_id, certification_id)"
+    },
+    {
+      "table": "instructor_certifications",
+      "name": "instructor_certifications_no_overlap",
+      "definition": "CREATE INDEX instructor_certifications_no_overlap ON public.instructor_certifications USING gist (instructor_id, certification_id, daterange(issued_at, COALESCE((expires_at + 1), 'infinity'::date), '[)'::text))"
+    },
+    {
+      "table": "instructor_certifications",
+      "name": "instructor_certifications_pkey",
+      "definition": "CREATE UNIQUE INDEX instructor_certifications_pkey ON public.instructor_certifications USING btree (id)"
+    },
+    {
+      "table": "instructors",
+      "name": "instructors_email_key",
+      "definition": "CREATE UNIQUE INDEX instructors_email_key ON public.instructors USING btree (email)"
+    },
+    {
+      "table": "instructors",
+      "name": "instructors_email_lower_key",
+      "definition": "CREATE UNIQUE INDEX instructors_email_lower_key ON public.instructors USING btree (lower(email))"
+    },
+    {
+      "table": "instructors",
+      "name": "instructors_pkey",
+      "definition": "CREATE UNIQUE INDEX instructors_pkey ON public.instructors USING btree (id)"
+    },
+    {
+      "table": "invoices",
+      "name": "invoices_booking_id_idx",
+      "definition": "CREATE INDEX invoices_booking_id_idx ON public.invoices USING btree (booking_id)"
+    },
+    {
+      "table": "invoices",
+      "name": "invoices_booking_id_key",
+      "definition": "CREATE UNIQUE INDEX invoices_booking_id_key ON public.invoices USING btree (booking_id)"
+    },
+    {
+      "table": "invoices",
+      "name": "invoices_customer_id_idx",
+      "definition": "CREATE INDEX invoices_customer_id_idx ON public.invoices USING btree (customer_id)"
+    },
+    {
+      "table": "invoices",
+      "name": "invoices_invoice_number_key",
+      "definition": "CREATE UNIQUE INDEX invoices_invoice_number_key ON public.invoices USING btree (invoice_number)"
+    },
+    {
+      "table": "invoices",
+      "name": "invoices_paid_at_due_at_idx",
+      "definition": "CREATE INDEX invoices_paid_at_due_at_idx ON public.invoices USING btree (paid_at, due_at)"
+    },
+    {
+      "table": "invoices",
+      "name": "invoices_pkey",
+      "definition": "CREATE UNIQUE INDEX invoices_pkey ON public.invoices USING btree (id)"
+    },
+    {
+      "table": "invoices",
+      "name": "invoices_rental_id_idx",
+      "definition": "CREATE INDEX invoices_rental_id_idx ON public.invoices USING btree (rental_id)"
+    },
+    {
+      "table": "invoices",
+      "name": "invoices_rental_id_key",
+      "definition": "CREATE UNIQUE INDEX invoices_rental_id_key ON public.invoices USING btree (rental_id)"
+    }
+  ],
+  "work_mem": "4MB",
+  "shared_buffers": "128MB",
+  "write_baseline": {
+    "n": 30,
+    "median_ms": 0.06983,
+    "p95_ms": 0.11822
+  },
+  "elapsed_wall_s": 1.407
+}

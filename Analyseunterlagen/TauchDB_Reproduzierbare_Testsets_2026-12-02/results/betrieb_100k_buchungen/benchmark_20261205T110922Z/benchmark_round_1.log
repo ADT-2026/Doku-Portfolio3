@@ -1,0 +1,15 @@
+COMMAND: /usr/local/bin/python /work/scripts/pg_benchmark_original.py --dsn postgresql://postgres:local-only-not-a-real-secret@db:5432/tauchdb_bench --as-of-date 2026-11-22 --reps 30 --warmup 5 --compare-index --write-probe --concurrency --out /work/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/pg_benchmark_round_1.json
+BASELINE customer_history 2.34
+BASELINE upcoming_sessions_capacity 2.59708
+BASELINE available_equipment 0.67738
+BASELINE unpaid_overdue_invoices 1.03285
+BASELINE monthly_revenue 14.60942
+BASELINE instructor_schedule 0.13021
+BASELINE equipment_allocation_overlap 0.03627
+CANDIDATE customer_history 46.819
+CANDIDATE upcoming_sessions_capacity 1.142
+CANDIDATE unpaid_overdue_invoices 12.176
+CONCURRENT {'workers': 1, 'queries': 30, 'wall_s': 0.0734, 'throughput_qps': 408.5, 'median_ms': 2.33475, 'p95_ms': 2.41914}
+CONCURRENT {'workers': 4, 'queries': 120, 'wall_s': 0.1012, 'throughput_qps': 1185.6, 'median_ms': 3.0259, 'p95_ms': 3.53008}
+CONCURRENT {'workers': 16, 'queries': 480, 'wall_s': 0.2508, 'throughput_qps': 1914.17, 'median_ms': 5.76033, 'p95_ms': 12.80321}
+Saved: /work/results/betrieb_100k_buchungen/benchmark_20261205T110922Z/pg_benchmark_round_1.json

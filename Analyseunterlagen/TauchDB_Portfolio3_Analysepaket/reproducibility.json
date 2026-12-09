@@ -1,0 +1,18 @@
+{
+  "course_sessions.csv": true,
+  "dive_trips.csv": true,
+  "equipment_rentals.csv": true,
+  "courses.csv": true,
+  "certifications.csv": true,
+  "customer_certifications.csv": true,
+  "equipment_allocations.csv": true,
+  "instructor_certifications.csv": true,
+  "bookings.csv": true,
+  "equipment_maintenance.csv": true,
+  "instructors.csv": true,
+  "customers.csv": false,
+  "dive_sites.csv": true,
+  "equipment.csv": true,
+  "invoices.csv": true,
+  "equipment_assignments.csv": true
+}

@@ -1,0 +1,2 @@
+COMMAND: /usr/local/bin/python /work/source/generator/tauchdb_generator_v3.py --mode load --database test --out /work/results/geraete_1m/data
+Imported 1,000,004 rows into tauchdb_bench in 9.69s

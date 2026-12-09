@@ -1,0 +1,18 @@
+Test,Median der Rundenmediane (ms),p95 Median (ms),Hinweis
+BASE customer_history,0.6199,0.6436,engine+driver
+BASE upcoming_sessions_capacity,0.6853,1.4467,engine+driver
+BASE available_equipment,1.5900,1.6340,engine+driver
+BASE unpaid_overdue_invoices,0.5282,0.5666,engine+driver
+BASE monthly_revenue,4.5876,4.6343,engine+driver
+BASE instructor_schedule,0.1273,0.1590,engine+driver
+BASE equipment_allocation_overlap,0.0369,0.0518,engine+driver
+INDEX customer_history,0.0426,0.0557,experiment only: rolled back
+INDEX upcoming_sessions_capacity,0.6056,1.3783,experiment only: rolled back
+INDEX unpaid_overdue_invoices,0.0850,0.1070,experiment only: rolled back
+REWRITE course_first_limit/original,0.3190,,identisch
+REWRITE course_first_limit/optimiert,0.1830,,identisch
+REWRITE equipment_range_vs_scalar/range,1.0880,,identisch
+REWRITE equipment_range_vs_scalar/scalar,0.0350,,identisch
+REWRITE history_index_aba/before,0.5375,,identisch
+REWRITE history_index_aba/index,0.0070,,identisch
+REWRITE history_index_aba/after_rollback,0.5380,,identisch

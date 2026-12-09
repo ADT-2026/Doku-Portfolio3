@@ -1,0 +1,6 @@
+COMMAND: /usr/local/bin/python /work/source/generator/inspect_dataset.py --out /work/results/geraete_100k/data
+{
+  "passed": true,
+  "checks": 271665,
+  "errors": []
+}

@@ -1,0 +1,6 @@
+COMMAND: /usr/local/bin/python /work/source/generator/inspect_dataset.py --out /work/results/betrieb_100k_buchungen/data
+{
+  "passed": true,
+  "checks": 965145,
+  "errors": []
+}

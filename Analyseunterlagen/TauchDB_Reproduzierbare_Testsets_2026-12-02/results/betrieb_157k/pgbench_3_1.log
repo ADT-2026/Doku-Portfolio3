@@ -1,0 +1,14 @@
+docker compose -p tauchdb_tests_betrieb_157k exec -T db pgbench -U postgres -d tauchdb_bench -n -c 1 -j 1 -t 30 -M simple -f /work/results/betrieb_157k/pgbench_query.sql
+pgbench (17.11 (Debian 17.11-1.pgdg13+2))
+transaction type: /work/results/betrieb_157k/pgbench_query.sql
+scaling factor: 1
+query mode: simple
+number of clients: 1
+number of threads: 1
+maximum number of tries: 1
+number of transactions per client: 30
+number of transactions actually processed: 30/30
+number of failed transactions: 0 (0.000%)
+latency average = 0.648 ms
+initial connection time = 0.690 ms
+tps = 1543.606895 (without initial connection time)

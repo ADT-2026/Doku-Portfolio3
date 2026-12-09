@@ -1,0 +1,10 @@
+ Container tauchdb_tests_standard_29k-db-1 Starting 
+ Container tauchdb_tests_standard_29k-db-1 Started 
+ Container tauchdb_tests_standard_29k-db-1 Waiting 
+ Container tauchdb_tests_standard_29k-db-1 Healthy 
+ Container tauchdb_tests_standard_29k-runner-run-c0ed0fbeeb07 Creating 
+ Container tauchdb_tests_standard_29k-runner-run-c0ed0fbeeb07 Created 
+customer_history {'A1': 0.074, 'B': 0.005, 'A2': 0.075}
+upcoming_sessions_capacity {'A1': 0.383, 'B': 0.3805, 'A2': 0.384}
+unpaid_overdue_invoices {'A1': 0.226, 'B': 0.02, 'A2': 0.2265}
+INDEXANALYSE ERFOLGREICH: standard_29k

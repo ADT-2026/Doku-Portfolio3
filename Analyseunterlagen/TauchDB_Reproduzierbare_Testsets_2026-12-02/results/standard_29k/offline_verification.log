@@ -1,0 +1,6 @@
+COMMAND: /usr/local/bin/python /work/source/generator/inspect_dataset.py --out /work/results/standard_29k/data
+{
+  "passed": true,
+  "checks": 67553,
+  "errors": []
+}

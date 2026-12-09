@@ -1,0 +1,82 @@
+ Network tauchdb_tests_betrieb_157k_default Creating 
+ Network tauchdb_tests_betrieb_157k_default Creating 
+ Volume tauchdb_tests_betrieb_157k_pgdata Creating 
+ Volume tauchdb_tests_betrieb_157k_pgdata Creating 
+ Volume tauchdb_tests_betrieb_157k_pgdata Created 
+ Volume tauchdb_tests_betrieb_157k_pgdata Created 
+ Network tauchdb_tests_betrieb_157k_default Created 
+ Network tauchdb_tests_betrieb_157k_default Created 
+ Container tauchdb_tests_betrieb_157k-db-1 Creating 
+ Container tauchdb_tests_betrieb_157k-db-1 Created 
+ Container tauchdb_tests_betrieb_157k-db-1 Starting 
+ Container tauchdb_tests_betrieb_157k-db-1 Started 
+ Container tauchdb_tests_betrieb_157k-db-1 Waiting 
+ Container tauchdb_tests_betrieb_157k-db-1 Healthy 
+ Image tauchdb_tests_betrieb_157k-runner Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 661B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.runner
+#2 transferring dockerfile: 265B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12.8-slim
+#3 DONE 0.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/python:3.12.8-slim@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0
+#5 resolve docker.io/library/python:3.12.8-slim@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 37B done
+#6 DONE 0.0s
+
+#7 [2/4] COPY requirements.txt /tmp/requirements.txt
+#7 CACHED
+
+#8 [3/4] RUN pip install --no-cache-dir -r /tmp/requirements.txt
+#8 CACHED
+
+#9 [4/4] WORKDIR /work
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers done
+#10 exporting manifest sha256:d34e702d39728229f24719b329f36edd5c3fd82b94da0cdbed9c05e524789d88 done
+#10 exporting config sha256:b973463b6a8fa74893c5d70f3462cacdd1c2647cc2bd465b451920f6c954a29c done
+#10 exporting attestation manifest sha256:3cd13f07eedd64e27c6e471bfe756a23794f08b0b0ca7d77509e13a0a6b1428b done
+#10 exporting manifest list sha256:bab0e5278e1e322e8f158c72e2232697d0ad041db5d779d2a270dfaf9fbba399 done
+#10 naming to docker.io/library/tauchdb_tests_betrieb_157k-runner:latest done
+#10 unpacking to docker.io/library/tauchdb_tests_betrieb_157k-runner:latest done
+#10 DONE 0.0s
+
+#11 resolving provenance for metadata file
+#11 DONE 0.0s
+ Image tauchdb_tests_betrieb_157k-runner Built 
+ Container tauchdb_tests_betrieb_157k-db-1 Running 
+ Container tauchdb_tests_betrieb_157k-db-1 Waiting 
+ Container tauchdb_tests_betrieb_157k-db-1 Healthy 
+ Container tauchdb_tests_betrieb_157k-runner-run-836188d3072e Creating 
+ Container tauchdb_tests_betrieb_157k-runner-run-836188d3072e Created 
+[T00] Zwei Originalmigrationen installieren (nur leere Test-DB)
+[T01] Generator mit fixiertem Seed 42
+[T01] Unabhaengige CSV-Validierung
+[T02] COPY FROM STDIN mit Originaltriggern/Constraints
+[T02] Datenbestand: 156778 Zeilen, vollstaendig geladen
+[T03] Originalgenerator: 16 Tabellen, 12 Integritaets- und 9 Negativtests
+[T03/T04] 12/12 Integritaet und 9/9 Negativtests bestanden
+[T05-T09] SQL-Messreihe 1/3
+[T05-T09] SQL-Messreihe 2/3
+[T05-T09] SQL-Messreihe 3/3
+[T10] Query-Rewrites und A/B/A-Experiment
+[T11] Alle Tabellen unveraendert; Benchmarkindizes entfernt
+TESTLAUF ERFOLGREICH: betrieb_157k
+Parallelitaet 1/4/16 Clients:  /Users/nikolaskeller/Documents/uni/adt/TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/pgbench_concurrency.csv
+
+Ergebnisse: /Users/nikolaskeller/Documents/uni/adt/TauchDB_Reproduzierbare_Testsets_2026-12-02/results/betrieb_157k/
+Stop ohne Datenloeschung: docker compose -p tauchdb_tests_betrieb_157k down
