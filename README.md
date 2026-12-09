@@ -13,7 +13,7 @@ Die Abschnitte folgen der Rollenaufteilung der Präsentation:
 | 3 | Nikolas Keller | Indexanalyse und umgesetzte Änderungen |
 | 4 | Jakob Hämmelmann | Schreiblast und Wirtschaftlichkeit |
 
-`main.tex` bindet die vier Dateien in `subpapers/` ein. Die Bibliografie verweist auf die vorhandenen Projektunterlagen. Cloud- und lokale Messungen werden getrennt eingeordnet; die spätere Indexmigration wird als Implementierungsnachweis berücksichtigt.
+`main.tex` bindet die vier Dateien in `subpapers/` ein. Die Bibliografie enthält die externe Quelle zur Supabase-Spezifikation. Cloud- und lokale Messungen werden getrennt eingeordnet; die spätere Indexmigration wird als Implementierungsnachweis berücksichtigt.
 
 Zum Kompilieren werden Python 3 sowie eine TeX-Installation mit `pdflatex` und `biber` im PATH benötigt, beispielsweise MacTeX, TeX Live oder MiKTeX.
 

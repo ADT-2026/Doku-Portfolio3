@@ -8,7 +8,7 @@ Ein B-Tree auf \texttt{(instructor\_id, start\_at)} unterstützt Lehrerkalender;
 Indizes auf \texttt{session\_id} und \texttt{trip\_id} helfen bei der Zuordnung
 und Zählung von Buchungen pro Veranstaltung. Die Reihenfolge der Indexspalten
 ist entscheidend: Ein mit der Kunden-ID beginnender Index erfüllt eine andere
-Suchaufgabe als ein mit der Veranstaltungs-ID beginnender Index~\cite{indexanalyse}.
+Suchaufgabe als ein mit der Veranstaltungs-ID beginnender Index.
 
 Daneben sichern Indizes fachliche Regeln. Partielle UNIQUE-Indizes verhindern
 doppelte aktive Buchungen desselben Kunden für dieselbe Veranstaltung.
@@ -24,7 +24,7 @@ Docker 29.9.2. Docker standen zehn CPUs und 8.319.438.848 Byte RAM
 (rund 7,75\,GiB) zur Verfügung. Jedes Profil besaß ein eigenes Compose-Projekt
 mit Datenvolume; jeweils nur ein Testserver lief. PostgreSQL nutzte
 \texttt{shared\_buffers = 128 MiB}, \texttt{work\_mem = 4 MiB},
-\texttt{jit = on} und maximal 100 Verbindungen~\cite{indexanalyse}.
+\texttt{jit = on} und maximal 100 Verbindungen.
 
 Für jeden Indexkandidaten und jedes Profil wurden drei A/B/A-Reihen durchgeführt:
 A1 ohne Kandidat, B mit dem innerhalb einer Transaktion angelegten Index und A2
@@ -33,7 +33,7 @@ nach \texttt{ROLLBACK}. Jede Variante erhielt fünf verworfene Aufwärmläufe un
 je Variante; als konservative Baseline gilt der kleinere Wert aus A1 und A2.
 Ergebnishashes und Zeilenanzahlen stimmen in allen 45 A/B/A-Reihen überein.
 Alle 4.050 gewerteten Ausführungen weisen null \texttt{Shared Read Blocks} auf
-und stammen damit aus warmem PostgreSQL-Buffer-Cache~\cite{indexanalyse}.
+und stammen damit aus warmem PostgreSQL-Buffer-Cache.
 Die Rückkehr zu A2 hilft, Indexwirkung und bloße Aufwärmeffekte zu unterscheiden.
 Die feste Reihenfolge ist allerdings nicht randomisiert, und die Ergebnisse
 beschreiben keine Kaltstartleistung.
@@ -45,7 +45,7 @@ mit der gewünschten zeitlichen Ordnung. Bestehende partielle Indizes für aktiv
 Buchungen ersetzen diesen Zugriff über alle Status nicht. Im gemessenen lokalen
 Plan wird ein Bitmap-Zugriff mit kleiner anschließender Sortierung verwendet.
 Belegt ist vor allem die Vermeidung des vollständigen Buchungsscans, nicht der
-vollständige Wegfall jeder Sortierung~\cite{indexanalyse}.
+vollständige Wegfall jeder Sortierung.
 
 Der zweite Index enthält ausschließlich unbezahlte Rechnungen und ordnet sie nach
 Fälligkeit und ID. Die passende Offene-Posten-Abfrage kann per Index Scan nach
@@ -84,7 +84,7 @@ Die normalen Rechnungsindizes \texttt{invoices\_booking\_id\_idx} und
 UNIQUE-Indizes. Ihre Entfernung lässt die Suche und die Regel bestehen,
 dass je Buchung beziehungsweise Miete höchstens eine Rechnung existiert.
 Die Migration vom 07.12.2026 legt die beiden neuen Indizes an und entfernt genau
-diese beiden normalen Rechnungsindizes~\cite{indexmigration}.
+diese beiden normalen Rechnungsindizes.
 Die Datei belegt die Umsetzung im Repository; ein externer Deploymentstatus
 ist daraus nicht ableitbar.
 
