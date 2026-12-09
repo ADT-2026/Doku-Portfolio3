@@ -1,0 +1,219 @@
+---
+config:
+  layout: elk
+---
+erDiagram
+    direction LR
+
+    %% A ? suffix marks nullable types; unmarked columns are NOT NULL.
+    %% Farblegende (in der Dokumentation unter dem Diagramm):
+    %% Blau: Personen; Violett: Zertifizierungen; Gruen: Kurse, Ausfluege und Tauchplaetze.
+    %% Gelb: Buchungen; Orange: Ausruestung und Belegungen; Rosa: Rechnungen.
+
+    Customer {
+        Int id PK
+        String first_name
+        String last_name
+        String email UK "UQ: lower(email)"
+        String? phone
+        Date? birth_date
+        DateTime created_at
+    }
+
+    Instructor {
+        Int id PK
+        String first_name
+        String last_name
+        String email UK "UQ: lower(email)"
+        Boolean active
+    }
+
+    Certification {
+        Int id PK
+        String name
+        String organization
+        String? description
+    }
+
+    CustomerCertification {
+        Int id PK
+        Int customer_id FK
+        Int certification_id FK "EXCL: customer_id+cert_id+time_overlap"
+        String certificate_number "UQ: certification_id + certificate_number"
+        Date issued_at
+        Date? expires_at "CHK: >= issued_at"
+    }
+
+    InstructorCertification {
+        Int id PK
+        Int instructor_id FK
+        Int certification_id FK "EXCL: instructor_id+cert_id+time_overlap"
+        String certificate_number "UQ: certification_id + certificate_number"
+        Date issued_at
+        Date? expires_at "CHK: >= issued_at"
+    }
+    Course {
+        Int id PK
+        String name
+        String? description
+        Decimal price "CHK: >= 0"
+        Int duration_days "CHK: > 0"
+        Int? required_certification_id FK
+    }
+
+    CourseSession {
+        Int id PK
+        Int course_id FK
+        Int instructor_id FK "EXCL + TRG: no time overlap incl. DiveTrip"
+        DateTime start_at
+        DateTime end_at "CHK: end_at > start_at"
+        Int max_participants "CHK: > 0"
+        ScheduleStatus status "== cancelled: is ignored in exclusion logic"
+    }
+
+    DiveSite {
+        Int id PK
+        String name
+        String location
+        Int max_depth_meters "CHK: > 0"
+        String? description
+        Int? required_certification_id FK
+    }
+
+    DiveTrip {
+        Int id PK
+        Int site_id FK
+        Int instructor_id FK "EXCL + TRG: no time overlap incl. CourseSession"
+        DateTime start_at
+        DateTime end_at "CHK: end_at > start_at"
+        Int max_participants "CHK: > 0"
+        Decimal price "CHK: >= 0"
+        ScheduleStatus status
+    }
+
+    Booking {
+        Int id PK
+        Int customer_id FK "TRG: valid certification on start day"
+        Int? session_id FK
+        Int? trip_id FK "CHK: either session_id or trip_id is set"
+        DateTime booked_at
+        BookingStatus booking_status
+        DateTime? passed_at
+    }
+
+    Equipment {
+        Int id PK
+        String inventory_number UK
+        String equipment_type
+        String? manufacturer
+        String? model
+        String? size
+        EquipmentCondition condition
+        Date? purchased_at
+        Date? retired_at
+    }
+
+    EquipmentAllocation {
+        Int id PK
+        Int equipment_id FK
+        DateTime start_at
+        DateTime end_at "CHK: end_at > start_at"
+        AllocationType allocation_type "TRG (deferred): matching detail required at commit"
+        AllocationStatus status "EXCL: no overlap per equipment (except cancelled)"
+        DateTime created_at
+    }
+
+    EquipmentRental {
+        Int id PK
+        Int allocation_id FK,UK
+        AllocationType allocation_type FK "CHK: = rental"
+        Int customer_id FK
+        Decimal price "CHK: >= 0"
+        DateTime? returned_at
+        DateTime created_at
+    }
+
+    EquipmentAssignment {
+        Int id PK
+        Int allocation_id FK,UK
+        AllocationType allocation_type FK "CHK: = assignment"
+        Int booking_id FK
+        DateTime? returned_at
+        DateTime created_at
+    }
+
+    EquipmentMaintenance {
+        Int id PK
+        Int allocation_id FK,UK
+        AllocationType allocation_type FK "CHK: = maintenance"
+        String description
+        Decimal cost "CHK: >= 0"
+        Date? next_maintenance
+        DateTime created_at
+    }
+
+    Invoice {
+        Int id PK
+        Int customer_id FK "TRG: must match booking/rental customer"
+        Int? booking_id FK,UK
+        Int? rental_id FK,UK "CHK either booking_id or rental_id is set"
+        String invoice_number UK 
+        Decimal total_amount "CHK: >= 0"
+        Date issued_at
+        Date due_at "CHK: due_at >= issued_at"
+        DateTime? paid_at
+    }
+
+    Customer ||--o{ CustomerCertification : has
+    Certification ||--o{ CustomerCertification : certifies
+
+    Instructor ||--o{ InstructorCertification : has
+    Certification ||--o{ InstructorCertification : certifies
+
+    Certification |o--o{ Course : prerequisite
+    Certification |o--o{ DiveSite : prerequisite
+
+    Course ||--o{ CourseSession : offers
+    Instructor ||--o{ CourseSession : leads
+
+    DiveSite ||--o{ DiveTrip : is_destination
+    Instructor ||--o{ DiveTrip : accompanies
+
+    Customer ||--o{ Booking : creates
+    CourseSession |o--o{ Booking : is_booked
+    DiveTrip |o--o{ Booking : is_booked
+
+    Equipment ||--o{ EquipmentAllocation : has
+
+    EquipmentAllocation ||--o| EquipmentRental : Rental
+    EquipmentAllocation ||--o| EquipmentAssignment : Assignment
+    EquipmentAllocation ||--o| EquipmentMaintenance : Maintenance
+
+    Customer ||--o{ EquipmentRental : rents
+    Booking ||--o{ EquipmentAssignment : uses
+
+    Customer ||--o{ Invoice : receives
+    Booking |o--o| Invoice : is_billed
+    EquipmentRental |o--o| Invoice : is_billed
+
+    style Customer fill:#DCEBFF,stroke:#3B82F6,color:#163B75,stroke-width:2px
+    style Instructor fill:#DCEBFF,stroke:#3B82F6,color:#163B75,stroke-width:2px
+
+    style Certification fill:#EDE1FF,stroke:#8B5CF6,color:#4C1D95,stroke-width:2px
+    style CustomerCertification fill:#EDE1FF,stroke:#8B5CF6,color:#4C1D95,stroke-width:2px
+    style InstructorCertification fill:#EDE1FF,stroke:#8B5CF6,color:#4C1D95,stroke-width:2px
+
+    style Course fill:#D7F5E5,stroke:#22A06B,color:#14532D,stroke-width:2px
+    style CourseSession fill:#D7F5E5,stroke:#22A06B,color:#14532D,stroke-width:2px
+    style DiveSite fill:#D7F5E5,stroke:#22A06B,color:#14532D,stroke-width:2px
+    style DiveTrip fill:#D7F5E5,stroke:#22A06B,color:#14532D,stroke-width:2px
+
+    style Booking fill:#FFF0C9,stroke:#D9A000,color:#854D0E,stroke-width:3px
+
+    style Equipment fill:#FFE3D5,stroke:#EA7A37,color:#9A3412,stroke-width:2px
+    style EquipmentAllocation fill:#FFE3D5,stroke:#EA7A37,color:#9A3412,stroke-width:3px
+    style EquipmentRental fill:#FFE3D5,stroke:#EA7A37,color:#9A3412,stroke-width:2px
+    style EquipmentAssignment fill:#FFE3D5,stroke:#EA7A37,color:#9A3412,stroke-width:2px
+    style EquipmentMaintenance fill:#FFE3D5,stroke:#EA7A37,color:#9A3412,stroke-width:2px
+
+    style Invoice fill:#FBDDE8,stroke:#DD548D,color:#831843,stroke-width:2px

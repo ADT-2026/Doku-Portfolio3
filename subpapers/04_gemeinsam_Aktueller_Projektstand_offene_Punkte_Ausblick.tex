@@ -1,0 +1,11 @@
+\label{sec:ausblick}
+
+Das Datenbankschema einschließlich der erweiterten Constraints und Trigger liegt im Repository vor. Die verpflichtende Detailzuordnung für Ausrüstungsbelegungen sowie die zeitlich überschneidungsfreie Speicherung mehrerer Zertifikatsnachweise je Person sind umgesetzt. Ein kleiner Seed-Datensatz und 37 SQL-Testfälle unterstützen die Prüfung zentraler Integritätsregeln. Die Ergebnisse ausgeführter Testläufe sind gesondert zu dokumentieren; Tests konkurrierender Transaktionen sind noch zu ergänzen.
+
+Die bestehenden Prüfungen sollen insbesondere für nachträgliche Änderungen erweitert werden. Wird die Teilnehmerkapazität einer Veranstaltung gesenkt, muss die Zahl bereits vorhandener Buchungen berücksichtigt werden. Änderungen an Startzeiten, Zertifizierungsvoraussetzungen oder Kundennachweisen erfordern ebenfalls eine erneute Prüfung betroffener Buchungen. Auch Kundenänderungen an bereits abgerechneten Buchungen oder Mieten müssen mit den zugehörigen Rechnungen konsistent bleiben.
+
+Außerdem soll die Prüfung der Tauchlehrerqualifikationen bei der Veranstaltungszuweisung ergänzt werden. Für direkte Client-Zugriffe fehlen noch eigene RLS-Policies.
+
+Als nächster Schritt sollen die bestehenden Funktionstests um die offenen Änderungsfälle und die gezielte Prüfung erwarteter Fehlerursachen erweitert werden. Hinzu kommen Tests konkurrierender Datenbanktransaktionen, beispielsweise zwei gleichzeitige Buchungen des letzten freien Platzes und zeitlich kollidierende Einsätze desselben Tauchlehrers für einen Kurs und einen Ausflug. Die kontrollierte Einrichtung des vollständigen Schemas in der gemeinsamen Zielumgebung und die dortigen Testergebnisse sind gesondert zu dokumentieren.
+
+Der vorhandene Seed-Datensatz dient den Funktionstests. Im Rahmen der weiteren Projektthemen ist darüber hinaus die Generierung umfangreicher synthetischer Testdaten vorgesehen. Diese bilden die Grundlage für Last- und Performanceuntersuchungen bei größeren Datenmengen und gleichzeitigen Zugriffen.
