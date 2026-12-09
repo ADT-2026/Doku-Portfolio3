@@ -1,181 +1,78 @@
 \documentclass[conference,onecolumn]{IEEEtran}
-\IEEEoverridecommandlockouts
-
-% Packages
-\usepackage{amsmath,amssymb,amsfonts}
-\usepackage{algpseudocode}
-\usepackage{algorithm}
-\usepackage{graphicx}
-\graphicspath{{assets/}{./}}
-\DeclareGraphicsExtensions{.pdf,.png,.jpg,.jpeg}
-\usepackage{textcomp}
-\usepackage{xcolor}
-\usepackage{gensymb}
-\usepackage{hyperref}
-\usepackage{xparse}
-\usepackage{booktabs} % Required for \toprule, \midrule, \bottomrule in tables
-\usepackage{array,tabularx} % Full-width tables with wrapping columns
-\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
-\usepackage{placeins} % Provides \FloatBarrier to keep figures from moving too far
-
-\usepackage{subcaption} % Required for \subcaption inside figures (Kalman section)
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[ngerman]{babel}
 \usepackage{lmodern}
 \usepackage[a4paper,margin=2cm]{geometry}
-\usepackage{tabularx}
-\usepackage{booktabs}
-\usepackage{array}
-\usepackage{amssymb}
-% \usepackage{cite} % Edit: incompatible with already existing biblatex (l, 48)
-\usepackage{url}
 \usepackage{microtype}
-\usepackage{balance}
-\usepackage{enumitem}
-
-\usepackage{tikz}
-\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.symbols, calc, decorations.pathmorphing}
-
-% Packages required for the PID section
-\usepackage{wrapfig}
-\usepackage{siunitx}
-\usepackage{caption}
-
-% Command used in the PID section
-\newcommand{\source}[2][Source]{\vspace{-6pt} \caption*{#1: #2}}
-\newcommand{\R}{\mathbb{R}}
-\newcommand{\q}{\mathbf{q}}
-\newcommand{\vct}[1]{\mathbf{#1}}
-\newcommand{\quatmul}{\otimes}
-\newcommand{\quat}{\mathbf{q}}
-
-
-% Bibliography
-% Compile sequence: pdflatex -> biber -> pdflatex -> pdflatex
+\usepackage{booktabs,array,tabularx}
+\usepackage{placeins}
+\usepackage{xcolor}
+\usepackage{textcomp}
+\usepackage{csquotes}
+\usepackage{listings}
+\usepackage[hidelinks]{hyperref}
 \usepackage[backend=biber,style=ieee,sorting=none]{biblatex}
 \addbibresource{Bibliography.bib}
 
-\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
-    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
-
-% =========================================================
-% Toggle: page breaks between mini papers
-% =========================================================
-\newif\ifchapterpagebreaks
-
-% Change exactly one of these two lines:
-% \chapterpagebreakstrue     % page breaks ON
-\chapterpagebreaksfalse  % page breaks OFF
-
-\newcommand{\chapterbreak}{%
-    \FloatBarrier
-    \ifchapterpagebreaks
-        \clearpage
-    \fi
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\lstset{
+  language=SQL,
+  basicstyle=\small\ttfamily,
+  keywordstyle=\bfseries,
+  columns=fullflexible,
+  keepspaces=true,
+  showstringspaces=false,
+  upquote=true,
+  breaklines=true,
+  frame=single,
+  rulecolor=\color{black!20},
+  aboveskip=0.7em,
+  belowskip=0.7em
 }
-
-% =========================================================
-% Clickable grouped email helper
-% =========================================================
-\newcommand{\emaildomain}{study.thws.de}
-\newcommand{\emaillocal}[1]{\href{mailto:#1@\emaildomain}{#1}}
-
-\newcommand{\thwsemaildomain}{thws.de}
-\newcommand{\thwsemaillocal}[1]{\href{mailto:#1@\thwsemaildomain}{#1}}
-
-% =========================================================
-% IEEE wide figure helpers
-% =========================================================
-% Command version:
-% \wideimage[width]{path-without-extension}{caption}{label}
-\NewDocumentCommand{\wideimage}{O{0.95\textwidth} m m m}{%
-    \begin{figure*}[!t]
-        \centering
-        \includegraphics[width=#1]{#2}
-        \caption{#3}
-        \label{#4}
-    \end{figure*}
-}
-
-% Environment version:
-% \begin{widefigureenv}{caption}{label}
-%   ... any figure content ...
-% \end{widefigureenv}
-\NewDocumentEnvironment{widefigureenv}{m m}{%
-    \begin{figure*}[!t]
-        \centering
-}{%
-        \caption{#1}
-        \label{#2}
-    \end{figure*}
-}
-
-\title{TauchDB: Verwaltungssystem für Tauchschulen}
-
-\author{
-\IEEEauthorblockN{
-Silas Germer  \quad Manuel Stöth \quad Jakob Hämmelmann \quad Nikolas Keller
-}
-\IEEEauthorblockA{
-\{\emaillocal{silas.germer}  \textbar~\emaillocal{manuel.stoeth} \textbar~\emaillocal{jakob.haemmelmann} \textbar~\emaillocal{nikolas.keller}\}@\emaildomain\\
-\textit{Faculty of Computer Science and Business Information Systems (FIW)}\\
-\textit{Technical University of Applied Sciences Wuerzburg-Schweinfurt (THWS)}\\
-Sanderheinrichsleitenweg 20, 97074 Würzburg, Germany
-}
-}
-
 \newcommand{\sectionauthors}[1]{%
-    \par
-    \begin{center}
-        \vspace{-0.5em}
-        {\small\textit{Authors: #1}}
-        \vspace{-0.2em}
-    \end{center}
+  \par\vspace{-0.4em}
+  \begin{center}\small\textit{Autor: #1}\end{center}
+  \vspace{-0.5em}
 }
-\begin{document}
 
+\title{TauchDB: Performanceanalyse und gezielte Verbesserungen\\
+\large Dokumentation zu Portfolio 3 -- Advanced Databases}
+\author{
+\IEEEauthorblockN{Silas Germer \quad Manuel Stöth \quad Nikolas Keller \quad Jakob Hämmelmann}
+\IEEEauthorblockA{Fakultät Informatik und Wirtschaftsinformatik\\
+Technische Hochschule Würzburg-Schweinfurt (THWS)}
+}
+
+\begin{document}
 \maketitle
 \thispagestyle{plain}
 \pagestyle{plain}
 
 \begin{abstract}
-TauchDB bildet die zentralen Verwaltungsprozesse einer Tauchschule in einer PostgreSQL-Datenbank mit 16 Tabellen ab. Das mit Prisma beschriebene Datenmodell umfasst Personen, Zertifizierungen, Veranstaltungen, Buchungen, Ausrüstung und Rechnungen. Constraints und Trigger sichern fachliche Regeln; SQL-Tests unterstützen die Prüfung der Datenintegrität.
+Diese Dokumentation untersucht gezielte Verbesserungen der PostgreSQL-Datenbank TauchDB.
+Synthetische Testdaten bilden die Grundlage für SQL-Umschreibungen und die Analyse vorhandener
+und zusätzlicher Indizes. Die Untersuchung bewertet, welche Änderungen die Arbeit
+typischer Abfragen verringern und welche bestehenden Zugriffspfade bereits ausreichen.
+Ein Schreibtest mit aktiven Integritätsprüfungen ergänzt die Leseanalysen. Die Ergebnisse
+sprechen für kleine, begründete Eingriffe; ein großer Schemaumbau ist durch den untersuchten
+Umfang nicht gerechtfertigt. Cloud- und lokale Messungen werden wegen unterschiedlicher
+Datenbestände und Umgebungen getrennt bewertet.
 \end{abstract}
 
-\chapterbreak
-\input{subpapers/00_person4_Anforderungen_und_Projektbeschreibung}
+\input{subpapers/01_person1_Testdaten_und_Generator}
+\clearpage
+\input{subpapers/02_person2_SQL_Abfrageoptimierung}
+\FloatBarrier
+\input{subpapers/03_person3_Indexanalyse}
+\FloatBarrier
+\input{subpapers/04_person4_Schreiblast_und_Wirtschaftlichkeit}
+\FloatBarrier
 
-\chapterbreak
-\section{Datenmodell}
-\label{sec:datenmodell}
-\sectionauthors{Jakob Hämmelmann \& Manuel Stöth}
-\input{subpapers/01_person1_Datenmodell_Teil_A}
-\chapterbreak
-
-\chapterbreak
-\section{Datenbankarchitektur und Implementierung}
-\label{sec:implementierung}
-\sectionauthors{Nikolas Keller}
-\input{subpapers/03_person3_Datenbankarchitektur_und_Implementierung}
-\chapterbreak
-
-\chapterbreak
-\section{Aktueller Projektstand, offene Punkte und Ausblick}
-\sectionauthors{alle}
-\input{subpapers/04_gemeinsam_Aktueller_Projektstand_offene_Punkte_Ausblick}
-\chapterbreak
-
-\section{Einsatz künstlicher Intelligenz}
-\label{sec:ki-nutzung}
-
+\section*{Einsatz künstlicher Intelligenz}
 Dieses Dokument wurde mit Unterstützung von künstlicher Intelligenz verfasst und überarbeitet. Die Autoren
 haben das Tool genutzt, um Formulierung und Struktur zu verbessern, doch alle projektspezifischen Inhalte und
 endgültigen Entscheidungen wurden vom Team getroffen und geprüft.
-\chapterbreak
 
-\listoffigures
-
-\printbibliography
-
+\printbibliography[title={Quellen}]
 \end{document}

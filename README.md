@@ -1,9 +1,25 @@
 # TauchDB – Dokumentation Portfolio 3
 
-Diese Dokumentation soll ausschließlich den **Verbesserungsteil** behandeln: passende Testdaten, SQL-Abfrageoptimierung, Indexanalyse sowie Schreiblast und Wirtschaftlichkeit.
+Diese Dokumentation behandelt ausschließlich den **Verbesserungsteil**: passende Testdaten, SQL-Abfrageoptimierung, Indexanalyse sowie Schreiblast und Wirtschaftlichkeit. Sie ersetzt die zuvor aus Doku 1 kopierten Inhalte.
 
 Grundlage ist die [Verbesserungspräsentation](Analyseunterlagen/Praesentation/TauchDB_Verbesserungen.html). Die benötigten Berichte und Messnachweise sind im neuen Unterordner [Analyseunterlagen](Analyseunterlagen/README.md) mit Quellenübersicht zusammengestellt.
 
-Die vorhandenen `subpapers/`, `main.tex`, Assets und die Bibliografie stammen aus Doku 1. Sie sind Platzhalter für die spätere Überarbeitung und keine inhaltliche Grundlage für Doku 3. Bei der Quellensammlung wurden sie nicht verändert.
+Die Abschnitte folgen der Rollenaufteilung der Präsentation:
 
-Zum Kompilieren `compile.sh` oder `compile.bat` ausführen. Die Skripte prüfen, ob die benötigten Abhängigkeiten vorhanden sind. Bis zur inhaltlichen Überarbeitung wird damit noch der übernommene Dokumentstand kompiliert.
+| Person | Autor | Abschnitt |
+| --- | --- | --- |
+| 1 | Silas Germer | Testdaten und Generator |
+| 2 | Manuel Stöth | SQL-Abfrageoptimierung |
+| 3 | Nikolas Keller | Indexanalyse und umgesetzte Änderungen |
+| 4 | Jakob Hämmelmann | Schreiblast und Wirtschaftlichkeit |
+
+`main.tex` bindet die vier Dateien in `subpapers/` ein. Die Bibliografie verweist auf die vorhandenen Projektunterlagen. Cloud- und lokale Messungen werden getrennt eingeordnet; die spätere Indexmigration wird als Implementierungsnachweis berücksichtigt.
+
+Zum Kompilieren werden Python 3 sowie eine TeX-Installation mit `pdflatex` und `biber` im PATH benötigt, beispielsweise MacTeX, TeX Live oder MiKTeX.
+
+- macOS/Linux: `./compile.sh` oder `bash compile.sh`
+- Windows (CMD): `compile.bat`
+- Windows (PowerShell): `./compile.ps1`
+- Direkt mit Python: `python3 compile.py` (unter Windows gegebenenfalls `py -3 compile.py`)
+
+Alle Einstiegsskripte verwenden `compile.py` für die Folge `pdflatex → biber → pdflatex → pdflatex` und erstellen `main.pdf`. Bei einem fehlgeschlagenen Schritt brechen sie mit einem Fehlercode ab. Hilfsdateien werden nach erfolgreichem Build gelöscht; mit `--no-clean-after` bleiben sie zur Kontrolle erhalten.

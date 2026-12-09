@@ -1,0 +1,86 @@
+\section{Schreiblast und Wirtschaftlichkeit}
+\label{sec:wirtschaftlichkeit}
+\sectionauthors{Jakob Hämmelmann}
+
+\subsection{Rechnungen mit aktiven Integritätsprüfungen schreiben}
+Der Schreibtest vom 02.12.2026 lief auf derselben Supabase-Free-/Nano-Instanz
+mit PostgreSQL 17.12.0.002 wie die SQL-Leseversuche in Abschnitt~\ref{sec:sql}.
+Er fügte fünfmal jeweils 1.000 Rechnungen
+mit \texttt{INSERT ... SELECT} tatsächlich ein. Der Rechnungsbestand stieg dadurch
+von 90.111 auf 95.111 Zeilen. Die Anweisung umfasst auch die Suche nach noch nicht
+abgerechneten Buchungen; Fremdschlüssel- und Rechnungskunden-Trigger blieben
+aktiv~\cite{supabasebericht}. Die Messung betrachtet damit einen fachlich
+abgesicherten Batch und keinen reinen Datenimport ohne Prüfungen.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Reale Schreibbatches in Supabase; jeweils 1.000 neue Rechnungen}
+\label{tab:schreiblast}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Batch & 1 & 2 & 3 & 4 & 5 \\
+\midrule
+Ausführungszeit [ms] & 320,151 & 176,217 & 161,629 & 153,779 & 151,452 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Der Median beträgt 161,629\,ms pro Batch. Die sinkenden Zeiten über die fünf
+Durchläufe sind sichtbar, liefern aber keinen kontrollierten Nachweis einer
+Optimierung. Es gibt keine Vergleichsvariante mit deaktivierten Triggern
+oder mit der späteren Indexkombination. Die Ergebnisse sind eine Schreibreferenz
+für diesen Aufbau und keine Mehrbenutzer-TPS-Messung.
+Auch die späteren lokalen Paralleltests mit 1, 4 und 16 Clients verwendeten
+den ursprünglichen Indexbestand. Als kurze Hotspot-Tests belegen sie keinen
+zusätzlichen Indexgewinn unter paralleler Last~\cite{indexanalyse}.
+
+\subsection{Speicherbedarf und laufende Pflege}
+Zusätzliche Indizes benötigen Speicher und müssen bei relevanten Änderungen
+gepflegt werden. Der Historienindex betrifft sämtliche Buchungen.
+Beim partiellen Rechnungsindex verändert auch eine Zahlung die Indexzugehörigkeit,
+weil die Rechnung danach das Prädikat \texttt{paid\_at IS NULL} nicht mehr erfüllt.
+Die entfernten Duplikate vermeiden ebenfalls Pflegearbeit, betreffen jedoch
+andere Schreibvorgänge. Ein genauer Ausgleich dieser Kosten ist nicht gemessen.
+
+Auch die Speicherbilanz hängt vom Profil ab: Im Geräteprofil benötigen die
+beiden neuen Indizes zusammen 1.416\,KiB, während die beiden entfernten Duplikate
+9.928\,KiB belegten. Daraus ergeben sich rechnerisch 8.512\,KiB beziehungsweise
+rund 8,31\,MiB weniger Indexspeicher. Im Buchungsprofil steigt der Speicherbedarf
+dagegen netto um 2.872\,KiB~\cite{indexanalyse}. Diese gemessenen Indexgrößen
+erlauben eine Speicherrechnung, aber keinen Schluss auf die resultierende
+Schreiblaufzeit der kombinierten Änderung.
+
+\subsection{Bewertung für den untersuchten Umfang}
+Technische Laufzeitgewinne führen nicht automatisch zu einer messbaren
+Geldersparnis. Bei 1.000 Vollhistorienabrufen entsprechen die lokalen
+2,1075\,ms Ersparnis je Aufruf ungefähr 2,11 Sekunden summierter serverseitiger
+Ausführungszeit. Für einen belastbaren wirtschaftlichen Vergleich fehlen
+reale Aufrufzahlen, Änderungsmengen, zusätzliche Schreibzeiten und Betriebskosten.
+Die im Cloud-Bericht nach den Tests dokumentierten rund 61\,MiB Datenbankgröße
+sind ein historischer Messwert dieser Instanz und keine Prognose für den
+späteren Betrieb~\cite{supabasebericht}.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Entscheidungen aus der Verbesserungsanalyse}
+\label{tab:entscheidungen}
+\begin{tabularx}{\linewidth}{@{}l Y Y@{}}
+\toprule
+Maßnahme & Belegter Nutzen & Entscheidung \\
+\midrule
+SQL-Umschreibungen & Weniger Arbeit bei passender fachlicher Auswahl & Gezielt einsetzen; Gleichheit prüfen \\
+Indexänderungen & Schnellere Listen, weniger doppelte Strukturen & In der Migration umgesetzt \\
+Großer Schemaumbau & Im untersuchten Umfang kein Nutzen belegt & Zurückstellen \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Die Kursübersicht ist ein sinnvoller Ansatzpunkt, weil die Umschreibung ohne
+zusätzliche Indexpflege auskommt. Die neuen Indizes unterstützen konkret
+begründete Listen, während die Integritätsindizes erhalten bleiben.
+Partitionierung, Denormalisierung oder zusätzliche Reporting-Infrastruktur
+würden derzeit mehr Implementierung und Pflege verursachen, ohne dass ein
+entsprechender Engpass nachgewiesen ist. Vor weiteren Schritten sollten daher
+reale Nutzungshäufigkeiten erfasst und die kombinierte Indexänderung bei
+Schreibvorgängen sowie unter repräsentativer Parallelität verglichen werden.
+Für die SQL-Umschreibungen sind zusätzliche fachliche Randfälle zu prüfen.

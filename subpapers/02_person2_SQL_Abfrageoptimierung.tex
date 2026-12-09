@@ -1,0 +1,119 @@
+\section{SQL-Abfrageoptimierung}
+\label{sec:sql}
+\sectionauthors{Manuel Stöth}
+
+Die SQL-Messungen vom 02.12.2026 liefen auf einer Supabase-Free-Instanz der
+Nano-Klasse mit geteilter CPU in Frankfurt (\texttt{eu-central-1}), mit
+PostgreSQL 17.12.0.002~\cite{supabasebericht}. Laut Anbieter-Spezifikation
+stehen Nano bis zu 0,5\,GB RAM (500\,MB) zur Verfügung. Davon zu unterscheiden
+ist die zulässige Datenbankgröße von 500\,MB im Free-Plan; diese bezeichnet
+gespeicherte Daten und nicht den Arbeitsspeicher~\cite{supabase_compute}.
+Der Live-Bestand wurde separat per SQL erzeugt.
+Die Leseversuche waren auf warmen Cache ausgerichtet; eine kontrollierte
+Kaltcache-Messung fand nicht statt. Gemeinsam genutzte Hardware kann Ausreißer
+verursachen. Die angegebenen Mediane beschreiben serverseitige Einzelabfragen
+dieser Testumgebung~\cite{supabasebericht}.
+
+\subsection{Kurstermine: Auswahl vor Join und Aggregation}
+Die Kursübersicht soll die nächsten 50 geplanten Termine eines Zeitraums samt Anzahl
+bestätigter Buchungen anzeigen. Die Ausgangsabfrage verbindet passende Termine mit
+ihren Buchungen, gruppiert und zählt die Ergebnisse und begrenzt erst danach auf
+50 Zeilen. Dadurch verarbeitet sie auch Buchungen zu Terminen, die in der fertigen
+Liste nicht erscheinen.
+
+Die Umschreibung zieht die Terminauswahl in eine materialisierte Common Table
+Expression (CTE). Status, Zeitfenster, Sortierung und \texttt{LIMIT 50} bestimmen dort
+zuerst die benötigten Termine. Anschließend werden nur deren Buchungen gezählt.
+Vorhandene Terminindizes unterstützen den Zugriff; für diese SQL-Änderung ist kein
+neuer Index notwendig~\cite{supabasebericht}.
+
+\begin{lstlisting}
+WITH selected AS MATERIALIZED (
+  SELECT id, start_at, max_participants
+  FROM public.course_sessions
+  WHERE status = 'planned'
+    AND start_at BETWEEN '2027-01-01' AND '2027-06-01'
+  ORDER BY start_at, id
+  LIMIT 50
+)
+SELECT s.id, s.start_at, s.max_participants, count(b.id) AS occupied
+FROM selected s
+LEFT JOIN public.bookings b
+  ON b.session_id = s.id AND b.booking_status = 'confirmed'
+GROUP BY s.id, s.start_at, s.max_participants
+ORDER BY s.start_at, s.id;
+\end{lstlisting}
+
+Im Cloud-Versuch wurden beide Varianten jeweils sechsmal abwechselnd auf demselben
+Bestand ausgeführt. Der Median sinkt von 63,414 auf 3,7895\,ms, entsprechend rund
+16,73-facher Geschwindigkeit und 59,6245\,ms weniger Ausführungszeit je Aufruf.
+Beide Varianten lieferten 50 Zeilen; ein bidirektionales \texttt{EXCEPT} fand keine
+Unterschiede~\cite{supabasebericht}. Die Verbesserung entsteht durch weniger zu
+verarbeitende Buchungsdaten und nicht durch eine Änderung der fachlichen Ausgabe.
+
+Voraussetzung ist, dass die Auswahl der Termine allein von deren Status, Zeitraum und
+Sortierung abhängt. Ein Filter auf freie Plätze, ein \texttt{HAVING} über die
+Buchungsanzahl oder eine Sortierung nach Belegung kann andere Termine auswählen,
+wenn das Limit vorgezogen wird. Für solche Erweiterungen muss die Ergebnisgleichheit
+erneut geprüft werden. Der zusätzliche Sortierschlüssel \texttt{id} legt außerdem
+eine eindeutige Reihenfolge bei gleichen Startzeiten fest.
+
+\subsection{Freie Ausrüstung: direkte Zeitvergleiche}
+Für eine Ausrüstungsanfrage werden Geräte gesucht, für die keine aktive Belegung
+den gewünschten Zeitraum überschneidet. Innerhalb der Ausschlussabfrage, beispielsweise
+mit \texttt{NOT EXISTS}, wurden zwei Formulierungen der Überschneidungsprüfung verglichen:
+
+\begin{lstlisting}
+-- Zeitbereiche
+tstzrange(a.start_at, a.end_at, '[)')
+  && tstzrange(:start, :ende, '[)')
+-- Direkte Grenzen
+a.start_at < :ende AND a.end_at > :start
+\end{lstlisting}
+
+Die Platzhalter stehen für typisierte Testzeitpunkte. Für gültige, nicht leere,
+halb offene Intervalle beschreiben beide Formen dieselbe Überschneidung.
+Die strikten Vergleiche erlauben unmittelbar aufeinanderfolgende Belegungen:
+Endet eine Belegung genau zum Beginn der nächsten, liegt keine Überschneidung vor.
+Die Bedingungen erkennen zunächst belegte Intervalle; freie Geräte ergeben sich
+erst aus dem Ausschluss solcher Belegungen.
+
+Der Median beträgt 6,9215\,ms für die Range-Variante und 4,5085\,ms für die direkten
+Grenzen. Die zweite Form war im untersuchten Fall rund 1,54-mal schneller und benötigte
+180 statt 345 Shared-Buffer-Hits. Der erste Plan verwendete den vorhandenen GiST-Zugriff,
+der zweite einen vorhandenen B-Tree-Zeitindex~\cite{integrationsbericht}.
+Dabei wurde kein Index angelegt oder entfernt. Insbesondere bleibt die GiST-gestützte
+Absicherung gegen Doppelbelegungen erforderlich.
+
+Beide Abfragen lieferten im absichtlich vollständig belegten Testzeitfenster null
+freie Regulatoren. Dieser Befund ist eine begrenzte Ergebnisprüfung.
+Vor einem breiten Einsatz sind weitere Zeitfenster, tatsächlich freie Geräte und
+Randfälle zu prüfen. Der gemessene Vorteil ist nicht auf jede Datenverteilung
+oder jeden Abfrageplan übertragbar.
+
+\subsection{Monatliche Rechnungsbeträge: vorhandenen Plan beibehalten}
+Ein anderer Zugriff gruppiert Rechnungen nach Ausstellungsmonat und summiert ihre
+Beträge. Die Abfrage benötigt nahezu alle Rechnungszeilen:
+
+\begin{lstlisting}
+SELECT date_trunc('month', issued_at::timestamp),
+       SUM(total_amount), COUNT(*)
+FROM invoices
+GROUP BY 1
+ORDER BY 1;
+\end{lstlisting}
+
+PostgreSQL wählte einen sequenziellen Scan mit Aggregation und Sortierung.
+Bei einer solchen Vollauswertung ist das plausibel: Ein zusätzlicher Suchindex
+vermeidet nicht automatisch das Lesen der für die Summe benötigten Werte.
+Die fünf Ausführungszeiten lagen bei 250,373, 48,199, 47,366, 46,739 und 46,824\,ms.
+Der Median von 47,366\,ms begrenzt den Einfluss des hohen ersten Werts.
+Zu diesem Zeitpunkt enthielt die Tabelle 90.111 Rechnungen; die späteren
+5.000 Schreibtest-Rechnungen gehörten noch nicht dazu~\cite{integrationsbericht}.
+
+Dies ist eine Referenzmessung des vorhandenen Plans. Eine Beschleunigung oder der
+Nutzen einer zusätzlichen Reporting-Struktur wurde hier nicht nachgewiesen.
+Fachlich handelt es sich um fakturierte Rechnungsbeträge: Da die Abfrage keinen
+Zahlungseingang prüft, bildet sie keine tatsächlich eingegangenen Zahlungen ab.
+Für den untersuchten Umfang wird der Plan beibehalten. Eine vorberechnete Aggregation
+würde erst bei belegtem Bedarf und mit einem passenden Aktualisierungskonzept geprüft.

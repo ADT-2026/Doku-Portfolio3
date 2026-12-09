@@ -1,0 +1,97 @@
+\section{Indexanalyse und umgesetzte Änderungen}
+\label{sec:indizes}
+\sectionauthors{Nikolas Keller}
+
+\subsection{Aufgaben der bestehenden Indizes}
+Die Ausgangsdatenbank besitzt bereits mehrere gezielte Zugriffspfade.
+Ein B-Tree auf \texttt{(instructor\_id, start\_at)} unterstützt Lehrerkalender;
+Indizes auf \texttt{session\_id} und \texttt{trip\_id} helfen bei der Zuordnung
+und Zählung von Buchungen pro Veranstaltung. Die Reihenfolge der Indexspalten
+ist entscheidend: Ein mit der Kunden-ID beginnender Index erfüllt eine andere
+Suchaufgabe als ein mit der Veranstaltungs-ID beginnender Index~\cite{indexanalyse}.
+
+Daneben sichern Indizes fachliche Regeln. Partielle UNIQUE-Indizes verhindern
+doppelte aktive Buchungen desselben Kunden für dieselbe Veranstaltung.
+GiST-Indizes in Verbindung mit Exclusion-Constraints verhindern zeitliche
+Doppelbelegungen von Ausrüstung oder Tauchlehrern. Solche Strukturen bleiben
+erforderlich, auch wenn ein einzelner Leseplan einen anderen Zugriff wählt.
+Die schnellere skalare Geräteabfrage aus Abschnitt~\ref{sec:sql} ist daher
+kein Grund, den GiST-Constraint zu entfernen.
+
+\subsection{Lokales A/B/A-Verfahren}
+Die lokalen Tests vom 05.12.2026 verwendeten PostgreSQL 17.11 auf ARM64 in
+Docker 29.9.2. Docker standen zehn CPUs und 8.319.438.848 Byte RAM
+(rund 7,75\,GiB) zur Verfügung. Jedes Profil besaß ein eigenes Compose-Projekt
+mit Datenvolume; jeweils nur ein Testserver lief. PostgreSQL nutzte
+\texttt{shared\_buffers = 128 MiB}, \texttt{work\_mem = 4 MiB},
+\texttt{jit = on} und maximal 100 Verbindungen~\cite{indexanalyse}.
+
+Für jeden Indexkandidaten und jedes Profil wurden drei A/B/A-Reihen durchgeführt:
+A1 ohne Kandidat, B mit dem innerhalb einer Transaktion angelegten Index und A2
+nach \texttt{ROLLBACK}. Jede Variante erhielt fünf verworfene Aufwärmläufe und
+30 gewertete Ausführungen. Der Bericht verwendet den Median der drei Reihenmediane
+je Variante; als konservative Baseline gilt der kleinere Wert aus A1 und A2.
+Ergebnishashes und Zeilenanzahlen stimmen in allen 45 A/B/A-Reihen überein.
+Alle 4.050 gewerteten Ausführungen weisen null \texttt{Shared Read Blocks} auf
+und stammen damit aus warmem PostgreSQL-Buffer-Cache~\cite{indexanalyse}.
+Die Rückkehr zu A2 hilft, Indexwirkung und bloße Aufwärmeffekte zu unterscheiden.
+Die feste Reihenfolge ist allerdings nicht randomisiert, und die Ergebnisse
+beschreiben keine Kaltstartleistung.
+
+\subsection{Zwei gezielte neue Indizes}
+Die vollständige Kundenhistorie filtert nach Kunde und liefert dessen neueste
+50 Buchungen einschließlich Stornierungen. Der neue Index verbindet den Kundenfilter
+mit der gewünschten zeitlichen Ordnung. Bestehende partielle Indizes für aktive
+Buchungen ersetzen diesen Zugriff über alle Status nicht. Im gemessenen lokalen
+Plan wird ein Bitmap-Zugriff mit kleiner anschließender Sortierung verwendet.
+Belegt ist vor allem die Vermeidung des vollständigen Buchungsscans, nicht der
+vollständige Wegfall jeder Sortierung~\cite{indexanalyse}.
+
+Der zweite Index enthält ausschließlich unbezahlte Rechnungen und ordnet sie nach
+Fälligkeit und ID. Die passende Offene-Posten-Abfrage kann per Index Scan nach
+100 Ergebnissen enden, ohne nachgelagerte Sortierung. Der breitere Bestandsindex
+bleibt für andere Zahlungsabfragen erhalten. Die Indexdefinitionen lauten:
+
+\begin{lstlisting}
+CREATE INDEX bookings_customer_booked_at_id_idx
+  ON bookings (customer_id, booked_at DESC, id DESC);
+CREATE INDEX invoices_unpaid_due_at_id_idx
+  ON invoices (due_at, id) WHERE paid_at IS NULL;
+\end{lstlisting}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Lokale Indexwirkung bei warmem Cache; Baseline jeweils konservativ}
+\label{tab:indexwirkung}
+\begin{tabularx}{\linewidth}{@{}Y r r r r@{}}
+\toprule
+Abfrage und Profil & Ohne [ms] & Mit [ms] & Ersparnis [ms] & Faktor \\
+\midrule
+Vollhistorie, Buchungsprofil & 2,1185 & 0,0110 & 2,1075 & 192,59 \\
+Offene Rechnungen, Geräteprofil & 4,9240 & 0,0240 & 4,9000 & 205,17 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Die gerundeten Faktoren von 193 und 205 aus der Präsentation gelten für diese
+beiden Fälle. Der Rechnungsfaktor beträgt im Buchungsprofil dagegen 57,02
+bei 1,2545 gegenüber 0,0220\,ms. Große relative Faktoren können somit gleichzeitig
+mit absoluten Ersparnissen von nur wenigen Millisekunden auftreten.
+
+\subsection{Duplikate bereinigen und Implementierungsstand}
+Die normalen Rechnungsindizes \texttt{invoices\_booking\_id\_idx} und
+\texttt{invoices\_rental\_id\_idx} wiederholen die Suchschlüssel vorhandener
+UNIQUE-Indizes. Ihre Entfernung lässt die Suche und die Regel bestehen,
+dass je Buchung beziehungsweise Miete höchstens eine Rechnung existiert.
+Die Migration vom 07.12.2026 legt die beiden neuen Indizes an und entfernt genau
+diese beiden normalen Rechnungsindizes~\cite{indexmigration}.
+Die Datei belegt die Umsetzung im Repository; ein externer Deploymentstatus
+ist daraus nicht ableitbar.
+
+Ein zusätzlicher partieller Kursindex wurde für die unveränderte
+Aggregationsabfrage zurückgestellt: Im Buchungsprofil verkürzte er die Zeit
+nur von 9,7355 auf 9,3750\,ms. Die aufwendige Buchungsaggregation blieb bestehen.
+Das stützt die Priorität der SQL-Umschreibung, rechtfertigt aber keinen
+ungeprüften Vergleich verschiedener Umgebungen. Weitere strukturelle
+Bereinigungskandidaten aus dem Analysebericht gehören nicht zu den vier
+tatsächlich umgesetzten Änderungen.

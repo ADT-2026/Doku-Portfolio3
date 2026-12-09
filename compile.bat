@@ -20,9 +20,12 @@ rem ---------------------------------------------------------------------------
 rem 1. Find Python (py launcher -> python -> python3)
 rem ---------------------------------------------------------------------------
 set "PYTHON="
-where py >nul 2>&1 && set "PYTHON=py"
-if not defined PYTHON where python >nul 2>&1 && set "PYTHON=python"
-if not defined PYTHON where python3 >nul 2>&1 && set "PYTHON=python3"
+for %%P in (py python python3) do (
+    if not defined PYTHON (
+        where %%P >nul 2>&1
+        if not errorlevel 1 set "PYTHON=%%P"
+    )
+)
 
 if not defined PYTHON (
     >&2 echo ERROR: Python was not found in PATH.
@@ -67,5 +70,9 @@ if "%MISSING%"=="YES" (
 rem ---------------------------------------------------------------------------
 rem 4. Run the build
 rem ---------------------------------------------------------------------------
-%PYTHON% compile.py %*
+if "%PYTHON%"=="py" (
+    py -3 compile.py %*
+) else (
+    %PYTHON% compile.py %*
+)
 exit /b %ERRORLEVEL%

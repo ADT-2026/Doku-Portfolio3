@@ -1,0 +1,60 @@
+\section{Testdaten als Grundlage der Verbesserung}
+\label{sec:testdaten}
+\sectionauthors{Silas Germer}
+
+\subsection{Untersuchungsziel und passende Lastprofile}
+TauchDB verwaltet die Geschäftsprozesse einer Tauchschule in 16 relationalen Tabellen.
+Im Verbesserungsteil steht die Frage im Mittelpunkt, welche kleinen Änderungen die
+Datenbankarbeit bei typischen Zugriffen verringern. Die Themenfolge entspricht der
+Verbesserungspräsentation: Testdaten, SQL-Abfrageoptimierung, Indexanalyse sowie
+Schreiblast und Wirtschaftlichkeit~\cite{verbesserungspraesentation}.
+
+Der vorhandene Python-Generator liefert skalierbare, wiederholbare Bestände.
+Für die Bewertung ist die Verteilung der Datensätze entscheidend: Eine Kundenhistorie
+benötigt viele Buchungen, eine Offene-Posten-Liste einen großen Rechnungsbestand.
+Tabelle~\ref{tab:profile} zeigt die beiden in der Präsentation verwendeten lokalen
+Beispiele~\cite{indexanalyse}.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Lokale Datenprofile für die beiden hervorgehobenen Indexfälle}
+\label{tab:profile}
+\begin{tabularx}{\linewidth}{@{}Y r r r@{}}
+\toprule
+Profil & Gesamtzeilen & Buchungen & Rechnungen \\
+\midrule
+Buchungsprofil & 302.698 & 111.197 & 87.393 \\
+Geräteprofil, 1 Mio. & 1.000.004 & 4.401 & 217.004 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Das Geräteprofil belastet die Kundenhistorie trotz seiner Gesamtgröße weniger als
+das Buchungsprofil. Die später angegebenen Faktoren für Historie und offene Rechnungen
+beziehen sich auf unterschiedliche Profile und beschreiben jeweils einen konkreten Zugriff.
+
+\subsection{Reproduzierbarkeit und Datenqualität}
+Für eine reproduzierbare Erzeugung müssen neben dem Seed auch Generatorcode,
+Parameter, Stichtag und Bibliotheksversionen übereinstimmen. Ein gesonderter
+Skalierungstest vom 02.12.2026 erzeugte zweimal 240.603 Datensätze; alle 16 CSV-Dateien
+waren bei identischer Konfiguration bytegleich. Die unabhängige Offline-Prüfung
+meldete bei 686.870 Prüfoperationen keine Fehler~\cite{supabasebericht}.
+Dieser eigenständige Bestand gehört nicht zu den Profilen aus Tabelle~\ref{tab:profile}.
+
+Die lokale Nachprüfung vom 05.12.2026 umfasst fünf Profile. Jedes bestand zwölf
+Integritätsprüfungen und neun Negativtests mit erwarteten SQLSTATE-Codes.
+Die Constraints und Trigger des Schemas blieben dabei aktiv~\cite{indexanalyse}.
+Die CSV-Prüfung ersetzt dabei keine PostgreSQL-Prüfung nach dem Import.
+Beide Verfahren decken jeweils die implementierten Regeln ab.
+
+\subsection{Trennung der Messumgebungen}
+Die SQL-Beispiele des folgenden Abschnitts stammen aus einer separaten
+Supabase-Free-Instanz mit per SQL erzeugten Live-Daten. Die Indexanalyse verwendet
+dagegen lokale Docker-Instanzen mit PostgreSQL 17.11 und Generatorprofilen.
+Diese Bestände werden nicht zu einer gemeinsamen Messreihe zusammengeführt.
+Berichtet wird die serverseitige \textit{Execution Time} aus
+\texttt{EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)}. Planung, Verbindungsaufbau und
+Netzwerklatenz gehören nicht zu diesen Zeitwerten~\cite{supabasebericht,indexanalyse}.
+Die synthetischen Verteilungen sind für technische Vergleiche geeignet, aber nicht
+an echten Betriebsdaten einer Tauchschule kalibriert. Entsprechend lassen sich aus
+ihnen keine verlässlichen realen Aufrufhäufigkeiten oder saisonalen Lastspitzen ableiten.

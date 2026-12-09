@@ -1,55 +1,40 @@
-# Compile LaTeX project with pdflatex + biber
+# Compile the LaTeX project using the shared Python build script.
+# Usage: ./compile.ps1 [main.tex] [--no-clean-after]
 
 $ErrorActionPreference = "Stop"
+$BuildArguments = @($args)
+$PythonCommand = $null
+$PythonArguments = @()
 
-$MainFile = "main.tex"
-$JobName = [System.IO.Path]::GetFileNameWithoutExtension($MainFile)
-
-if (-not (Test-Path $MainFile)) {
-    Write-Error "Main TeX file not found: $MainFile"
+foreach ($name in @("py", "python", "python3")) {
+    $candidate = Get-Command $name -CommandType Application -ErrorAction SilentlyContinue |
+        Select-Object -First 1
+    if ($null -ne $candidate) {
+        $PythonCommand = $candidate.Source
+        if ($name -eq "py") {
+            $PythonArguments = @("-3")
+        }
+        break
+    }
 }
 
-Write-Host "Cleaning old build files..."
-$Extensions = @(
-    "aux", "bbl", "bcf", "blg", "log", "out",
-    "run.xml", "toc", "lof", "lot", "fls", "fdb_latexmk",
-    "synctex.gz"
-)
-
-foreach ($ext in $Extensions) {
-    Remove-Item "$JobName.$ext" -ErrorAction SilentlyContinue
+if ($null -eq $PythonCommand) {
+    Write-Error "Python 3 was not found in PATH. Install it from https://www.python.org/downloads/."
+    exit 1
 }
 
-Write-Host "Running pdflatex pass 1..."
-pdflatex -interaction=nonstopmode -halt-on-error $MainFile
-
-Write-Host "Running biber pass 1 ..."
-biber $JobName
-
-Write-Host "Running pdflatex pass 2..."
-pdflatex -interaction=nonstopmode -halt-on-error $MainFile
-
-# double biber needet for citations in the glossary
-Write-Host "Running biber pass 2 ..."
-biber $JobName
-
-Write-Host "Running pdflatex pass 3..."
-pdflatex -interaction=nonstopmode -halt-on-error $MainFile
-
-Write-Host "Running pdflatex pass 4..."
-pdflatex -interaction=nonstopmode -halt-on-error $MainFile
-
-Write-Host "Cleaning build files..."
-$Extensions = @(
-    "aux", "bbl", "bcf", "blg", "log", "out",
-    "run.xml", "toc", "lof", "lot", "fls", "fdb_latexmk",
-    "synctex.gz"
-)
-
-foreach ($ext in $Extensions) {
-    Remove-Item "$JobName.$ext" -ErrorAction SilentlyContinue
+$BuildScript = Join-Path $PSScriptRoot "compile.py"
+if (-not (Test-Path -LiteralPath $BuildScript -PathType Leaf)) {
+    Write-Error "compile.py not found next to this script."
+    exit 1
 }
 
-Write-Host ""
-Write-Host "Done. Output PDF:"
-Write-Host "$JobName.pdf"
+Push-Location -LiteralPath $PSScriptRoot
+try {
+    & $PythonCommand @PythonArguments $BuildScript @BuildArguments
+    $BuildExitCode = $LASTEXITCODE
+}
+finally {
+    Pop-Location
+}
+exit $BuildExitCode
